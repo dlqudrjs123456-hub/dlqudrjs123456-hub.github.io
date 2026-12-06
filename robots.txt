@@ -1,0 +1,12 @@
+# 하루순수익 연구소 — robots.txt
+User-agent: *
+Allow: /
+
+# 광고 크롤러 (Google AdSense)
+User-agent: Mediapartners-Google
+Allow: /
+
+User-agent: AdsBot-Google
+Allow: /
+
+Sitemap: https://dlqudrjs123456-hub.github.io/sitemap.xml

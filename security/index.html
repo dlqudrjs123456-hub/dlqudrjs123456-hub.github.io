@@ -68,6 +68,17 @@
       </div>
       <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0" aria-label="체크 진행률"><i id="bar"></i></div>
 
+      <div class="live" id="live" hidden aria-live="polite">
+        <div class="score-row" style="margin-bottom:6px">
+          <span class="score-num" id="scoreNum">0</span><span class="score-unit">/ 100</span>
+          <span class="stamp" id="gradeStamp" style="margin:0 0 0 auto">위험</span>
+        </div>
+        <div class="meter" style="margin-bottom:8px"><i id="scoreBar"></i></div>
+        <p id="gradeDesc" style="margin:0;font-size:13.5px;color:var(--ink-2);line-height:1.6"></p>
+      </div>
+
+      <p class="live-empty" id="liveEmpty">항목을 하나씩 누르면 점수와 취약점이 바로 바뀝니다.</p>
+
       <div class="chips-pick" id="list" style="grid-template-columns:1fr">
         <button class="pick" type="button" aria-pressed="false" data-k="0"><span class="bx"></span>현관문에 보조키(이중잠금장치)가 있다</button>
         <button class="pick" type="button" aria-pressed="false" data-k="1"><span class="bx"></span>도어체인·안전고리를 걸고 잔다</button>
@@ -82,17 +93,8 @@
       </div>
     </section>
 
-    <section id="resultArea" hidden aria-live="polite">
-      <div class="result">
-        <span class="eyebrow-sm">우리 집 보안 점수</span>
-        <div class="score-row"><span class="score-num" id="scoreNum">0</span><span class="score-unit">/ 100</span></div>
-        <div class="meter"><i id="scoreBar"></i></div>
-        <div class="meter-scale"><span>0 위험</span><span>50 주의</span><span>100 안심</span></div>
-        <span class="stamp" id="gradeStamp">위험</span>
-        <p id="gradeDesc"></p>
-      </div>
-
-      <div class="result" id="reportBox" style="margin-top:14px">
+    <section id="resultArea" hidden aria-live="polite" style="margin-top:22px">
+      <div class="result" id="reportBox">
         <span class="eyebrow-sm">취약점 리포트 · 먼저 고칠 순서</span>
         <div id="reportList"></div>
       </div>
@@ -282,6 +284,8 @@
     $("gradeStamp").textContent = g.label;
     $("gradeDesc").textContent = g.desc;
     $("scoreBar").style.width = Math.max(2, score) + "%";
+    $("live").hidden = false;
+    $("liveEmpty").hidden = true;
     resultArea.hidden = false;
 
     var rest = items.filter(function(it){ return c.indexOf(it.k) === -1; });
@@ -323,6 +327,8 @@
     var bs = list.querySelectorAll(".pick");
     for (var i=0;i<bs.length;i++) bs[i].setAttribute("aria-pressed", "false");
     resultArea.hidden = true;
+    $("live").hidden = true;
+    $("liveEmpty").hidden = false;
     $("bar").style.width = "0";
     $("checkCount").textContent = "0";
     $("shareNote").textContent = "";

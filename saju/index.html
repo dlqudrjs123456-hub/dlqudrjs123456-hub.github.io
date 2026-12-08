@@ -250,6 +250,13 @@ select option{background:#15120e; color:var(--paper)}
   box-shadow:0 18px 40px -20px #000; white-space:nowrap;
 }
 .toast.on{opacity:1; transform:translate(-50%,0)}
+.copy-fallback{
+  white-space:pre-wrap; font-family:var(--sans); font-size:13px; line-height:1.72; letter-spacing:0;
+  background:rgba(0,0,0,.4); border:1px solid var(--gold-line); border-radius:12px;
+  padding:12px 13px; margin:11px 0 0; color:var(--paper-2); overflow-wrap:anywhere;
+  user-select:text; -webkit-user-select:text;
+}
+.copy-hint{font-size:11.5px; color:var(--gold); margin:8px 2px 0}
 
 /* ---------- 기록 ---------- */
 .history{list-style:none; margin:0; padding:0}
@@ -428,6 +435,8 @@ details.basis .body b{color:var(--paper-2); font-weight:500}
               <button type="button" id="btnShare">공유하기</button>
               <button type="button" class="solo" id="btnAgain">다른 생년월일로 보기</button>
             </div>
+            <pre id="copyFallback" class="copy-fallback" hidden></pre>
+            <p id="copyHint" class="copy-hint" hidden>위 글을 길게 눌러 전체 선택 → 복사하세요.</p>
             <a id="promptLink" href="prompt:무료 사주팔자 풀이에서 본 내 사주를 더 자세히 풀어줘" style="display:none" class="btn-primary" role="button">이 사주로 하니에게 더 물어보기</a>
           </div>
 
@@ -1403,7 +1412,7 @@ function summaryText() {
   const dStem = s.day % 10;
   const total = sc.reduce((a, b) => a + b, 0);
   const g = i => gzKo(i) + "(" + gzHan(i) + ")";
-  const hourTxt = s.hour === null ? "시주 모름" : g(s.hour);
+  const hourTxt = s.hour === null ? "시주 모름(삼주)" : "시주 " + g(s.hour);
   const elems = ELEM.map((e, i) => `${e} ${pct(sc[i] / total)}%`).join(" ");
   const ySk = siksung(dStem, 2);
   const tIdx = todayIdx();
@@ -1420,17 +1429,37 @@ function summaryText() {
   ].join("\n");
 }
 
+function showCopyBox(text) {
+  const el = $("#copyFallback"), hint = $("#copyHint");
+  if (!el) return;
+  el.textContent = text;
+  el.hidden = false;
+  if (hint) hint.hidden = false;
+  try { el.scrollIntoView({ block: "nearest", behavior: "smooth" }); } catch (e) {}
+}
+
 async function copySummary() {
   const text = summaryText();
+  let ok = false;
   try {
-    if (navigator.clipboard && window.isSecureContext) await navigator.clipboard.writeText(text);
-    else {
-      const ta = document.createElement("textarea");
-      ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
-      document.body.appendChild(ta); ta.select(); document.execCommand("copy"); ta.remove();
+    if (navigator.clipboard && window.isSecureContext) {
+      await navigator.clipboard.writeText(text);
+      ok = true;
     }
-    toast("요약을 복사했습니다");
-  } catch (e) { toast("복사가 안 됐어요. 길게 눌러 선택해 주세요"); }
+  } catch (e) { ok = false; }
+  if (!ok) {
+    try {
+      const ta = document.createElement("textarea");
+      ta.value = text; ta.setAttribute("readonly", "");
+      ta.style.position = "fixed"; ta.style.top = "0"; ta.style.left = "0"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.focus(); ta.select(); ta.setSelectionRange(0, text.length);
+      ok = document.execCommand("copy");
+      ta.remove();
+    } catch (e) { ok = false; }
+  }
+  if (ok) { toast("요약을 복사했습니다"); return; }
+  showCopyBox(text);
+  toast("아래 글을 길게 눌러 복사하세요");
 }
 
 async function shareSummary() {

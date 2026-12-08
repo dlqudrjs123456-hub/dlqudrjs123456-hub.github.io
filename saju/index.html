@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="google-adsense-account" content="ca-pub-6994157936075128">
-<title>무료 사주팔자 풀이 — 만세력 기준 사주 원국·2026 병오년 운세</title>
+<title>무료 사주팔자 풀이 · 만세력 2026 운세</title>
 <meta name="description" content="생년월일시만 넣으면 만세력 절기 기준으로 사주팔자 여덟 글자와 오행 분포를 바로 뽑아 드립니다. 일간 성격, 2026년 병오년 총운, 재물·사업운, 연애·대인운, 오늘의 일진까지 무료로. 가입 없음.">
 <meta name="robots" content="index,follow">
 <meta name="theme-color" content="#0b0a08">
@@ -428,7 +428,7 @@ details.basis .body b{color:var(--paper-2); font-weight:500}
               <button type="button" id="btnShare">공유하기</button>
               <button type="button" class="solo" id="btnAgain">다른 생년월일로 보기</button>
             </div>
-            <a id="promptLink" href="#" style="display:none" class="btn-primary" role="button">이 사주로 하니에게 자세히 물어보기</a>
+            <a id="promptLink" href="prompt:무료 사주팔자 풀이에서 본 내 사주를 더 자세히 풀어줘" style="display:none" class="btn-primary" role="button">이 사주로 하니에게 더 물어보기</a>
           </div>
 
           <div class="card">
@@ -1492,12 +1492,8 @@ function buildPromptLink() {
   const a = $("#promptLink");
   if (!a) return;
   if (location.protocol === "pickle:") {
-    const s = state.saju;
-    const label = state.name || "제 사주";
     a.style.display = "block";
     a.style.textAlign = "center";
-    a.textContent = "이 사주로 하니에게 더 물어보기";
-    a.setAttribute("href", "prompt:" + encodeURIComponent(`${label}(${s.input.y}.${s.input.m}.${s.input.d} ${state.gender}) 사주 더 자세히 풀어줘`));
   } else {
     a.style.display = "none";
   }

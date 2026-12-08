@@ -179,6 +179,7 @@ h1{font-size:clamp(28px,6.2vw,44px);line-height:1.24;letter-spacing:-.045em;marg
 .tag.tax{color:var(--tag-tax);background:var(--tag-tax-bg)}
 .tag.living{color:var(--tag-living);background:var(--tag-living-bg)}
 .tag.gear{color:var(--tag-gear);background:var(--tag-gear-bg)}
+.tag.fate{color:#8A5A12;background:#F8EEDA}
 .card-no{font-family:var(--mono);font-size:12px;color:var(--ink-3);letter-spacing:.04em}
 .card h3{font-size:17px;line-height:1.45;letter-spacing:-.03em;margin:0 0 8px;font-weight:800;word-break:keep-all}
 .card p{margin:0;color:var(--ink-2);font-size:14px;line-height:1.62;flex:1}

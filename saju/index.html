@@ -1520,11 +1520,12 @@ function renderHistory() {
 function buildPromptLink() {
   const a = $("#promptLink");
   if (!a) return;
-  if (location.protocol === "pickle:") {
+  // 웹(깃허브 페이지)에서는 하니에게 보내는 링크가 의미가 없어 숨깁니다.
+  if (/^https?:$/.test(location.protocol)) {
+    a.style.display = "none";
+  } else {
     a.style.display = "block";
     a.style.textAlign = "center";
-  } else {
-    a.style.display = "none";
   }
 }
 

@@ -1,12 +1,43 @@
 # 하루순수익 연구소 — robots.txt
+# 2026-12-09: 네이버(Yeti)·구글·AI 검색 크롤러 허용 명시
+
 User-agent: *
 Allow: /
 
-# 광고 크롤러 (Google AdSense)
+# 네이버 검색 로봇
+User-agent: Yeti
+Allow: /
+
+# 구글 검색·광고 크롤러
+User-agent: Googlebot
+Allow: /
+
 User-agent: Mediapartners-Google
 Allow: /
 
 User-agent: AdsBot-Google
+Allow: /
+
+# AI 검색·답변 크롤러 (ChatGPT·클로드·퍼플렉시티 등)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
 Allow: /
 
 Sitemap: https://dlqudrjs123456-hub.github.io/sitemap.xml

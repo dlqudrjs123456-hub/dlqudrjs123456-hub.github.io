@@ -2670,7 +2670,7 @@ function ghReadPerson(n){
   if (f.cal === 1){
     const wantLeap = $("#g" + n + "Leap").checked;
     const sol = lunarToSolar(ly, lm, ld, wantLeap);
-    if (!sol) throw new Error((n === 1 ? "첫 번째" : "두 번째") + " 사람의 음력 날짜가 달력에 없습니다. " + lm + "월 " + ld + "일을 확인해 주세요.");
+    if (!sol) throw new Error((n === 1 ? "첫 번째" : "두 번째") + " 사람의 음력 생일이 달력에 없습니다. 연·월·일을 다시 확인해 주세요.");
     sy = sol.y; sm = sol.m; sd = sol.d; leap = sol.leap;
     if (wantLeap && !leap) note = "그해에는 윤달이 없어 그 달 그대로 계산했어요.";
   }

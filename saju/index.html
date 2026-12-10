@@ -2337,6 +2337,7 @@ function ghMiniChart(c, label, rel){
     '<div class="gh-col" style="border:0;padding:6px 0 0;text-align:left"><span style="font-size:9.5px;color:var(--paper-3)">' + birth + '</span></div></div>';
 }
 
+const AD_ON = /^https?:$/.test(location.protocol);
 function renderGh(){
   const A = state.ghA, B = state.ghB, rel = state.ghRel, R = state.ghRes;
   const an = A.p.name || "첫 번째 사람", bn = B.p.name || "두 번째 사람";
@@ -2374,6 +2375,8 @@ function renderGh(){
       '<div class="gh-parts">' + partsHtml + '</div>' +
       '<div class="gh-pair">' + ghMiniChart(A, an) + ghMiniChart(B, bn) + '</div>' +
     '</div>' +
+    (AD_ON ? '<div class="ad-slot" aria-label="광고"><span class="ad-tag">AD</span>' +
+      '<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-6994157936075128" data-ad-format="auto" data-full-width-responsive="true"></ins></div>' : '') +
 
     '<div class="card">' +
       '<div class="card-h"><h3>왜 이 점수인가요</h3><span class="han">根據</span></div>' +
@@ -2424,6 +2427,7 @@ function renderGh(){
   requestAnimationFrame(() => {
     box.querySelectorAll(".gh-fill").forEach(el => { el.style.width = el.dataset.w + "%"; });
   });
+  if (AD_ON) setTimeout(tidyAds, 2000);
 }
 
 /* ---------- 요약 텍스트 · 복사 · 공유 ---------- */

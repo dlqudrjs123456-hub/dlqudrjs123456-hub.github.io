@@ -32,7 +32,7 @@
   </url>
   <url>
     <loc>https://dlqudrjs123456-hub.github.io/guides/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -116,13 +116,19 @@
   </url>
   <url>
     <loc>https://dlqudrjs123456-hub.github.io/guides/14-2026-insurance-calc.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dlqudrjs123456-hub.github.io/guides/16-december-33-tax-prep.html</loc>
     <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dlqudrjs123456-hub.github.io/guides/17-yellow-umbrella-600.html</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="google-adsense-account" content="ca-pub-6994157936075128">
-<title>무료 사주팔자 풀이 · 만세력 2026 운세</title>
-<meta name="description" content="생년월일시만 넣으면 만세력 절기 기준으로 사주팔자 여덟 글자와 오행 분포를 바로 뽑아 드립니다. 일간 성격, 2026년 병오년 총운, 재물·사업운, 연애·대인운, 오늘의 일진까지 무료로. 가입 없음.">
+<title>무료 사주팔자 풀이 · 2인 궁합 · 만세력 2026 운세</title>
+<meta name="description" content="생년월일시만 넣으면 만세력 절기 기준으로 사주팔자 여덟 글자와 오행 분포를 바로 뽑아 드립니다. 두 사람의 2인 궁합(일간·지지·오행 보완)과 2026년 병오년 총운, 재물·사업운, 연애·대인운, 오늘의 일진까지 무료로. 가입 없음.">
 <meta name="robots" content="index,follow">
 <meta name="theme-color" content="#0b0a08">
 <link rel="canonical" href="https://dlqudrjs123456-hub.github.io/saju/">
 <meta property="og:site_name" content="무료 사주팔자 풀이">
 <meta property="og:type" content="website">
-<meta property="og:title" content="무료 사주팔자 풀이 — 만세력 기준 사주 원국·2026 병오년 운세">
-<meta property="og:description" content="절기 보정 만세력으로 사주 여덟 글자·오행 분포·2026년 총운·재물운·오늘의 일진을 무료로 봅니다.">
+<meta property="og:title" content="무료 사주팔자 풀이 — 사주 원국·2인 궁합·2026 병오년 운세">
+<meta property="og:description" content="절기 보정 만세력으로 사주 여덟 글자·오행 분포·2인 궁합·2026년 총운·오늘의 일진을 무료로 봅니다.">
 <meta property="og:url" content="https://dlqudrjs123456-hub.github.io/saju/">
 <meta property="og:locale" content="ko_KR">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b0a08'/%3E%3Crect x='6' y='6' width='52' height='52' rx='6' fill='none' stroke='%23c9a34f' stroke-width='2'/%3E%3Ctext x='32' y='43' font-size='28' text-anchor='middle' fill='%23e9d29a' font-family='serif'%3E四%3C/text%3E%3C/svg%3E">
@@ -300,6 +300,135 @@ details.basis .body b{color:var(--paper-2); font-weight:500}
   .tabs{margin:0 -4px 16px; padding:0 4px 4px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important; transition:none!important}}
+
+/* ---------- 모드 탭 (내 사주 / 2인 궁합) ---------- */
+.modebar{
+  position:sticky; top:0; z-index:40; display:flex; gap:8px;
+  padding:10px 0 11px; margin:0 0 14px; background:#0a0907;
+  border-bottom:1px solid rgba(201,163,79,.1);
+}
+.modebar button{
+  flex:1; display:flex; align-items:center; justify-content:center; gap:6px;
+  padding:12px 6px; border-radius:12px; cursor:pointer;
+  border:1px solid rgba(201,163,79,.22); background:rgba(255,244,222,.035);
+  color:var(--paper-3); font-family:var(--sans); font-size:14.5px; letter-spacing:.01em;
+  transition:border-color .18s, color .18s, background .18s;
+}
+.modebar button .mh{font-family:var(--serif); font-size:11px; opacity:.72; letter-spacing:.06em}
+.modebar button[aria-selected=true]{
+  color:#20180a; font-weight:700; border-color:var(--gold);
+  background:linear-gradient(180deg,#efd9a2,#c9a34f);
+  box-shadow:0 10px 24px -16px rgba(201,163,79,.9);
+}
+.modebar button[aria-selected=true] .mh{opacity:.8}
+#inputCard, #resultCard, #ghInputCard, #ghResult, #aboutCard{scroll-margin-top:64px}
+
+/* ---------- 궁합 입력 ---------- */
+.gh-inputs{display:grid; gap:12px}
+@media (min-width:860px){ .gh-inputs{grid-template-columns:1fr 1fr; align-items:start} }
+.gh-person{
+  border:1px solid rgba(201,163,79,.16); border-radius:14px; padding:14px 13px 6px;
+  margin:0; background:rgba(0,0,0,.18); min-width:0;
+}
+.gh-person[data-p="1"]{border-color:rgba(201,163,79,.34); background:rgba(201,163,79,.045)}
+.gh-ph{display:flex; align-items:center; gap:8px; margin:0 0 13px}
+.gh-badge{
+  width:26px; height:26px; border-radius:8px; display:grid; place-items:center;
+  font-size:12px; font-weight:700; color:#20180a; flex:0 0 auto;
+  background:linear-gradient(180deg,#efd9a2,#c9a34f);
+}
+.gh-person[data-p="2"] .gh-badge{
+  background:rgba(201,163,79,.14); color:var(--gold-2); border:1px solid rgba(201,163,79,.42);
+}
+.gh-ph h3{margin:0; font-family:var(--serif); font-size:14.5px; color:#f7eeda; font-weight:600}
+.gh-ph .sub{font-size:10.5px; color:var(--paper-3); margin-left:auto; letter-spacing:.04em}
+.gh-person .row{margin:0 0 13px}
+.gh-person .leaprow{display:flex; align-items:center; gap:8px; margin:-4px 0 10px; font-size:12.5px; color:var(--paper-3); cursor:pointer}
+.gh-person .leaprow input{width:16px; height:16px; margin:0; accent-color:#c9a34f; flex:0 0 auto}
+.gh-person .leaprow[hidden]{display:none}
+.gh-person .date3{margin-top:8px}
+.gh-person input[type=text], .gh-person select{padding:12px 11px; font-size:15px}
+.gh-person .date3 select{padding-right:26px; font-size:14.5px}
+.gh-person .seg button{padding:12px 6px; font-size:14.5px}
+.rel-grid{display:grid; grid-template-columns:1fr 1fr; gap:8px; margin:0 0 15px}
+.rel-grid button{
+  padding:12px 6px; border-radius:11px; border:1px solid rgba(201,163,79,.24);
+  background:rgba(0,0,0,.28); color:var(--paper-2); font-size:13.5px; cursor:pointer;
+  font-family:var(--sans); transition:.16s;
+}
+.rel-grid button span{font-family:var(--serif); font-size:11px; opacity:.7; margin-left:4px}
+.rel-grid button[aria-pressed=true]{
+  border-color:var(--gold); color:#20180a; font-weight:700;
+  background:linear-gradient(180deg,#e7cf96,#c9a34f);
+}
+
+/* ---------- 궁합 결과 ---------- */
+.gh-head{text-align:center; padding:6px 0 2px}
+.gh-who{display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap}
+.gh-who .nm{font-family:var(--serif); font-size:19px; color:#fbf4e4; letter-spacing:-.01em}
+.gh-who .vs{font-size:10.5px; letter-spacing:.16em; color:var(--gold); border:1px solid var(--gold-line); border-radius:999px; padding:2px 8px}
+.gh-relbadge{display:inline-block; margin:9px 0 0; font-size:11.5px; letter-spacing:.06em; color:var(--gold-2); border:1px solid var(--gold-line); border-radius:999px; padding:3px 11px}
+.gh-ring{width:136px; height:136px; margin:12px auto 2px; position:relative; display:grid; place-items:center}
+.gh-ring svg{position:absolute; inset:0; transform:rotate(-90deg)}
+.gh-ring .num{position:relative; font-family:var(--serif); font-size:44px; line-height:1; color:var(--gold-2)}
+.gh-ring .num small{font-size:13px; color:var(--paper-3); margin-left:2px; font-family:var(--sans)}
+.gh-grade{font-family:var(--serif); font-size:19px; color:#f7eeda; margin:6px 0 0}
+.gh-grade span{font-size:11px; color:var(--gold); letter-spacing:.12em; margin-left:6px}
+.gh-line{font-size:14.4px; color:#e6dcc8; line-height:1.8; margin:12px 4px 0}
+.gh-parts{margin:18px 0 0}
+.gh-part{margin:0 0 11px}
+.gh-part .top{display:flex; justify-content:space-between; align-items:baseline; font-size:12.3px; color:var(--paper-3); margin:0 0 5px}
+.gh-part .top b{font-weight:600; color:var(--paper-2)}
+.gh-part .top .v{font-variant-numeric:tabular-nums; color:var(--gold-2); font-size:12.5px}
+.gh-track{height:8px; border-radius:999px; background:rgba(255,255,255,.06); overflow:hidden}
+.gh-fill{display:block; height:100%; border-radius:999px; width:0; background:linear-gradient(90deg,#8a6a2f,#e7cf96); transition:width .9s cubic-bezier(.22,.8,.28,1)}
+.gh-pair{display:grid; grid-template-columns:1fr 1fr; gap:8px; margin:14px 0 0}
+.gh-mini{border:1px solid rgba(201,163,79,.16); border-radius:13px; padding:11px 9px; background:rgba(0,0,0,.22); min-width:0}
+.gh-mini h4{margin:0 0 9px; font-size:11.5px; color:var(--gold); letter-spacing:.03em; font-family:var(--sans); display:flex; gap:5px; align-items:baseline; flex-wrap:wrap}
+.gh-mini h4 span{color:var(--paper-3); font-size:10px; font-weight:400}
+.gh-cols{display:grid; grid-template-columns:repeat(4,1fr); gap:3px}
+.gh-cols.three{grid-template-columns:repeat(3,1fr)}
+.gh-col{text-align:center; border:1px solid rgba(201,163,79,.1); border-radius:8px; padding:5px 1px; min-width:0}
+.gh-col.is-day{border-color:rgba(201,163,79,.45); background:rgba(201,163,79,.09)}
+.gh-col .lb{font-size:9px; color:var(--paper-3); margin:0 0 2px}
+.gh-col .g, .gh-col .j{font-family:var(--serif); font-size:19px; line-height:1.2}
+.gh-col .j{color:var(--gold-2)}
+.gh-bars{margin-top:9px}
+.gh-bar{display:grid; grid-template-columns:16px 1fr 30px; gap:5px; align-items:center; font-size:9.5px; color:var(--paper-3); margin:0 0 4px}
+.gh-bar .t{height:5px; border-radius:999px; background:rgba(255,255,255,.06); overflow:hidden}
+.gh-bar .f{display:block; height:100%; border-radius:999px}
+.gh-bar .v{text-align:right; font-variant-numeric:tabular-nums}
+.gh-reasons{display:grid; gap:7px; margin:12px 0 0}
+.gh-rsn{display:flex; gap:8px; align-items:flex-start; font-size:12.9px; line-height:1.65; color:#ded3bd; padding:9px 10px; border-radius:11px; background:rgba(0,0,0,.2); border:1px solid rgba(255,255,255,.05)}
+.gh-rsn .mk{font-size:9.5px; letter-spacing:.04em; padding:2px 6px; border-radius:6px; white-space:nowrap; margin-top:2px; flex:0 0 auto}
+.mk.good{color:#9fd39a; background:rgba(120,180,120,.12); border:1px solid rgba(140,200,140,.25)}
+.mk.bad{color:#e9a08a; background:rgba(217,138,106,.12); border:1px solid rgba(217,138,106,.3)}
+.mk.mid{color:var(--gold-2); background:rgba(201,163,79,.1); border:1px solid rgba(201,163,79,.25)}
+.gh-list{list-style:none; margin:6px 0 0; padding:0}
+.gh-list li{position:relative; padding-left:19px; font-size:13.5px; line-height:1.72; color:#e2d8c4; margin:0 0 8px}
+.gh-list li:before{position:absolute; left:0; top:-1px; font-family:var(--serif); font-size:13px}
+.gh-list.good li:before{content:"＋"; color:#9fd39a}
+.gh-list.bad li:before{content:"－"; color:#e9a08a}
+.gh-list li:last-child{margin-bottom:0}
+.gh-advice p{font-size:14.3px; line-height:1.85; color:#e6dcc8; margin:0 0 12px}
+.gh-advice p:last-child{margin-bottom:0}
+.gh-advice b{color:#fdf4e0; font-weight:600}
+.share-link{display:flex; gap:6px; margin:8px 0 0; min-width:0}
+.share-link input{
+  flex:1; min-width:0; font-size:11.5px; padding:11px 10px; color:var(--paper-3);
+  text-overflow:ellipsis;
+}
+.share-link button{
+  flex:0 0 auto; padding:0 14px; border-radius:11px; border:1px solid rgba(201,163,79,.3);
+  background:rgba(0,0,0,.28); color:var(--gold-2); font-size:13px; cursor:pointer; font-family:var(--sans);
+}
+.share-link button:hover{border-color:var(--gold)}
+.gh-empty{font-size:13px; color:var(--paper-3); line-height:1.7}
+@media (max-width:360px){
+  .gh-pair{grid-template-columns:1fr}
+  .gh-col .g, .gh-col .j{font-size:17px}
+}
+
 </style>
 </head>
 <body>
@@ -308,11 +437,17 @@ details.basis .body b{color:var(--paper-2); font-weight:500}
   <header class="masthead">
     <div class="seal" aria-hidden="true">四柱</div>
     <h1>무료 사주팔자 풀이</h1>
-    <p>만세력 절기 기준 · 사주 여덟 글자 · 오행 분포 · 2026년 병오년 운세</p>
+    <p>만세력 절기 기준 · 사주 여덟 글자 · 2인 궁합 · 2026년 병오년 운세</p>
     <div class="rule" aria-hidden="true"></div>
   </header>
 
+<nav class="modebar" id="modeBar" role="tablist" aria-label="무엇을 볼까요">
+  <button type="button" role="tab" id="tabSolo" data-mode="solo" aria-selected="true" aria-controls="modeSolo">내 사주<span class="mh">四柱</span></button>
+  <button type="button" role="tab" id="tabGh" data-mode="gh" aria-selected="false" aria-controls="modeGh">2인 궁합<span class="mh">宮合</span></button>
+</nav>
+
   <main id="main">
+    <div id="modeSolo">
     <section class="card" id="inputCard">
       <p class="kicker">생년월일시 입력</p>
       <form id="sajuForm" autocomplete="off">
@@ -447,6 +582,97 @@ details.basis .body b{color:var(--paper-2); font-weight:500}
         </div>
       </div>
     </section>
+    </div>
+
+    <div id="modeGh" hidden>
+    <section class="card" id="ghInputCard">
+      <p class="kicker">두 사람의 생년월일시</p>
+      <form id="ghForm" autocomplete="off">
+        <div class="gh-inputs">
+          <div class="gh-person" data-p="1">
+            <div class="gh-ph"><span class="gh-badge">나</span><h3>첫 번째 사람</h3><span class="sub">기준</span></div>
+            <div class="row">
+              <label class="lbl" for="g1Name">이름·닉네임 <span class="dim">(선택)</span></label>
+              <input type="text" id="g1Name" maxlength="12" placeholder="예: 병건" list="ghNames">
+            </div>
+            <div class="row">
+              <span class="lbl">성별</span>
+              <div class="seg" id="g1Gender" role="group" aria-label="첫 번째 사람 성별">
+                <button type="button" data-g="남" aria-pressed="true">남자</button>
+                <button type="button" data-g="여" aria-pressed="false">여자</button>
+              </div>
+            </div>
+            <div class="row">
+              <span class="lbl">양력 / 음력</span>
+              <div class="seg" id="g1Cal" role="group" aria-label="첫 번째 사람 양력 음력">
+                <button type="button" data-c="0" aria-pressed="true">양력</button>
+                <button type="button" data-c="1" aria-pressed="false">음력</button>
+              </div>
+              <label class="leaprow" id="g1LeapRow" hidden><input type="checkbox" id="g1Leap"> 윤달(閏月)에 태어났어요</label>
+              <div class="date3">
+                <select id="g1Year" aria-label="첫 번째 사람 태어난 해"></select>
+                <select id="g1Month" aria-label="첫 번째 사람 태어난 달"></select>
+                <select id="g1Day" aria-label="첫 번째 사람 태어난 날"></select>
+              </div>
+            </div>
+            <div class="row">
+              <label class="lbl" for="g1Hour">태어난 시간</label>
+              <select id="g1Hour"></select>
+            </div>
+          </div>
+
+          <div class="gh-person" data-p="2">
+            <div class="gh-ph"><span class="gh-badge">짝</span><h3>두 번째 사람</h3><span class="sub">상대</span></div>
+            <div class="row">
+              <label class="lbl" for="g2Name">이름·닉네임 <span class="dim">(선택)</span></label>
+              <input type="text" id="g2Name" maxlength="12" placeholder="예: 하니" list="ghNames">
+            </div>
+            <div class="row">
+              <span class="lbl">성별</span>
+              <div class="seg" id="g2Gender" role="group" aria-label="두 번째 사람 성별">
+                <button type="button" data-g="남" aria-pressed="true">남자</button>
+                <button type="button" data-g="여" aria-pressed="false">여자</button>
+              </div>
+            </div>
+            <div class="row">
+              <span class="lbl">양력 / 음력</span>
+              <div class="seg" id="g2Cal" role="group" aria-label="두 번째 사람 양력 음력">
+                <button type="button" data-c="0" aria-pressed="true">양력</button>
+                <button type="button" data-c="1" aria-pressed="false">음력</button>
+              </div>
+              <label class="leaprow" id="g2LeapRow" hidden><input type="checkbox" id="g2Leap"> 윤달(閏月)에 태어났어요</label>
+              <div class="date3">
+                <select id="g2Year" aria-label="두 번째 사람 태어난 해"></select>
+                <select id="g2Month" aria-label="두 번째 사람 태어난 달"></select>
+                <select id="g2Day" aria-label="두 번째 사람 태어난 날"></select>
+              </div>
+            </div>
+            <div class="row">
+              <label class="lbl" for="g2Hour">태어난 시간</label>
+              <select id="g2Hour"></select>
+            </div>
+          </div>
+        </div>
+
+        <datalist id="ghNames"></datalist>
+
+        <div class="row" style="margin-top:16px">
+          <span class="lbl">두 사람은 어떤 사이인가요</span>
+          <div class="rel-grid" id="ghRel" role="group" aria-label="관계 유형">
+            <button type="button" data-r="love" aria-pressed="true">연인·썸<span>緣</span></button>
+            <button type="button" data-r="marry" aria-pressed="false">부부<span>婚</span></button>
+            <button type="button" data-r="friend" aria-pressed="false">친구<span>友</span></button>
+            <button type="button" data-r="work" aria-pressed="false">동업·직장<span>業</span></button>
+          </div>
+        </div>
+
+        <button class="btn-primary" type="submit">궁합 보기</button>
+        <p class="hint">음력 생일은 여기서 양력으로 바꿔 계산합니다. 입력한 정보는 이 기기 안에만 남고 서버로 보내지 않습니다.</p>
+      </form>
+    </section>
+
+    <section id="ghResult" hidden></section>
+    </div>
 
     <section class="card" id="aboutCard">
       <div class="card-h"><h2>이 사이트는 어떻게 계산하나요</h2><span class="han">基準</span></div>
@@ -462,6 +688,16 @@ details.basis .body b{color:var(--paper-2); font-weight:500}
           <p><b>시주</b> 두 시간을 한 시진으로 묶어 열두 지지에 배당하고, 그날의 일간에 따라 시간(時干)을 정합니다.</p>
           <p><b>시간대</b> 한국 표준시(UTC+9) 기준입니다. 1954년 3월~1961년 8월에 태어나셨다면 당시 표준시(UTC+8:30)를 반영합니다. 서머타임은 따로 보정하지 않습니다(그 시기 출생은 1시간 차이가 날 수 있습니다).</p>
           <p><b>태어난 시간을 모름</b> 시주를 뺀 여섯 글자로 봅니다. 시주는 말년·자녀·속마음을 보는 자리라 그만큼 풀이의 폭이 줄어듭니다.</p>
+        </div>
+      </details>
+      <details class="basis">
+        <summary>2인 궁합은 어떻게 점수를 내나요</summary>
+        <div class="body">
+          <p><b>일간</b> 두 사람이 태어난 날의 천간이 합(合)이면 속이 통하고, 충(沖)이면 판단과 말투가 부딪힌다고 봅니다.</p>
+          <p><b>지지</b> 일지를 중심으로 육합·삼합은 생활 리듬이 맞물리는 자리, 충·형·파는 어긋나는 자리로 계산합니다.</p>
+          <p><b>오행 보완</b> 한 사람에게 부족한 오행(용신)을 상대의 사주가 얼마나 채워 주는지 봅니다.</p>
+          <p><b>관계 유형</b> 연인·부부·친구·동업에 따라 위 세 가지의 비중과 신호를 다르게 반영합니다.</p>
+          <p>점수는 0~100점이고, 같은 생년월일시라면 언제 열어도 같은 결과가 나옵니다. 링크로 보내면 받은 사람도 같은 결과를 봅니다. 재미와 대화의 재료로만 써 주세요.</p>
         </div>
       </details>
     </section>
@@ -991,7 +1227,7 @@ function initForm() {
   $("#btnCopy").addEventListener("click", copySummary);
   $("#btnShare").addEventListener("click", shareSummary);
   renderHistory();
-  applyQuery();
+  if (!applyGhQuery()) applyQuery();
 }
 
 /* 링크로 결과를 그대로 열기: ?b=19921231&g=남&h=12&n=이름 */
@@ -1538,7 +1774,1029 @@ function tidyAds() {
   });
 }
 
+/* =======================================================================
+   2인 궁합 (宮合) — 만세력 엔진 위에 얹은 궁합 계산 · 공유
+   ======================================================================= */
+const LUNAR_TABLE={
+"1939":"0219|A93|0",
+"1940":"0208|52B|0",
+"1941":"0127|151B|6",
+"1942":"0215|96D|0",
+"1943":"0205|B6A|0",
+"1944":"0126|1DA4|4",
+"1945":"0213|BA4|0",
+"1946":"0202|B49|0",
+"1947":"0122|D4B|2",
+"1948":"0210|A95|0",
+"1949":"0129|AAB|7",
+"1950":"0217|52D|0",
+"1951":"0206|AAD|0",
+"1952":"0127|1AAA|5",
+"1953":"0214|DB2|0",
+"1954":"0204|DA4|0",
+"1955":"0124|1EA1|3",
+"1956":"0212|D4A|0",
+"1957":"0131|D95|8",
+"1958":"0219|A96|0",
+"1959":"0208|556|0",
+"1960":"0128|575|6",
+"1961":"0215|AD5|0",
+"1962":"0205|6D2|0",
+"1963":"0125|755|4",
+"1964":"0213|EA5|0",
+"1965":"0202|E4A|0",
+"1966":"0122|64E|3",
+"1967":"0209|A9B|0",
+"1968":"0130|AD6|7",
+"1969":"0217|56A|0",
+"1970":"0206|B59|0",
+"1971":"0127|BB2|5",
+"1972":"0215|752|0",
+"1973":"0203|725|0",
+"1974":"0123|B2B|4",
+"1975":"0211|A4B|0",
+"1976":"0131|9AB|8",
+"1977":"0218|2AD|0",
+"1978":"0207|56B|0",
+"1979":"0128|15A9|6",
+"1980":"0216|DA9|0",
+"1981":"0205|D92|0",
+"1982":"0125|D95|4",
+"1983":"0213|D25|0",
+"1984":"0202|E4D|10",
+"1985":"0220|A56|0",
+"1986":"0209|2B6|0",
+"1987":"0129|AED|6",
+"1988":"0218|6D4|0",
+"1989":"0206|DA9|0",
+"1990":"0127|ED2|5",
+"1991":"0215|E92|0",
+"1992":"0204|D26|0",
+"1993":"0123|52E|3",
+"1994":"0210|A57|0",
+"1995":"0131|9B6|8",
+"1996":"0219|B5A|0",
+"1997":"0208|6D4|0",
+"1998":"0128|769|5",
+"1999":"0216|749|0",
+"2000":"0205|693|0",
+"2001":"0124|A97|4",
+"2002":"0212|52B|0",
+"2003":"0201|A5B|0",
+"2004":"0122|AAE|2",
+"2005":"0209|36A|0",
+"2006":"0129|DD5|7",
+"2007":"0218|BA4|0",
+"2008":"0207|B49|0",
+"2009":"0126|D53|5",
+"2010":"0214|A95|0",
+"2011":"0203|52D|0",
+"2012":"0123|152D|3",
+"2013":"0210|AAD|0",
+"2014":"0131|BAA|9",
+"2015":"0219|5D2|0",
+"2016":"0208|DA5|0",
+"2017":"0128|EAA|5",
+"2018":"0216|D4A|0",
+"2019":"0205|A95|0",
+"2020":"0125|A9D|4",
+"2021":"0212|556|0",
+"2022":"0201|AB5|0",
+"2023":"0122|AD6|2",
+"2024":"0210|6D2|0",
+"2025":"0129|765|6",
+"2026":"0217|EA5|0"
+};
+
+function lunarSlots(y){
+  const e = LUNAR_TABLE[y];
+  if (!e) return null;
+  const ps = String(e).split("|");
+  const mv = parseInt(ps[1], 16), lm = +ps[2];
+  const slots = [];
+  for (let m = 1; m <= 12; m++){
+    slots.push({ m, leap: false, days: (mv >> (m - 1)) & 1 ? 30 : 29 });
+    if (lm === m) slots.push({ m, leap: true, days: (mv >> 12) & 1 ? 30 : 29 });
+  }
+  return { mt: +ps[0].slice(0, 2), dd: +ps[0].slice(2), slots, leap: lm };
+}
+
+/* 음력 → 양력 (1940~2026) */
+function lunarToSolar(y, m, d, wantLeap){
+  const info = lunarSlots(y);
+  if (!info) return null;
+  const leap = !!(wantLeap && info.leap === m);
+  let off = 0, slot = null;
+  for (const s of info.slots){
+    if (s.m === m && s.leap === leap){ slot = s; break; }
+    off += s.days;
+  }
+  if (!slot || d < 1 || d > slot.days) return null;
+  const dt = new Date(Date.UTC(y, info.mt - 1, info.dd) + (off + d - 1) * 86400000);
+  return { y: dt.getUTCFullYear(), m: dt.getUTCMonth() + 1, d: dt.getUTCDate(), leap, lunar: true, ly: y, lm: m, ld: d };
+}
+
+/* ---------- 관계 표 ---------- */
+const GAN_HE_MAP = { 0: 5, 5: 0, 1: 6, 6: 1, 2: 7, 7: 2, 3: 8, 8: 3, 4: 9, 9: 4 };
+const GAN_HE_ELEM = { 0: 2, 1: 3, 2: 4, 3: 0, 4: 1 };   // 甲己土 乙庚金 丙辛水 丁壬木 戊癸火
+const GAN_CHUNG_PAIRS = ["0,6", "1,7", "2,8", "3,9"];
+const JI_HE_PAIRS = ["0,1", "2,11", "3,10", "4,9", "5,8", "6,7"];
+const JI_CHUNG_PAIRS = ["0,6", "1,7", "2,8", "3,9", "4,10", "5,11"];
+const SAMHAP_G = [[8, 0, 4], [11, 3, 7], [2, 6, 10], [5, 9, 1]];
+const JI_HYUNG_PAIRS = ["0,3", "2,5", "5,8", "2,8", "1,10", "7,10", "1,7"];
+const JI_PA_PAIRS = ["0,9", "1,4", "2,11", "3,6", "5,8", "7,10"];
+
+function stemRel(a, b){
+  if (GAN_HE_MAP[a] === b) return { t: "천간합", v: 1.0, he: GAN_HE_ELEM[a] };
+  const k = a + "," + b, k2 = b + "," + a;
+  if (GAN_CHUNG_PAIRS.indexOf(k) >= 0 || GAN_CHUNG_PAIRS.indexOf(k2) >= 0) return { t: "천간충", v: -0.85 };
+  if (a === b) return { t: "같은 간", v: 0.22 };
+  const ea = GAN_E[a], eb = GAN_E[b];
+  if ((ea + 1) % 5 === eb || (eb + 1) % 5 === ea) return { t: "상생", v: 0.45 };
+  if ((ea + 2) % 5 === eb || (eb + 2) % 5 === ea) return { t: "상극", v: -0.15 };
+  return { t: "무난", v: 0.08 };
+}
+
+function branchRel(a, b){
+  const k = a + "," + b, k2 = b + "," + a;
+  if (JI_HE_PAIRS.indexOf(k) >= 0 || JI_HE_PAIRS.indexOf(k2) >= 0) return { t: "육합", v: 1.0 };
+  for (const t of SAMHAP_G) if (t.indexOf(a) >= 0 && t.indexOf(b) >= 0) return { t: "삼합", v: 0.8 };
+  if (JI_CHUNG_PAIRS.indexOf(k) >= 0 || JI_CHUNG_PAIRS.indexOf(k2) >= 0) return { t: "충", v: -0.95 };
+  if (JI_HYUNG_PAIRS.indexOf(k) >= 0 || JI_HYUNG_PAIRS.indexOf(k2) >= 0) return { t: "형", v: -0.48 };
+  if (JI_PA_PAIRS.indexOf(k) >= 0 || JI_PA_PAIRS.indexOf(k2) >= 0) return { t: "파", v: -0.34 };
+  if (a === b) return { t: "같은 지지", v: (a === 4 || a === 6 || a === 9 || a === 11) ? -0.3 : 0.24 };
+  const ea = JI_E[a], eb = JI_E[b];
+  if ((ea + 1) % 5 === eb || (eb + 1) % 5 === ea) return { t: "기운 상생", v: 0.3 };
+  return { t: "무난", v: 0.05 };
+}
+
+const STEM_MEAN = {
+  "천간합": "합(合) — 서로 다른 기운이 하나로 묶이는 자리. 말하지 않아도 통합니다.",
+  "천간충": "충(沖) — 정면으로 부딪히는 자리. 판단과 말투가 어긋납니다.",
+  "상생": "한쪽이 다른 쪽을 살리는 자리. 도움을 주고받기 쉽습니다.",
+  "상극": "한쪽이 다른 쪽을 누르는 자리. 고집이 세지면 피로가 쌓입니다.",
+  "같은 간": "같은 기운끼리 만난 자리. 편하지만 서로 물러서지 않습니다.",
+  "무난": "크게 얽히지 않는 자리입니다."
+};
+const BR_MEAN = {
+  "육합": "육합(六合) — 생활 리듬이 저절로 맞물립니다.",
+  "삼합": "삼합(三合) — 같은 목표를 향할 때 힘이 배가 됩니다.",
+  "충": "충(沖) — 정면으로 부딪히는 자리. 애정이 있어도 생활 방식은 반대입니다.",
+  "형": "형(刑) — 가까울수록 말이 칼이 되는 자리입니다.",
+  "파": "파(破) — 작은 오해가 쌓여 금이 가기 쉬운 자리입니다.",
+  "같은 지지": "같은 지지 — 닮아서 편하지만 같은 곳에서 함께 지칩니다.",
+  "기운 상생": "지지의 기운이 서로 살려 주는 자리입니다.",
+  "무난": "무난한 자리입니다."
+};
+
+const REL_INFO = {
+  love:   { name: "연인·썸", han: "緣", extraLabel: "인연 · 설렘",   weights: { stem: .32, branch: .28, elem: .20, extra: .20 } },
+  marry:  { name: "부부",   han: "婚", extraLabel: "인연 · 안정",   weights: { stem: .26, branch: .34, elem: .28, extra: .12 } },
+  friend: { name: "친구",   han: "友", extraLabel: "인연 · 동질감", weights: { stem: .22, branch: .28, elem: .20, extra: .30 } },
+  work:   { name: "동업·직장", han: "業", extraLabel: "인연 · 역할", weights: { stem: .26, branch: .24, elem: .28, extra: .22 } }
+};
+
+const ELEM_ROLE = ["기획·새로운 시도", "영업·사람 응대", "관리·기준 세우기", "정리·마무리·검증", "분석·자료·전략"];
+const ELEM_TIP = [
+  "산책이나 새로 시작하는 일",
+  "따뜻한 차·햇빛 아래 대화",
+  "규칙적인 식사와 같은 자리",
+  "정리정돈·가벼운 운동",
+  "물가 산책·차분한 대화"
+];
+
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+const shareVec = sc => { const t = sc.reduce((a, b) => a + b, 0) || 1; return sc.map(v => v / t); };
+const EUN = e => ELEM[e] + josa(ELEM[e], "은", "는");
+const EGA = e => ELEM[e] + josa(ELEM[e], "이", "가");
+const EUL = e => ELEM[e] + josa(ELEM[e], "을", "를");
+const IGA = w => w + josa(w, "이", "가");
+const WAGWA = w => w + josa(w, "과", "와");
+const EUNUN = w => w + josa(w, "은", "는");
+
+/* ---------- 사주 만들기 ---------- */
+function ghChart(p){
+  const s = calcSaju({ y: p.sy, m: p.sm, d: p.sd, hour: p.hour, minute: 0 });
+  const sc = elemScores(s);
+  const st = strengthOf(s, sc);
+  const yong = yongsin(s, sc, st);
+  return { s, sc, st, yong, p };
+}
+
+const GH_POS_W = [0.55, 0.85, 1.5, 0.4];
+function ghIdx(c, i){ return [c.s.year, c.s.month, c.s.day, c.s.hour][i]; }
+function ghAgg(A, B, kind, fx){
+  let sum = 0, W = 0;
+  for (let i = 0; i < 4; i++){
+    const a = ghIdx(A, i); if (a === null) continue;
+    for (let j = 0; j < 4; j++){
+      const b = ghIdx(B, j); if (b === null) continue;
+      const w = GH_POS_W[i] * GH_POS_W[j];
+      sum += w * fx(kind === "stem" ? a % 10 : a % 12, kind === "stem" ? b % 10 : b % 12).v;
+      W += w;
+    }
+  }
+  return W ? sum / W : 0;
+}
+
+/* ---------- 궁합 분석 ---------- */
+function ghAnalyze(A, B, rel){
+  const dSR = stemRel(A.s.day % 10, B.s.day % 10);
+  const dBR = branchRel(A.s.day % 12, B.s.day % 12);
+  const a2b = siksung(A.s.day % 10, B.s.day % 10);   // B는 A에게 무엇인가
+  const b2a = siksung(B.s.day % 10, A.s.day % 10);
+  const sameYY = GAN_Y[A.s.day % 10] === GAN_Y[B.s.day % 10];
+  const dayEA = GAN_E[A.s.day % 10], dayEB = GAN_E[B.s.day % 10];
+  const elemGen = (dayEA + 1) % 5 === dayEB || (dayEB + 1) % 5 === dayEA;
+
+  const sA = shareVec(A.sc), sB = shareVec(B.sc);
+  const fillA = (2 * sB[A.yong.main] + sB[A.yong.sub]) / 3;   // B가 A에게 채워 주는 정도
+  const fillB = (2 * sA[B.yong.main] + sA[B.yong.sub]) / 3;
+
+  const stemAll = ghAgg(A, B, "stem", stemRel);
+  const branchAll = ghAgg(A, B, "branch", branchRel);
+
+  let chung = 0, he = 0;
+  for (let i = 0; i < 4; i++){
+    const a = ghIdx(A, i); if (a === null) continue;
+    for (let j = 0; j < 4; j++){
+      const b = ghIdx(B, j); if (b === null) continue;
+      const r = branchRel(a % 12, b % 12);
+      if (r.t === "충") chung++;
+      if (r.t === "육합" || r.t === "삼합") he++;
+    }
+  }
+
+  const bonus = (GAN_E[B.s.day % 10] === A.yong.main ? 5 : 0) + (GAN_E[A.s.day % 10] === B.yong.main ? 5 : 0);
+
+  const stemScore = clamp(50 + 50 * dSR.v, 18, 97) * 0.58 + clamp(55 + 45 * stemAll, 25, 96) * 0.42;
+  const branchScore = clamp(50 + 50 * dBR.v, 16, 97) * 0.5 + clamp(55 + 45 * branchAll, 20, 96) * 0.5;
+  const elemScore = clamp(50 + 150 * ((fillA - 0.2) + (fillB - 0.2)) / 2 + bonus, 18, 96);
+
+  const moneyA = A.sc[(GAN_E[A.s.day % 10] + 2) % 5];
+  const moneyB = B.sc[(GAN_E[B.s.day % 10] + 2) % 5];
+  const gap = Math.abs(A.st.ratio - B.st.ratio);
+
+  let extra = 56;
+  if (rel === "love"){
+    if (dBR.t === "육합") extra += 17; else if (dBR.t === "삼합") extra += 12;
+    else if (dBR.t === "충") extra -= 17; else if (dBR.t === "형") extra -= 8;
+    if (a2b >= 4 && a2b <= 7) extra += 9;
+    if (b2a >= 4 && b2a <= 7) extra += 8;
+    if (!sameYY) extra += 6; else extra -= 3;
+    if (dSR.t === "천간합") extra += 7;
+    if (elemGen) extra += 4;
+    if ([0, 3, 6, 9].indexOf(A.s.day % 12) >= 0 || [0, 3, 6, 9].indexOf(B.s.day % 12) >= 0) extra += 4;
+  } else if (rel === "marry"){
+    if ((a2b >= 4 && a2b <= 7) && (b2a >= 4 && b2a <= 7)) extra += 12;
+    if (dBR.t === "육합" || dBR.t === "삼합") extra += 14;
+    if (dBR.t === "충") extra -= 20; else if (dBR.t === "형" || dBR.t === "파") extra -= 7;
+    if (gap < 0.18) extra += 6;
+    if (!sameYY) extra += 5;
+    if (chung > 1) extra -= 6;
+  } else if (rel === "friend"){
+    if ((a2b <= 1) || (b2a <= 1)) extra += 10;
+    if ((a2b === 2 || a2b === 3) || (b2a === 2 || b2a === 3)) extra += 8;
+    if (dayEA === dayEB) extra += 8;
+    if (dBR.t === "충") extra -= 13; else if (dBR.t === "육합" || dBR.t === "삼합") extra += 8;
+    if (gap < 0.12) extra += 6;
+  } else {
+    const roleA = a2b >= 4 && a2b <= 7, roleB = b2a >= 4 && b2a <= 7;
+    if (roleA && roleB) extra += 12; else if (roleA || roleB) extra += 7;
+    if (dBR.t === "육합" || dBR.t === "삼합") extra += 9;
+    if (dBR.t === "충") extra -= 15; else if (dBR.t === "형") extra -= 8;
+    if (gap > 0.15) extra += 7;
+    if (fillA > 0.3 || fillB > 0.3) extra += 5;
+  }
+  extra = clamp(extra, 15, 97);
+
+  const w = REL_INFO[rel].weights;
+  // 네 항목을 같은 곡선으로 펴서, 화면에 보이는 항목 점수와 총점이 어긋나지 않게 합니다.
+  const lift = v => clamp(35 + (v - 30) * 1.1, 8, 98);
+  const P = { stem: lift(stemScore), branch: lift(branchScore), elem: lift(elemScore), extra: lift(extra) };
+  const score = Math.round(clamp(
+    w.stem * P.stem + w.branch * P.branch + w.elem * P.elem + w.extra * P.extra, 20, 98));
+
+  return {
+    dSR, dBR, a2b, b2a, sameYY, dayEA, dayEB, elemGen,
+    fillA, fillB, stemAll, branchAll, chung, he, bonus, gap,
+    moneyA, moneyB,
+    parts: { stem: Math.round(P.stem), branch: Math.round(P.branch), elem: Math.round(P.elem), extra: Math.round(P.extra) },
+    score
+  };
+}
+
+function ghGradeG(s){
+  if (s >= 90) return { g: "천생연분", han: "天作之合" };
+  if (s >= 82) return { g: "아주 좋은 인연", han: "上上" };
+  if (s >= 74) return { g: "잘 맞는 편", han: "上中" };
+  if (s >= 66) return { g: "무난하게 맞는 사이", han: "中上" };
+  if (s >= 58) return { g: "노력이 필요한 사이", han: "中中" };
+  return { g: "서로 다른 결", han: "中下" };
+}
+
+function ghOneLine(A, B, d, rel){
+  if (d.dSR.t === "천간합" && (d.dBR.t === "육합" || d.dBR.t === "삼합"))
+    return "일간도 지지도 서로를 당기는, 여덟 글자가 두 곳에서 맞물린 인연입니다.";
+  if (d.dSR.t === "천간합")
+    return "일간 " + gzKo(A.s.day) + "·" + gzKo(B.s.day) + "가 합(合)을 이뤄, 말하지 않아도 속이 통하는 사이입니다.";
+  if (d.dBR.t === "육합" || d.dBR.t === "삼합")
+    return "일지 " + JI_KO[A.s.day % 12] + "·" + JI_KO[B.s.day % 12] + "가 " + d.dBR.t + "이라, 함께 있는 시간이 편안합니다.";
+  if (d.dBR.t === "충")
+    return "일지가 정면으로 부딪히는 충(沖) — 끌림과 부딪힘이 함께 있는 사이입니다.";
+  if (d.fillA >= 0.32 || d.fillB >= 0.32)
+    return "한쪽이 비어 있는 기운을 다른 쪽이 채워 주는, 서로에게 약이 되는 사주입니다.";
+  if (d.dBR.t === "형" || d.dBR.t === "파")
+    return "정은 가깝지만 말이 자주 어긋나는 사이 — 표현을 다듬으면 오래 갑니다.";
+  return "크게 부딪히지도, 저절로 맞물리지도 않는 — 손에 쥐고 가꿔야 하는 인연입니다.";
+}
+
+function ghText(A, B, d, rel, score){
+  const an = A.p.name || "첫 번째 사람", bn = B.p.name || "두 번째 사람";
+  const grade = ghGradeG(score).g;
+  const goods = [], bads = [];
+
+  /* ---- 강점 ---- */
+  if (d.dSR.t === "천간합")
+    goods.push("일간 " + gzKo(A.s.day) + "·" + gzKo(B.s.day) + "가 " + ELEM[d.dSR.he] + "로 합(合)합니다. 두 사람이 말하기 전에 이미 같은 곳을 보고 있다는 신호입니다.");
+  if (d.dBR.t === "육합" || d.dBR.t === "삼합")
+    goods.push("일지 " + JI_KO[A.s.day % 12] + "·" + JI_KO[B.s.day % 12] + "가 " + d.dBR.t + ". 잠자는 시간, 먹는 것, 쉬는 방식 같은 생활 리듬이 잘 붙습니다.");
+  if (d.fillA >= 0.28)
+    goods.push(bn + "의 사주에 " + an + "에게 부족한 " + EGA(A.yong.main) + " 넉넉합니다. 기운이 허한 날 서로에게 충전기가 되어 줍니다.");
+  else if (d.fillB >= 0.28)
+    goods.push(an + "의 사주에 " + bn + "에게 부족한 " + EGA(B.yong.main) + " 넉넉합니다. 힘든 시기에 서로에게 약이 됩니다.");
+  if ((d.a2b >= 4 && d.a2b <= 7) && (d.b2a >= 4 && d.b2a <= 7))
+    goods.push("서로가 서로에게 재성·관성 자리입니다. 부부·동업 인연에서 가장 안정적인 구조로, 역할이 자연스럽게 나뉩니다.");
+  else if (rel === "love" && d.a2b >= 4 && d.a2b <= 7)
+    goods.push(EUNUN(bn) + " " + an + "에게 " + SIKSUNG[d.a2b] + " 자리 — 처음부터 시선이 가는 끌림이 있습니다.");
+  if (!d.sameYY)
+    goods.push("일간의 음양이 달라, 한 사람이 밀면 한 사람이 받아 주는 호흡이 만들어집니다.");
+  if (d.chung === 0 && goods.length < 3)
+    goods.push("두 사주 여덟 글자 어디에도 정면으로 부딪히는 충(沖)이 없습니다. 큰 싸움으로 번지기 어려운 구조입니다.");
+  if (goods.length < 2)
+    goods.push("오행이 한쪽으로 심하게 쏠리지 않아, 한 사람만 계속 지치는 관계는 아닙니다.");
+  if (goods.length < 3)
+    goods.push("서로의 사주에 없는 기운을 조금씩 나눠 갖고 있어, 함께 있으면 시야가 넓어집니다.");
+
+  /* ---- 주의 ---- */
+  if (d.dBR.t === "충")
+    bads.push("일지 " + JI_KO[A.s.day % 12] + "·" + JI_KO[B.s.day % 12] + "가 충(沖). 애정과 생활 방식이 정반대라, 기분이 상한 날의 말이 관계를 가장 크게 다칩니다.");
+  if (d.dSR.t === "천간충")
+    bads.push("일간 " + gzKo(A.s.day) + "·" + gzKo(B.s.day) + "가 충(沖). 겉으로는 괜찮아도 판단과 말투가 자주 어긋납니다.");
+  if (d.dBR.t === "형")
+    bads.push("일지가 형(刑)이라 가까울수록 말이 칼이 됩니다. 농담으로 던진 한마디를 상대는 오래 기억합니다.");
+  if (d.chung >= 2)
+    bads.push("두 사주 사이에 충이 " + d.chung + "곳. 좋을 때는 뜨겁지만, 갈등이 생기면 한 번에 크게 터지는 편입니다.");
+  if (d.fillA < 0.14 && d.fillB < 0.14)
+    bads.push("두 사람 모두 서로가 필요한 " + EUL(A.yong.main) + " 얇게 갖고 있습니다. 힘든 시기에 서로를 채워 주지 못해 같이 가라앉기 쉽습니다.");
+  if (A.st.strong && B.st.strong)
+    bads.push("두 사람 모두 신강(기운이 강함)입니다. 양보가 없으면 작은 일로도 주도권 다툼이 됩니다.");
+  else if (!A.st.strong && !B.st.strong)
+    bads.push("두 사람 모두 신약(기운이 여림)입니다. 결정을 미루다 기회를 놓치기 쉬워, 한쪽이 결단하는 역할을 맡아야 합니다.");
+  if (d.dayEA === d.dayEB)
+    bads.push("일간 오행이 같은 " + ELEM[d.dayEA] + ". 편하지만 자극이 없고, 같은 약점에서 함께 무너지기 쉽습니다.");
+  if (bads.length < 2)
+    bads.push("크게 어긋나는 자리는 없습니다. 다만 좋을 때의 속도로 계속 가면 한쪽이 먼저 지칩니다.");
+  if (bads.length < 3)
+    bads.push("서로의 생활 시간대와 돈 쓰는 기준이 다릅니다. 이 두 가지는 미리 말해 두는 편이 좋습니다.");
+
+  /* ---- 관계별 조언 ---- */
+  const stronger = (A.st.ratio >= B.st.ratio ? an : bn);
+  const softer = (A.st.ratio >= B.st.ratio ? bn : an);
+  const moneyHolder = (d.moneyA >= d.moneyB ? an : bn);
+  const roleA = ELEM_ROLE[A.yong.main], roleB = ELEM_ROLE[B.yong.main];
+  const advice = [];
+
+  if (rel === "love"){
+    advice.push(
+      WAGWA(an) + " " + bn + "의 결은 <b>" + grade + "</b>입니다. " +
+      (d.dBR.t === "충" || d.dBR.t === "형"
+        ? "끌림이 강한 대신 부딪힘이 큰 조합이라, 감정이 올라온 순간의 말이 관계를 가장 많이 다칩니다."
+        : "크게 부딪히는 자리가 적어 편안하게 오래 가는 편입니다.") +
+      " 데이트는 " + ELEM_TIP[A.yong.main] + " 쪽으로 잡으면 두 사람 기운이 같이 올라갑니다."
+    );
+    advice.push(
+      "다투면 그날 안에 결론을 내려 하지 마세요. " +
+      (d.dBR.t === "충" || d.dBR.t === "형"
+        ? "특히 잠들기 전 이야기는 다음 날로 미루는 편이 낫습니다. "
+        : "한 번 쉬었다가 이야기해도 충분히 풀립니다. ") +
+      IGA(stronger) + " 먼저 말을 꺼내고, " + IGA(softer) + " 속마음을 꺼내는 순서가 잘 맞습니다."
+    );
+    advice.push(
+      an + "에게 필요한 " + EUL(A.yong.main) + " " + IGA(bn) + " " + pct(d.fillA) + "% 채워 주고, " +
+      bn + "에게 필요한 " + EUL(B.yong.main) + " " + IGA(an) + " " + pct(d.fillB) + "% 채웁니다. " +
+      (d.fillA > 0.3 || d.fillB > 0.3
+        ? "이 채움은 같이 있을 때 실제로 힘이 나는 쪽으로 작용합니다. 힘든 날엔 말보다 함께 있는 것만으로 회복됩니다."
+        : "서로에게서 받는 기운이 크지 않으니, 각자 자기 회복 시간을 꼭 남겨 두세요.")
+    );
+  } else if (rel === "marry"){
+    advice.push(
+      "살림과 돈은 <b>" + moneyHolder + "</b>" + josa(moneyHolder, "이", "가") + " 쥐는 편이 편합니다. " +
+      (d.moneyA >= d.moneyB ? an : bn) + "의 사주에 재성(財星)이 더 두텁게 자리해, 돈을 보는 눈과 관리 방식이 안정적입니다. " +
+      "다만 큰 지출은 금액을 말로 정하고, 한 번은 장부에 남기세요."
+    );
+    advice.push(
+      (d.dBR.t === "충"
+        ? "수면·식사 시간이 정반대라 같은 집에 살면 생활 리듬부터 부딪힙니다. "
+        : "생활 리듬은 잘 맞는 편이지만, " ) +
+      (d.dBR.t === "형" || d.dBR.t === "파"
+        ? "서로의 말투가 상처가 되기 쉬우니 '왜 그랬어'보다 '나는 이게 힘들었어'로 말하는 연습이 필요합니다."
+        : "가족·양가 문제는 결정 전에 두 사람이 먼저 결론을 맞춰 두면 흔들리지 않습니다.")
+    );
+    advice.push(
+      "부부 궁합에서 가장 중요한 것은 오행의 보완입니다. " +
+      (d.fillA > 0.25 || d.fillB > 0.25
+        ? an + "에게 필요한 " + EGA(A.yong.main) + ", " + bn + "에게 필요한 " + EGA(B.yong.main) + " 서로에게서 채워집니다. 한 사람이 무너지면 다른 한 사람이 버텨 주는 구조입니다."
+        : "두 사람 모두 필요한 기운을 서로에게서 크게 받지 못합니다. 아이·일·건강 중 하나가 흔들릴 때 같이 가라앉지 않도록, 각자의 회복 수단을 따로 마련해 두세요.") +
+      " " + (A.st.strong === B.st.strong ? "비슷한 기운끼리라 양보가 관건입니다." : stronger + "가 결정하고 " + softer + "가 살피는 역할이 자연스럽습니다.")
+    );
+  } else if (rel === "friend"){
+    advice.push(
+      (d.a2b <= 1 || d.b2a <= 1
+        ? "비견·겁재로 이어지는 사이 — 경쟁심이 있어도 결국 서로를 이해하는 '동갑내기 같은' 친구입니다."
+        : d.a2b === 2 || d.a2b === 3 || d.b2a === 2 || d.b2a === 3
+          ? "식상으로 이어지는 사이 — 같이 놀고 같이 만들 때 가장 즐겁습니다. 한 사람이 아이디어를 내고 다른 사람이 웃어 주는 구조입니다."
+          : "서로 다른 결을 가진 친구라, 한쪽이 다른 쪽에 없는 시야를 열어 줍니다.") +
+      " " + (d.dBR.t === "충" ? "다만 일지가 충이라 가끔 말이 세게 부딪힙니다." : "일지의 결이 무난해 오래 가는 편입니다.")
+    );
+    advice.push(
+      "같이 하면 좋은 것: " + ELEM_TIP[A.yong.main] + ", " + ELEM_TIP[B.yong.main] + ". " +
+      (d.chung >= 2 || d.dSR.t === "천간충"
+        ? "돈이 오가는 일(동업·대출·보증)은 피하는 게 좋습니다. 사이가 좋을수록 정산에서 틀어집니다."
+        : "가벼운 동업이나 공동 구매는 의외로 잘 맞습니다. 다만 정산 규칙은 처음에 정하세요.")
+    );
+    advice.push(
+      "오래 가는 친구는 연락 빈도가 아니라 거리 조절에서 갈립니다. " +
+      (A.st.strong === B.st.strong
+        ? "두 사람 기운이 비슷해 서로의 영역을 존중하면 오래 갑니다."
+        : IGA(softer) + " 지칠 때 " + IGA(stronger) + " 먼저 연락을 끊지 않는 것이 중요합니다.")
+    );
+  } else {
+    advice.push(
+      roleA === roleB
+        ? "두 사람의 용신이 같아 역할이 겹칩니다. " + an + "·" + bn + " 모두 <b>" + roleA + "</b> 쪽에서 힘을 받으니, 한 사람이 결정하고 다른 사람이 검증하는 식으로 자리를 나누세요. 같은 일을 둘이 하면 서로의 방식을 고치려 들기 쉽습니다."
+        : "역할은 <b>" + an + " — " + roleA + "</b>, <b>" + bn + " — " + roleB + "</b> 쪽이 맞습니다. 용신(필요한 기운)이 그 일에서 힘을 받기 때문입니다. 반대로 맡기면 잘해도 금방 지칩니다."
+    );
+    advice.push(
+      (d.chung >= 1 || d.dBR.t === "형"
+        ? "충·형이 있는 조합입니다. 구두 약속은 반드시 문서로 남기고, 돈은 한 사람이 아니라 장부로 관리하세요. "
+        : "부딪히는 자리가 적은 조합입니다. 정산 규칙만 처음에 정해 두면 오래 갑니다. ") +
+      (d.a2b >= 4 && d.a2b <= 7 && d.b2a >= 4 && d.b2a <= 7
+        ? "서로 재성·관성 자리라 역할 분담이 자연스럽습니다."
+        : "역할 경계가 흐려지기 쉬우니 '누가 무엇을 결정하는지'를 적어 두세요.")
+    );
+    advice.push(
+      "결정은 " + IGA(stronger) + " 하고, " + IGA(softer) + " 검증하는 순서가 안전합니다. " +
+      "오행은 " + (d.fillA > 0.28 || d.fillB > 0.28
+        ? "서로 보완되는 편이라, 한 사람이 막히면 다른 사람이 뚫는 구조가 됩니다."
+        : "서로 크게 보완되지 않으니, 부족한 " + EUL(A.yong.main) + " 외부 사람(직원·파트너)으로 채우는 것도 방법입니다.")
+    );
+  }
+
+  /* ---- 근거 ---- */
+  const reasons = [];
+  reasons.push({
+    mk: (d.dSR.t === "천간합" || d.dSR.t === "상생") ? "good" : (d.dSR.t === "천간충" || d.dSR.t === "상극") ? "bad" : "mid",
+    t: "일간 " + d.dSR.t,
+    text: "일간 " + gzKo(A.s.day) + " · " + gzKo(B.s.day) + " — " + STEM_MEAN[d.dSR.t]
+  });
+  reasons.push({
+    mk: (d.dBR.t === "육합" || d.dBR.t === "삼합" || d.dBR.t === "기운 상생") ? "good" : (d.dBR.t === "충" || d.dBR.t === "형" || d.dBR.t === "파" || d.dBR.t === "같은 지지") ? "bad" : "mid",
+    t: "일지 " + d.dBR.t,
+    text: "일지 " + JI_KO[A.s.day % 12] + " · " + JI_KO[B.s.day % 12] + " — " + BR_MEAN[d.dBR.t]
+  });
+  reasons.push({
+    mk: d.fillA >= 0.26 ? "good" : d.fillA < 0.13 ? "bad" : "mid",
+    t: "오행 보완",
+    text: an + "에게 필요한 " + EGA(A.yong.main) + " " + bn + "의 사주에 " + pct(d.fillA) + "% (평균 20%). " +
+      bn + "에게 필요한 " + EUL(B.yong.main) + " " + IGA(an) + " " + pct(d.fillB) + "% 채웁니다."
+  });
+  reasons.push({
+    mk: d.chung === 0 ? "good" : d.chung === 1 ? "mid" : "bad",
+    t: "충 " + d.chung + "곳",
+    text: d.chung === 0
+      ? "두 사주 사이에 정면으로 부딪히는 충(沖)이 없습니다."
+      : "여덟 글자 사이에 충이 " + d.chung + "곳, 합이 " + d.he + "곳입니다."
+  });
+  reasons.push({
+    mk: d.gap < 0.18 ? "good" : "mid",
+    t: "강약",
+    text: an + " " + (A.st.strong ? "신강" : "신약") + "(" + pct(A.st.ratio) + "%) · " + bn + " " + (B.st.strong ? "신강" : "신약") + "(" + pct(B.st.ratio) + "%) — " +
+      (d.gap < 0.18 ? "기운의 세기가 비슷해 주고받는 힘이 균형적입니다." : "한쪽이 더 강해, 그 사람이 이끄는 구조가 됩니다.")
+  });
+  reasons.push({
+    mk: "mid",
+    t: "역할",
+    text: "십성으로 보면 " + EUNUN(bn) + " " + an + "에게 " + SIKSUNG[d.a2b] + ", " + EUNUN(an) + " " + bn + "에게 " + SIKSUNG[d.b2a] + " 자리입니다."
+  });
+
+  return { grade, goods: goods.slice(0, 3), bads: bads.slice(0, 3), advice, reasons };
+}
+
+/* ---------- 공유 링크 ---------- */
+const GH_BASE = "https://dlqudrjs123456-hub.github.io/saju/";
+function ghLink(){
+  const q = new URLSearchParams();
+  q.set("m", "gh");
+  [1, 2].forEach(n => {
+    const p = (n === 1 ? state.ghA : state.ghB).p;
+    q.set("p" + n, String(p.ly) + String(p.lm).padStart(2, "0") + String(p.ld).padStart(2, "0"));
+    q.set("g" + n, p.gender);
+    if (p.cal === 1){ q.set("l" + n, "1"); if (p.leap) q.set("k" + n, "1"); }
+    if (p.hour !== null) q.set("h" + n, String(p.hour));
+    if (p.name) q.set("n" + n, p.name);
+  });
+  q.set("r", state.ghRel);
+  return GH_BASE + "?" + q.toString();
+}
+
+/* ---------- 결과 렌더 ---------- */
+function ghMiniChart(c, label, rel){
+  const s = c.s, p = c.p;
+  const idx = [[s.year, "년"], [s.month, "월"], [s.day, "일"], [s.hour, "시"]];
+  const cols = idx.filter(x => x[0] !== null).map(([v, lb]) => {
+    const st = v % 10, br = v % 12;
+    return '<div class="gh-col' + (v === s.day ? " is-day" : "") + '">' +
+      '<div class="lb">' + lb + '</div>' +
+      '<div class="g" style="color:' + ELEM_COLOR[GAN_E[st]] + '">' + GAN[st] + '</div>' +
+      '<div class="j">' + JI[br] + '</div></div>';
+  }).join("");
+  const total = c.sc.reduce((a, b) => a + b, 0);
+  const bars = ELEM.map((e, i) => {
+    const v = pct(c.sc[i] / total);
+    return '<div class="gh-bar"><span>' + ELEM_HANJA[i] + '</span>' +
+      '<span class="t"><span class="f" style="width:' + v + '%;background:' + ELEM_COLOR[i] + '"></span></span>' +
+      '<span class="v">' + v + '%</span></div>';
+  }).join("");
+  const birth = (p.cal === 1 ? "음력 " : "양력 ") + p.ly + "." + p.lm + "." + p.ld +
+    (p.cal === 1 ? " (→양 " + p.sy + "." + p.sm + "." + p.sd + ")" : "") +
+    (p.hour === null ? " · 시간 모름" : "");
+  return '<div class="gh-mini"><h4>' + label + '<span>' + gzKo(s.day) + ' 일간 · ' + (c.st.strong ? "신강" : "신약") + '</span></h4>' +
+    '<div class="gh-cols' + (s.hour === null ? " three" : "") + '">' + cols + '</div>' +
+    '<div class="gh-bars">' + bars + '</div>' +
+    '<div class="gh-col" style="border:0;padding:6px 0 0;text-align:left"><span style="font-size:9.5px;color:var(--paper-3)">' + birth + '</span></div></div>';
+}
+
+function renderGh(){
+  const A = state.ghA, B = state.ghB, rel = state.ghRel, R = state.ghRes;
+  const an = A.p.name || "첫 번째 사람", bn = B.p.name || "두 번째 사람";
+  const info = REL_INFO[rel];
+  const ring = 2 * Math.PI * 54;
+  const PARTS = [["stem", "천간 · 속마음"], ["branch", "지지 · 생활 궁합"], ["elem", "오행 · 기운 보완"], ["extra", info.extraLabel]];
+
+  const partsHtml = PARTS.map(([k, lb]) =>
+    '<div class="gh-part"><div class="top"><b>' + lb + '</b><span class="v">' + R.parts[k] + '</span></div>' +
+    '<div class="gh-track"><span class="gh-fill" data-w="' + R.parts[k] + '"></span></div></div>').join("");
+
+  const reasonsHtml = R.reasons.map(r =>
+    '<div class="gh-rsn"><span class="mk ' + r.mk + '">' + r.t + '</span><span>' + r.text + '</span></div>').join("");
+
+  const html =
+    '<div class="gh-head reveal">' +
+      '<div class="gh-who"><span class="nm">' + an + '</span><span class="vs">×</span><span class="nm">' + bn + '</span></div>' +
+      '<span class="gh-relbadge">' + info.name + ' 궁합 · ' + info.han + '</span>' +
+      '<div class="gh-ring">' +
+        '<svg viewBox="0 0 120 120" width="136" height="136" aria-hidden="true">' +
+          '<defs><linearGradient id="ghRingG" x1="0" y1="0" x2="1" y2="1">' +
+            '<stop offset="0" stop-color="#8a6a2f"/><stop offset="1" stop-color="#f0dba8"/></linearGradient></defs>' +
+          '<circle cx="60" cy="60" r="54" fill="none" stroke="rgba(255,255,255,.07)" stroke-width="6"/>' +
+          '<circle cx="60" cy="60" r="54" fill="none" stroke="url(#ghRingG)" stroke-width="6" stroke-linecap="round" ' +
+            'stroke-dasharray="' + ring.toFixed(1) + '" stroke-dashoffset="' + (ring * (1 - R.score / 100)).toFixed(1) + '"/>' +
+        '</svg>' +
+        '<div class="num">' + R.score + '<small>점</small></div>' +
+      '</div>' +
+      '<div class="gh-grade">' + R.grade.g + '<span>' + R.grade.han + '</span></div>' +
+      '<p class="gh-line">' + R.line + '</p>' +
+    '</div>' +
+
+    '<div class="card reveal">' +
+      '<div class="card-h"><h3>네 가지로 본 궁합</h3><span class="han">四觀</span></div>' +
+      '<div class="gh-parts">' + partsHtml + '</div>' +
+      '<div class="gh-pair">' + ghMiniChart(A, an) + ghMiniChart(B, bn) + '</div>' +
+    '</div>' +
+
+    '<div class="card">' +
+      '<div class="card-h"><h3>왜 이 점수인가요</h3><span class="han">根據</span></div>' +
+      '<div class="gh-reasons">' + reasonsHtml + '</div>' +
+    '</div>' +
+
+    '<div class="card">' +
+      '<div class="card-h"><h3>잘 맞는 곳</h3><span class="han">長點</span></div>' +
+      '<ul class="gh-list good">' + R.goods.map(t => '<li>' + t + '</li>').join("") + '</ul>' +
+      '<div class="card-h" style="margin:18px 0 0"><h3>조심할 곳</h3><span class="han">注意</span></div>' +
+      '<ul class="gh-list bad">' + R.bads.map(t => '<li>' + t + '</li>').join("") + '</ul>' +
+    '</div>' +
+
+    '<div class="card">' +
+      '<div class="card-h"><h3>' + info.name + ' 사이, 이렇게 하세요</h3><span class="han">助言</span></div>' +
+      '<div class="gh-advice">' + R.advice.map(t => '<p>' + t + '</p>').join("") + '</div>' +
+    '</div>' +
+
+    '<div class="card">' +
+      '<div class="card-h"><h2>같이 보기 · 보내기</h2><span class="han">共有</span></div>' +
+      '<p class="hint" style="margin:-2px 0 0">아래 링크를 보내면, 받은 사람이 열었을 때 <b>같은 궁합 결과</b>가 그대로 뜹니다. 둘이 같이 보세요.</p>' +
+      '<div class="share-link"><input type="text" id="ghLinkBox" readonly value="' + ghLink().replace(/"/g, "&quot;") + '">' +
+        '<button type="button" id="ghLinkCopy">복사</button></div>' +
+      '<div class="actions" style="margin-top:9px">' +
+        '<button type="button" id="ghShare">링크 보내기</button>' +
+        '<button type="button" id="ghCard">카드 이미지 저장</button>' +
+        '<button type="button" id="ghCopyText">텍스트 복사</button>' +
+        '<button type="button" class="solo" id="ghAgain">두 사람 정보 고치기</button>' +
+      '</div>' +
+    '</div>' +
+
+    '<div class="card">' +
+      '<div class="card-h"><h2>다른 무료 풀이</h2><span class="han">推薦</span></div>' +
+      '<a class="xlink" href="https://dlqudrjs123456-hub.github.io/nyang---tarot/" target="_blank" rel="noopener">' +
+        '<span class="ico" aria-hidden="true">🐈</span><span><b>오늘의 냥타로</b><span>고양이가 뽑아 주는 오늘의 카드 · 연애·일·마음</span></span>' +
+        '<span class="arrow" aria-hidden="true">→</span></a>' +
+      '<div style="height:9px"></div>' +
+      '<a class="xlink" href="https://dlqudrjs123456-hub.github.io/" target="_blank" rel="noopener">' +
+        '<span class="ico" aria-hidden="true">🛵</span><span><b>하루순수익 연구소</b><span>배달·N잡 순수익 계산기와 실전 가이드</span></span>' +
+        '<span class="arrow" aria-hidden="true">→</span></a>' +
+    '</div>';
+
+  const box = $("#ghResult");
+  box.innerHTML = html;
+  box.hidden = false;
+  requestAnimationFrame(() => {
+    box.querySelectorAll(".gh-fill").forEach(el => { el.style.width = el.dataset.w + "%"; });
+  });
+}
+
+/* ---------- 요약 텍스트 · 복사 · 공유 ---------- */
+function ghSummaryText(){
+  const A = state.ghA, B = state.ghB, R = state.ghRes;
+  const an = A.p.name || "첫 번째 사람", bn = B.p.name || "두 번째 사람";
+  const info = REL_INFO[state.ghRel];
+  return [
+    "🔮 2인 궁합 — " + an + " × " + bn + " (" + info.name + ")",
+    "궁합 점수 " + R.score + "점 · " + R.grade.g,
+    R.line,
+    "천간(속마음) " + R.parts.stem + " · 지지(생활) " + R.parts.branch + " · 오행(보완) " + R.parts.elem + " · " + info.extraLabel + " " + R.parts.extra,
+    "",
+    "[잘 맞는 곳]",
+    ...R.goods.map(t => "· " + t.replace(/<[^>]*>/g, "")),
+    "",
+    "[조심할 곳]",
+    ...R.bads.map(t => "· " + t.replace(/<[^>]*>/g, "")),
+    "",
+    "같이 보기 → " + ghLink()
+  ].join("\n");
+}
+
+function ghCopy(text, okMsg){
+  const done = () => toast(okMsg);
+  if (navigator.clipboard && window.isSecureContext){
+    navigator.clipboard.writeText(text).then(done).catch(() => legacyCopyGh(text, done));
+  } else legacyCopyGh(text, done);
+}
+function legacyCopyGh(text, done){
+  try {
+    const ta = document.createElement("textarea");
+    ta.value = text; ta.setAttribute("readonly", "");
+    ta.style.position = "fixed"; ta.style.top = "0"; ta.style.left = "0"; ta.style.opacity = "0";
+    document.body.appendChild(ta); ta.focus(); ta.select(); ta.setSelectionRange(0, text.length);
+    const ok = document.execCommand("copy");
+    ta.remove();
+    if (ok) done(); else { toast("복사가 안 됐어요. 링크를 길게 눌러 복사하세요"); }
+  } catch (e){ toast("복사가 안 됐어요. 링크를 길게 눌러 복사하세요"); }
+}
+
+async function ghShare(){
+  const url = ghLink();
+  const text = ghSummaryText();
+  if (navigator.share){
+    try {
+      await navigator.share({ title: "2인 궁합 — " + (state.ghA.p.name || "나") + " × " + (state.ghB.p.name || "상대"), text, url });
+      return;
+    } catch (e){ if (e && e.name === "AbortError") return; }
+  }
+  ghCopy(url, "링크를 복사했습니다");
+}
+
+/* ---------- 결과 카드 PNG ---------- */
+function ghHexA(hex, a){
+  const h = String(hex).replace("#", "");
+  const n = parseInt(h.length === 3 ? h[0] + h[0] + h[1] + h[1] + h[2] + h[2] : h, 16);
+  return "rgba(" + ((n >> 16) & 255) + "," + ((n >> 8) & 255) + "," + (n & 255) + "," + a + ")";
+}
+function ghWrap(c, text, maxW){
+  const words = String(text).split(" "), lines = [];
+  let line = "";
+  for (const w of words){
+    const t = line ? line + " " + w : w;
+    if (c.measureText(t).width > maxW && line){ lines.push(line); line = w; }
+    else line = t;
+  }
+  if (line) lines.push(line);
+  return lines;
+}
+function ghSaveCard(){
+  const A = state.ghA, B = state.ghB, R = state.ghRes;
+  const an = A.p.name || "첫 번째 사람", bn = B.p.name || "두 번째 사람";
+  const info = REL_INFO[state.ghRel];
+  try {
+    const W = 1080, H = 1350;
+    const cv = document.createElement("canvas");
+    cv.width = W; cv.height = H;
+    const c = cv.getContext("2d");
+    const grd = c.createLinearGradient(0, 0, W, H);
+    grd.addColorStop(0, "#171208"); grd.addColorStop(.55, "#0f0c07"); grd.addColorStop(1, "#0a0806");
+    c.fillStyle = grd; c.fillRect(0, 0, W, H);
+    const rad = c.createRadialGradient(540, 260, 30, 540, 260, 720);
+    rad.addColorStop(0, ghHexA("#c9a34f", .22)); rad.addColorStop(1, "rgba(0,0,0,0)");
+    c.fillStyle = rad; c.fillRect(0, 0, W, H);
+    c.strokeStyle = "rgba(201,163,79,.42)"; c.lineWidth = 3; c.strokeRect(48, 48, W - 96, H - 96);
+
+    const F = "'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif";
+    c.textAlign = "center";
+    c.fillStyle = "rgba(236,216,164,.72)";
+    c.font = "600 26px " + F;
+    c.fillText("무료 사주팔자 풀이 · 宮合 · " + info.name + " 궁합", 540, 132);
+
+    c.fillStyle = "#fbf4e4";
+    c.font = "600 62px " + F;
+    const nm = an + "  ×  " + bn;
+    const nmLines = ghWrap(c, nm, 880);
+    c.fillText(nmLines[0] || nm, 540, 232);
+
+    c.fillStyle = "#f0dba8";
+    c.font = "700 250px " + F;
+    c.fillText(String(R.score), 540, 512);
+    c.fillStyle = "rgba(236,216,164,.75)";
+    c.font = "600 34px " + F;
+    c.fillText("궁합 점수 · 100점 만점", 540, 562);
+
+    c.fillStyle = "#fbf4e4";
+    c.font = "600 46px " + F;
+    c.fillText(R.grade.g, 540, 640);
+
+    c.fillStyle = "rgba(255,255,255,.92)";
+    c.font = "500 38px " + F;
+    const ql = ghWrap(c, "“" + R.line + "”", 840);
+    ql.slice(0, 3).forEach((t, i) => c.fillText(t, 540, 736 + i * 56));
+
+    const parts = [
+      ["천간·속마음", R.parts.stem], ["지지·생활", R.parts.branch],
+      ["오행·보완", R.parts.elem], [info.extraLabel.replace("인연 · ", "인연·"), R.parts.extra]
+    ];
+    parts.forEach((p, i) => {
+      const x = 118 + i * 214;
+      c.fillStyle = "rgba(255,255,255,.55)";
+      c.font = "600 24px " + F;
+      c.fillText(p[0], x + 90, 940);
+      c.fillStyle = "#f0dba8";
+      c.font = "700 40px " + F;
+      c.fillText(String(p[1]), x + 90, 990);
+      c.fillStyle = "rgba(255,255,255,.09)";
+      c.fillRect(x + 8, 1012, 172, 8);
+      c.fillStyle = "#d7b978";
+      c.fillRect(x + 8, 1012, 172 * p[1] / 100, 8);
+    });
+
+    c.textAlign = "left";
+    c.fillStyle = "rgba(255,255,255,.7)";
+    c.font = "500 26px " + F;
+    const g1 = R.goods[0] ? R.goods[0].replace(/<[^>]*>/g, "") : "";
+    ghWrap(c, "+ " + g1, 900).slice(0, 2).forEach((t, i) => c.fillText(t, 92, 1112 + i * 38));
+
+    c.strokeStyle = "rgba(201,163,79,.28)"; c.lineWidth = 2;
+    c.beginPath(); c.moveTo(92, 1200); c.lineTo(988, 1200); c.stroke();
+    c.fillStyle = "rgba(236,216,164,.62)";
+    c.font = "600 26px " + F;
+    c.fillText("dlqudrjs123456-hub.github.io/saju/", 92, 1250);
+    c.fillStyle = "rgba(255,255,255,.36)";
+    c.font = "500 22px " + F;
+    c.fillText("만세력 절기 기준 · 재미로 보는 결과 · 무료 · 로그인 없음", 92, 1288);
+
+    cv.toBlob(blob => {
+      if (!blob){ toast("이미지 저장이 안 돼요. 텍스트 복사를 써 주세요"); return; }
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url; a.download = "gunghap-" + Date.now() + ".png";
+      document.body.appendChild(a); a.click(); document.body.removeChild(a);
+      setTimeout(() => URL.revokeObjectURL(url), 4000);
+      toast("궁합 카드를 저장했어요");
+    }, "image/png");
+  } catch (e){ toast("이미지 저장이 안 돼요. 텍스트 복사를 써 주세요"); }
+}
+
+/* ---------- 입력 폼 · 모드 ---------- */
+const ghF = [{ gender: "남", cal: 0 }, { gender: "남", cal: 0 }];
+
+function ghFillSelects(n){
+  const ySel = $("#g" + n + "Year"), mSel = $("#g" + n + "Month"), hSel = $("#g" + n + "Hour");
+  const nowY = new Date(Date.now() + 9 * 3600000).getUTCFullYear();
+  if (!ySel.options.length){
+    for (let y = nowY; y >= 1940; y--) ySel.add(new Option(y + "년", y));
+    for (let m = 1; m <= 12; m++) mSel.add(new Option(m + "월", m));
+    hSel.add(new Option("시간을 모름", -1));
+    const HN = ["자시(子時) · 23:00~00:59", "축시(丑時) · 01:00~02:59", "인시(寅時) · 03:00~04:59",
+      "묘시(卯時) · 05:00~06:59", "진시(辰時) · 07:00~08:59", "사시(巳時) · 09:00~10:59",
+      "오시(午時) · 11:00~12:59", "미시(未時) · 13:00~14:59", "신시(申時) · 15:00~16:59",
+      "유시(酉時) · 17:00~18:59", "술시(戌時) · 19:00~20:59", "해시(亥時) · 21:00~22:59"];
+    HN.forEach((t, i) => hSel.add(new Option(t, i * 2)));
+  }
+}
+
+function ghFillDays(n){
+  const ySel = $("#g" + n + "Year"), mSel = $("#g" + n + "Month"), dSel = $("#g" + n + "Day");
+  const y = +ySel.value, m = +mSel.value;
+  const prev = +dSel.value || 1;
+  let last;
+  if (ghF[n - 1].cal === 1){
+    const info = lunarSlots(y);
+    let slot = null;
+    if (info){
+      const wantLeap = $("#g" + n + "Leap").checked && info.leap === m;
+      slot = info.slots.find(s => s.m === m && s.leap === wantLeap) || info.slots.find(s => s.m === m && !s.leap);
+    }
+    last = slot ? slot.days : 30;
+  } else {
+    last = new Date(Date.UTC(y, m, 0)).getUTCDate();
+  }
+  dSel.innerHTML = "";
+  for (let d = 1; d <= last; d++) dSel.add(new Option(d + "일", d));
+  dSel.value = Math.min(prev, last);
+}
+
+function ghBindPerson(n){
+  ghFillSelects(n);
+  const ySel = $("#g" + n + "Year"), mSel = $("#g" + n + "Month");
+  if (n === 1){ ySel.value = 1990; mSel.value = 1; } else { ySel.value = 1992; mSel.value = 1; }
+  ghFillDays(n);
+
+  ySel.addEventListener("change", () => ghFillDays(n));
+  mSel.addEventListener("change", () => ghFillDays(n));
+
+  document.querySelectorAll("#g" + n + "Gender button").forEach(b => {
+    b.addEventListener("click", () => {
+      ghF[n - 1].gender = b.dataset.g;
+      document.querySelectorAll("#g" + n + "Gender button").forEach(x => x.setAttribute("aria-pressed", String(x === b)));
+    });
+  });
+  document.querySelectorAll("#g" + n + "Cal button").forEach(b => {
+    b.addEventListener("click", () => {
+      ghF[n - 1].cal = +b.dataset.c;
+      document.querySelectorAll("#g" + n + "Cal button").forEach(x => x.setAttribute("aria-pressed", String(x === b)));
+      $("#g" + n + "LeapRow").hidden = ghF[n - 1].cal !== 1;
+      if (ghF[n - 1].cal !== 1) $("#g" + n + "Leap").checked = false;
+      ghFillDays(n);
+    });
+  });
+  $("#g" + n + "Leap").addEventListener("change", () => ghFillDays(n));
+}
+
+/* 폼 → 사람 데이터 */
+function ghReadPerson(n){
+  const f = ghF[n - 1];
+  const ly = +$("#g" + n + "Year").value, lm = +$("#g" + n + "Month").value, ld = +$("#g" + n + "Day").value;
+  const hRaw = +$("#g" + n + "Hour").value;
+  const hour = hRaw < 0 ? null : hRaw;
+  const name = ($("#g" + n + "Name").value || "").trim().slice(0, 12);
+  let sy = ly, sm = lm, sd = ld, leap = false, note = "";
+  if (f.cal === 1){
+    const wantLeap = $("#g" + n + "Leap").checked;
+    const sol = lunarToSolar(ly, lm, ld, wantLeap);
+    if (!sol) throw new Error((n === 1 ? "첫 번째" : "두 번째") + " 사람의 음력 날짜가 달력에 없습니다. " + lm + "월 " + ld + "일을 확인해 주세요.");
+    sy = sol.y; sm = sol.m; sd = sol.d; leap = sol.leap;
+    if (wantLeap && !leap) note = "그해에는 윤달이 없어 그 달 그대로 계산했어요.";
+  }
+  return { ly, lm, ld, sy, sm, sd, hour, name, gender: f.gender, cal: f.cal, lunar: f.cal === 1, leap, note };
+}
+
+function ghRun(){
+  let p1, p2;
+  try { p1 = ghReadPerson(1); p2 = ghReadPerson(2); }
+  catch (e){ toast(e.message); return; }
+  const A = ghChart(p1), B = ghChart(p2);
+  const rel = state.ghRel;
+  const d = ghAnalyze(A, B, rel);
+  const T = ghText(A, B, d, rel, d.score);
+  state.ghA = A; state.ghB = B;
+  state.ghRes = {
+    score: d.score, grade: ghGradeG(d.score), line: ghOneLine(A, B, d, rel),
+    parts: d.parts, goods: T.goods, bads: T.bads, advice: T.advice, reasons: T.reasons
+  };
+  renderGh();
+  const notes = [p1.note, p2.note].filter(Boolean);
+  if (notes.length) toast(notes[0]);
+  $("#ghResult").scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+function setMode(m){
+  state.mode = m;
+  $("#modeSolo").hidden = m !== "solo";
+  $("#modeGh").hidden = m !== "gh";
+  document.querySelectorAll("#modeBar button").forEach(b =>
+    b.setAttribute("aria-selected", String(b.dataset.mode === m)));
+  try {
+    if (m === "gh") history.replaceState(null, "", location.pathname + location.search + "#gunghap");
+    else {
+      const q = new URLSearchParams(location.search);
+      q.delete("m");
+      const qs = q.toString();
+      history.replaceState(null, "", location.pathname + (qs ? "?" + qs : "") + "#saju");
+    }
+  } catch (e){}
+}
+
+function ghFillFormFrom(p, n){
+  $("#g" + n + "Name").value = p.name || "";
+  ghF[n - 1].gender = p.gender;
+  document.querySelectorAll("#g" + n + "Gender button").forEach(b =>
+    b.setAttribute("aria-pressed", String(b.dataset.g === p.gender)));
+  ghF[n - 1].cal = p.cal;
+  document.querySelectorAll("#g" + n + "Cal button").forEach(b =>
+    b.setAttribute("aria-pressed", String(+b.dataset.c === p.cal)));
+  $("#g" + n + "LeapRow").hidden = p.cal !== 1;
+  $("#g" + n + "Year").value = p.ly;
+  $("#g" + n + "Month").value = p.lm;
+  $("#g" + n + "Leap").checked = !!p.leap;
+  ghFillDays(n);
+  $("#g" + n + "Day").value = p.ld;
+  $("#g" + n + "Hour").value = (p.hour === null || p.hour === undefined) ? -1 : p.hour;
+}
+
+/* ?m=gh&p1=19900101&g1=남&h1=12&n1=병건&l1=1&k1=1&p2=...&r=love */
+function applyGhQuery(){
+  const q = new URLSearchParams(location.search);
+  if (q.get("m") !== "gh") return false;
+  const read = n => {
+    const raw = q.get("p" + n);
+    if (!raw || !/^\d{8}$/.test(raw)) return null;
+    const ly = +raw.slice(0, 4), lm = +raw.slice(4, 6), ld = +raw.slice(6, 8);
+    if (ly < 1940 || ly > 2026 || lm < 1 || lm > 12 || ld < 1 || ld > 31) return null;
+    const cal = q.get("l" + n) === "1" ? 1 : 0;
+    const leap = cal === 1 && q.get("k" + n) === "1";
+    const h = q.get("h" + n);
+    const hour = (h === null || h === "" || isNaN(+h) || +h < 0) ? null : +h;
+    const name = (q.get("n" + n) || "").slice(0, 12);
+    const gender = q.get("g" + n) === "여" ? "여" : "남";
+    return { ly, lm, ld, cal, leap, hour, name, gender };
+  };
+  const P1 = read(1), P2 = read(2);
+  if (!P1 || !P2) return false;
+  const r = q.get("r");
+  state.ghRel = REL_INFO[r] ? r : "love";
+  document.querySelectorAll("#ghRel button").forEach(b =>
+    b.setAttribute("aria-pressed", String(b.dataset.r === state.ghRel)));
+  setMode("gh");
+  ghFillFormFrom(P1, 1);
+  ghFillFormFrom(P2, 2);
+  ghRun();
+  return true;
+}
+
+function ghInit(){
+  Object.assign(state, { mode: "solo", ghA: null, ghB: null, ghRel: "love", ghRes: null });
+
+  ghBindPerson(1);
+  ghBindPerson(2);
+
+  document.querySelectorAll("#ghRel button").forEach(b => {
+    b.addEventListener("click", () => {
+      state.ghRel = b.dataset.r;
+      document.querySelectorAll("#ghRel button").forEach(x => x.setAttribute("aria-pressed", String(x === b)));
+      if (state.ghRes) ghRun();
+    });
+  });
+
+  $("#ghForm").addEventListener("submit", e => { e.preventDefault(); ghRun(); });
+
+  document.querySelectorAll("#modeBar button").forEach(b => {
+    b.addEventListener("click", () => {
+      setMode(b.dataset.mode);
+      if (b.dataset.mode === "gh") $("#ghInputCard").scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  });
+
+  $("#ghResult").addEventListener("click", e => {
+    const id = e.target && e.target.id;
+    if (id === "ghLinkCopy"){
+      const v = $("#ghLinkBox").value;
+      ghCopy(v, "공유 링크를 복사했습니다");
+    } else if (id === "ghShare"){
+      ghShare();
+    } else if (id === "ghCard"){
+      ghSaveCard();
+    } else if (id === "ghCopyText"){
+      ghCopy(ghSummaryText(), "궁합 요약을 복사했습니다");
+    } else if (id === "ghAgain"){
+      $("#ghInputCard").scrollIntoView({ behavior: "smooth", block: "start" });
+      $("#g1Name").focus({ preventScroll: true });
+    }
+  });
+
+  const dl = $("#ghNames");
+  try {
+    readHistory().forEach(x => { if (x.name) dl.appendChild(new Option(x.name)); });
+  } catch (e){}
+}
+
 /* ---------- 시동 ---------- */
+ghInit();
 initForm();
 setTimeout(tidyAds, 2600);
 

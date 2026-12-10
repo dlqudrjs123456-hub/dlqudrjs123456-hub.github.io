@@ -2403,6 +2403,8 @@ function renderGh(){
         '<button type="button" id="ghCopyText">텍스트 복사</button>' +
         '<button type="button" class="solo" id="ghAgain">두 사람 정보 고치기</button>' +
       '</div>' +
+      '<pre id="ghCopyBox" class="copy-fallback" hidden></pre>' +
+      '<p id="ghCopyHint" class="copy-hint" hidden>위 글을 길게 눌러 전체 선택 → 복사하세요.</p>' +
     '</div>' +
 
     '<div class="card">' +
@@ -2447,11 +2449,20 @@ function ghSummaryText(){
 
 function ghCopy(text, okMsg){
   const done = () => toast(okMsg);
+  const fail = () => {
+    const box = $("#ghCopyBox"), hint = $("#ghCopyHint");
+    if (box){
+      box.textContent = text; box.hidden = false;
+      try { box.scrollIntoView({ block: "nearest", behavior: "smooth" }); } catch (e){}
+    }
+    if (hint) hint.hidden = false;
+    toast("아래 글을 길게 눌러 복사하세요");
+  };
   if (navigator.clipboard && window.isSecureContext){
-    navigator.clipboard.writeText(text).then(done).catch(() => legacyCopyGh(text, done));
-  } else legacyCopyGh(text, done);
+    navigator.clipboard.writeText(text).then(done).catch(() => legacyCopyGh(text, done, fail));
+  } else legacyCopyGh(text, done, fail);
 }
-function legacyCopyGh(text, done){
+function legacyCopyGh(text, done, fail){
   try {
     const ta = document.createElement("textarea");
     ta.value = text; ta.setAttribute("readonly", "");
@@ -2459,8 +2470,8 @@ function legacyCopyGh(text, done){
     document.body.appendChild(ta); ta.focus(); ta.select(); ta.setSelectionRange(0, text.length);
     const ok = document.execCommand("copy");
     ta.remove();
-    if (ok) done(); else { toast("복사가 안 됐어요. 링크를 길게 눌러 복사하세요"); }
-  } catch (e){ toast("복사가 안 됐어요. 링크를 길게 눌러 복사하세요"); }
+    if (ok) done(); else fail();
+  } catch (e){ fail(); }
 }
 
 async function ghShare(){
@@ -2774,6 +2785,7 @@ function ghInit(){
 
   $("#ghResult").addEventListener("click", e => {
     const id = e.target && e.target.id;
+    if (id === "ghLinkBox"){ try { e.target.select(); } catch (err){} return; }
     if (id === "ghLinkCopy"){
       const v = $("#ghLinkBox").value;
       ghCopy(v, "공유 링크를 복사했습니다");

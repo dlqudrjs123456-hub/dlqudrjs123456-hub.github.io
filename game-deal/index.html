@@ -175,6 +175,24 @@ footer .fnav a{color:var(--tx2)}
 footer p{margin:6px 0}
 
 .ad-slot{margin:22px 0 0; min-height:0}
+
+/* 관련 서비스 이동 */
+.relx{display:grid; gap:9px; margin-top:2px}
+.relx a{
+  display:flex; align-items:center; gap:11px; min-width:0;
+  background:var(--card2); border:1px solid var(--line); border-radius:14px;
+  padding:12px 13px; transition:border-color .12s ease,transform .12s ease;
+}
+.relx a:hover{border-color:var(--line2); transform:translateY(-1px)}
+.relx .i{
+  flex:0 0 auto; width:38px; height:38px; border-radius:12px; display:grid; place-items:center;
+  font-size:18px; background:rgba(79,131,255,.12); border:1px solid rgba(79,131,255,.26);
+}
+.relx .t{min-width:0}
+.relx b{display:block; font-size:14px; font-weight:800; letter-spacing:-.02em; color:var(--tx)}
+.relx small{display:block; margin-top:2px; font-size:11.6px; font-weight:600; color:var(--tx3); line-height:1.45}
+.relx .go{margin-left:auto; flex:0 0 auto; color:var(--tx2); font-size:15px; font-style:normal}
+@media (min-width:720px){.relx{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:520px){
   .hd nav{display:none}
   .cta .btn{width:100%}
@@ -423,11 +441,31 @@ footer p{margin:6px 0}
     </div>
   </section>
 
+  <section>
+    <div class="sec-h"><h2>시세만 보러 왔다면, 같이 보면 좋은 무료 도구</h2><span>다른 사이트로 이동하지 않고 여기서 바로</span></div>
+    <div class="panel">
+      <div class="relx">
+        <a href="https://dlqudrjs123456-hub.github.io/saju/">
+          <span class="i" aria-hidden="true">🔮</span>
+          <span class="t"><b>사주팔자 무료 풀이 · 2인 궁합</b><small>생년월일시로 보는 2026년 재물·사업·연애운, 만세력 여덟 글자</small></span>
+          <span class="go" aria-hidden="true">→</span>
+        </a>
+        <a href="https://dlqudrjs123456-hub.github.io/delivery-calc/">
+          <span class="i" aria-hidden="true">🛵</span>
+          <span class="t"><b>배달·N잡 순수익 계산기</b><small>기름값·수수료·세금 빼고 진짜 남는 돈과 5월 환급액</small></span>
+          <span class="go" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
   <footer>
     <div class="fnav">
       <a href="mapleland.html">메이플랜드 메소 시세</a>
       <a href="lineage-m.html">리니지M·클래식 시세</a>
       <a href="idfarm-fee.html">아이디팜 수수료</a>
+      <a href="https://dlqudrjs123456-hub.github.io/saju/">사주팔자 무료 풀이</a>
+      <a href="https://dlqudrjs123456-hub.github.io/delivery-calc/">순수익 계산기</a>
       <a href="https://dlqudrjs123456-hub.github.io/">하루순수익 연구소</a>
       <a href="https://dlqudrjs123456-hub.github.io/about.html">소개</a>
       <a href="https://dlqudrjs123456-hub.github.io/privacy.html">개인정보처리방침</a>

@@ -195,8 +195,9 @@ h1{font-size:clamp(28px,6.2vw,44px);line-height:1.24;letter-spacing:-.045em;marg
   .card{flex-direction:row;flex-wrap:wrap;padding:15px 15px 14px;gap:0}
   .card-top{width:100%;margin-bottom:7px}
   .card h3{font-size:16px;margin-bottom:5px;width:100%}
-  .card p{font-size:13.5px}
-  .card .read{margin-top:7px}
+  .card p{font-size:13.5px;width:100%;flex:1 1 100%}
+  .card .read{margin-top:7px;width:100%}
+  .section-head{flex-wrap:wrap;gap:6px 12px}
 }
 
 /* ── 기사 대표 그림 ──────────────────── */

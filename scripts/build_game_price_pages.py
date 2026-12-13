@@ -1332,6 +1332,7 @@ def bump_date_modified(files, date_str):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--date", help="lastmod/dateModified로 쓸 날짜 (YYYY-MM-DD). 기본은 prices.json updatedAt 날짜")
+    ap.add_argument("--published", help="새로 만드는 페이지에 넣을 datePublished (기존 파일에 값이 있으면 그 값을 유지)")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
 
@@ -1354,8 +1355,8 @@ def main():
     written = []
     for g in games:
         out = OUT_DIR / f'price-{g["id"]}.html'
-        date_pub = date_mod
-        if out.exists():
+        date_pub = args.published or date_mod
+        if out.exists() and not args.published:
             mm = re.search(r'"datePublished": "(\d{4}-\d{2}-\d{2})"', out.read_text(encoding="utf-8"))
             if mm:
                 date_pub = mm.group(1)

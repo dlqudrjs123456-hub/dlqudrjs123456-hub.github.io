@@ -138,6 +138,12 @@
 
   .legend{font-size:13.5px;color:var(--ink-2);margin:16px 0 0;line-height:1.85}
   .legend b{color:var(--ink)}
+
+  /* 게임별 전용 시세 페이지 바로가기 */
+  .plinks{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0 0}
+  .plinks a{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:700;color:var(--ink-2);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:8px 13px;text-decoration:none;line-height:1.4}
+  .plinks a:hover{color:var(--brand-ink);border-color:var(--line-strong)}
+  .plinks a .mn{font-size:11.5px;font-weight:700;color:var(--ink-3)}
   .sponsor-note{font-size:12.5px;color:var(--ink-3);margin:10px 0 0;line-height:1.75}
 
   .tips{margin:6px 0 0}
@@ -216,16 +222,16 @@
       "@type": "ItemList",
       "name": "게임머니 사이트별 시세표 — 게임 10종",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "메이플스토리 메소 시세", "url": "https://dlqudrjs123456-hub.github.io/game-info/prices.html#maple-story" },
-        { "@type": "ListItem", "position": 2, "name": "메이플스토리월드 메소 시세", "url": "https://dlqudrjs123456-hub.github.io/game-info/prices.html#maple-world" },
-        { "@type": "ListItem", "position": 3, "name": "메이플랜드 메소 시세", "url": "https://dlqudrjs123456-hub.github.io/game-info/prices.html#mapleland" },
-        { "@type": "ListItem", "position": 4, "name": "리니지 클래식 아데나 시세", "url": "https://dlqudrjs123456-hub.github.io/game-info/prices.html#lineage-classic" },
-        { "@type": "ListItem", "position": 5, "name": "리니지M 다이아 시세", "url": "https://dlqudrjs123456-hub.github.io/game-info/prices.html#lineage-m" },
-        { "@type": "ListItem", "position": 6, "name": "리니지W 다이아 시세", "url": "https://dlqudrjs123456-hub.github.io/game-info/prices.html#lineage-w" },
-        { "@type": "ListItem", "position": 7, "name": "아이온2 키나 시세", "url": "https://dlqudrjs123456-hub.github.io/game-info/prices.html#aion2" },
-        { "@type": "ListItem", "position": 8, "name": "로스트아크 골드 시세", "url": "https://dlqudrjs123456-hub.github.io/game-info/prices.html#lostark" },
-        { "@type": "ListItem", "position": 9, "name": "던전앤파이터 골드 시세", "url": "https://dlqudrjs123456-hub.github.io/game-info/prices.html#dungeon-fighter" },
-        { "@type": "ListItem", "position": 10, "name": "오딘 다이아 시세", "url": "https://dlqudrjs123456-hub.github.io/game-info/prices.html#odin" }
+        { "@type": "ListItem", "position": 1, "name": "메이플스토리 메소 시세", "url": "https://dlqudrjs123456-hub.github.io/game-info/price-maple-story.html" },
+        { "@type": "ListItem", "position": 2, "name": "메이플스토리월드 메소 시세", "url": "https://dlqudrjs123456-hub.github.io/game-info/price-maple-world.html" },
+        { "@type": "ListItem", "position": 3, "name": "메이플랜드 메소 시세", "url": "https://dlqudrjs123456-hub.github.io/game-info/price-mapleland.html" },
+        { "@type": "ListItem", "position": 4, "name": "리니지 클래식 아데나 시세", "url": "https://dlqudrjs123456-hub.github.io/game-info/price-lineage-classic.html" },
+        { "@type": "ListItem", "position": 5, "name": "리니지M 다이아 시세", "url": "https://dlqudrjs123456-hub.github.io/game-info/price-lineage-m.html" },
+        { "@type": "ListItem", "position": 6, "name": "리니지W 다이아 시세", "url": "https://dlqudrjs123456-hub.github.io/game-info/price-lineage-w.html" },
+        { "@type": "ListItem", "position": 7, "name": "아이온2 키나 시세", "url": "https://dlqudrjs123456-hub.github.io/game-info/price-aion2.html" },
+        { "@type": "ListItem", "position": 8, "name": "로스트아크 골드 시세", "url": "https://dlqudrjs123456-hub.github.io/game-info/price-lostark.html" },
+        { "@type": "ListItem", "position": 9, "name": "던전앤파이터 골드 시세", "url": "https://dlqudrjs123456-hub.github.io/game-info/price-dungeon-fighter.html" },
+        { "@type": "ListItem", "position": 10, "name": "오딘 다이아 시세", "url": "https://dlqudrjs123456-hub.github.io/game-info/price-odin.html" }
       ]
     }
   ]
@@ -304,6 +310,23 @@
       단가 기준이 사이트끼리 다르면(예: 아이디팜 1,000 아데나 · 아이템매니아 1만 아데나) 같은 단위로 환산해 비교하고, 환산 전 금액을 작은 글씨로 함께 남겼습니다. 같은 서버라도 수량·판매자 등급에 따라 값이 달라지고, 매물이 팔리면 다음 값으로 바뀝니다. 실제 결제 금액은 각 사이트 링크에서 확인하세요.
     </p>
     <p class="legend"><b>데이터 구조:</b> 이 표는 <a href="../game-deal/prices.json">/game-deal/prices.json</a> 하나를 불러와 그립니다. 시세 스크립트가 이 파일만 갱신하면 두 사이트 값과 갱신 시각이 함께 바뀌고, 갱신되지 않은 값을 ‘실시간’으로 표시하지 않습니다.</p>
+
+    <div class="sec-title">
+      <h2>게임별 서버별 시세 상세 페이지</h2>
+      <span>게임 이름·서버 이름으로 검색해 들어오는 분들께</span>
+    </div>
+    <nav class="plinks" aria-label="게임별 시세 상세 페이지">
+      <a href="price-maple-story.html">메이플스토리 <span class="mn">메소</span></a>
+      <a href="price-maple-world.html">메이플스토리월드 <span class="mn">메소</span></a>
+      <a href="price-mapleland.html">메이플랜드 <span class="mn">메소</span></a>
+      <a href="price-lineage-classic.html">리니지 클래식 <span class="mn">아데나</span></a>
+      <a href="price-lineage-m.html">리니지M <span class="mn">다이아</span></a>
+      <a href="price-lineage-w.html">리니지W <span class="mn">다이아</span></a>
+      <a href="price-aion2.html">아이온2 <span class="mn">키나</span></a>
+      <a href="price-lostark.html">로스트아크 <span class="mn">골드</span></a>
+      <a href="price-dungeon-fighter.html">던전앤파이터 <span class="mn">골드</span></a>
+      <a href="price-odin.html">오딘 <span class="mn">다이아</span></a>
+    </nav>
 
     <section class="tips" id="tips" aria-labelledby="tipsTitle">
       <div class="sec-title">
@@ -623,6 +646,7 @@
     var detail = g.detailUrl
       ? '<a class="btn-ghost" href="' + esc(g.detailUrl) + '">' + esc(g.detailLabel || '상세 시세') + ' →</a>'
       : '';
+    var dedicated = '<a class="btn-ghost" href="price-' + esc(g.id) + '.html">서버별 시세 상세·검색 페이지 →</a>';
 
     var meta = '서버별 단가 비교 · 아이디팜 확인 ' + esc((g.idfarm && g.idfarm.checkedAt) || '') +
       (g.itemmania ? ' / 아이템매니아 ' + esc(g.itemmania.quoteDate) + ' 시세(' + esc(g.itemmania.checkedAt) + ' 확인)' : ' / 아이템매니아 시세 없음');
@@ -640,7 +664,7 @@
       '<tbody>' + body + '</tbody></table></div>' +
       '<div class="p-rows">' + mrows + '</div>' +
       (g.note ? '<p class="note">' + esc(g.note) + '</p>' : '') +
-      '<div class="actions">' + partner + imBtn + detail + '</div>' +
+      '<div class="actions">' + partner + imBtn + dedicated + detail + '</div>' +
       '<p class="checked">' + checked + '</p>' +
       '</section>';
   }

@@ -38,9 +38,14 @@
   .doc th,.doc td{padding:12px 10px;line-height:1.6}
   .doc td:first-child{font-weight:700;color:var(--ink);white-space:nowrap}
   .doc td a{font-weight:600}
+  #prices .doc a{word-break:normal;overflow-wrap:break-word}
+  #prices .doc td{padding:13px 8px}
+  #prices .doc td:nth-child(2){white-space:nowrap;color:var(--ink-2);font-weight:600}
   .table-caption{line-height:1.7;margin-top:-12px}
-  .checklist li{padding:14px 16px;line-height:1.7}
-  .checklist li .why{line-height:1.7;margin-top:4px}
+  .checklist li{display:grid;grid-template-columns:18px 1fr;column-gap:11px;row-gap:3px;align-items:start;padding:15px 17px;line-height:1.7}
+  .checklist li::before{grid-column:1;grid-row:1 / span 2;margin-top:3px}
+  .checklist li b{grid-column:2;grid-row:1;line-height:1.55;font-size:15.5px}
+  .checklist li .why{grid-column:2;grid-row:2;display:block;font-size:13.5px;line-height:1.78;margin-top:0}
   .game-strip{gap:9px;margin:18px 0 8px}
   .game-strip a{padding:9px 13px;font-size:14px}
   @media (max-width:600px){
@@ -239,18 +244,18 @@
     <div class="doc" style="max-width:none">
       <div class="table-wrap">
         <table>
-          <thead><tr><th>게임</th><th>게임머니</th><th>단가 표기</th><th>서버별 시세</th></tr></thead>
+          <thead><tr><th>게임</th><th>단가 기준</th><th>서버별 시세</th></tr></thead>
           <tbody>
-            <tr><td>메이플스토리</td><td>메소</td><td>1억 메소당</td><td><a href="prices.html#maple-story">에오스·엘리시움·루나·스카니아 →</a></td></tr>
-            <tr><td>메이플스토리월드</td><td>메소</td><td>100만·1억 메소당</td><td><a href="prices.html#maple-world">플래닛·어스·포텐셜 →</a></td></tr>
-            <tr><td>메이플랜드</td><td>메소</td><td>100만 메소당</td><td><a href="prices.html#mapleland">서버전체·일반 →</a></td></tr>
-            <tr><td>리니지 클래식</td><td>아데나</td><td>1,000 아데나당</td><td><a href="prices.html#lineage-classic">데포로쥬·켄라우헬·아덴 →</a></td></tr>
-            <tr><td>리니지M</td><td>다이아</td><td>1,000 다이아당</td><td><a href="prices.html#lineage-m">오렌4·그림리퍼2 →</a></td></tr>
-            <tr><td>리니지W</td><td>다이아</td><td>1,000 다이아당</td><td><a href="prices.html#lineage-w">알폰스1·데스나이트01 →</a></td></tr>
-            <tr><td>아이온2</td><td>키나</td><td>1,000만 키나당</td><td><a href="prices.html#aion2">월드거래소·시엘·오다르 →</a></td></tr>
-            <tr><td>로스트아크</td><td>골드</td><td>1만 골드당</td><td><a href="prices.html#lostark">서버전체·카단·실리안 →</a></td></tr>
-            <tr><td>던전앤파이터</td><td>골드</td><td>100만 골드당</td><td><a href="prices.html#dungeon-fighter">카인·통합서버 →</a></td></tr>
-            <tr><td>오딘: 발할라 라이징</td><td>다이아</td><td>1만 다이아당</td><td><a href="prices.html#odin">로키8·에기르2·오딘4 →</a></td></tr>
+            <tr><td>메이플스토리</td><td>1억 메소당</td><td><a href="prices.html#maple-story">에오스·엘리시움·루나·스카니아</a></td></tr>
+            <tr><td>메이플스토리월드</td><td>100만·1억 메소당</td><td><a href="prices.html#maple-world">플래닛·어스·포텐셜</a></td></tr>
+            <tr><td>메이플랜드</td><td>100만 메소당</td><td><a href="prices.html#mapleland">서버전체·일반</a></td></tr>
+            <tr><td>리니지 클래식</td><td>1,000 아데나당</td><td><a href="prices.html#lineage-classic">데포로쥬·켄라우헬·아덴</a></td></tr>
+            <tr><td>리니지M</td><td>1,000 다이아당</td><td><a href="prices.html#lineage-m">오렌4·그림리퍼2</a></td></tr>
+            <tr><td>리니지W</td><td>1,000 다이아당</td><td><a href="prices.html#lineage-w">알폰스1·데스나이트01</a></td></tr>
+            <tr><td>아이온2</td><td>1,000만 키나당</td><td><a href="prices.html#aion2">월드거래소·시엘·오다르</a></td></tr>
+            <tr><td>로스트아크</td><td>1만 골드당</td><td><a href="prices.html#lostark">서버전체·카단·실리안</a></td></tr>
+            <tr><td>던전앤파이터</td><td>100만 골드당</td><td><a href="prices.html#dungeon-fighter">카인·통합서버</a></td></tr>
+            <tr><td>오딘: 발할라 라이징</td><td>1만 다이아당</td><td><a href="prices.html#odin">로키8·에기르2·오딘4</a></td></tr>
           </tbody>
         </table>
       </div>

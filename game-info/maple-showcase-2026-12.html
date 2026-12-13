@@ -51,9 +51,10 @@
   .prose .num-cell{font-size:13.5px}
   .prose ol{padding-left:22px}
   .prose ol li{margin-bottom:14px;line-height:1.86}
-  .prose .checklist li{padding:15px 17px}
-  .prose .checklist li b{font-size:15.5px;line-height:1.55}
-  .prose .checklist li .why{line-height:1.78;margin-top:5px}
+  .prose .checklist li{display:grid;grid-template-columns:18px 1fr;column-gap:11px;row-gap:3px;align-items:start;padding:15px 17px}
+  .prose .checklist li::before{grid-column:1;grid-row:1 / span 2;margin-top:4px}
+  .prose .checklist li b{grid-column:2;grid-row:1;font-size:15.5px;line-height:1.55}
+  .prose .checklist li .why{grid-column:2;grid-row:2;display:block;line-height:1.78;margin-top:0}
   .prose .callout{padding:17px 19px;line-height:1.85}
   .prose .callout p{line-height:1.85;margin-bottom:6px}
   .prose .table-caption{font-size:13px;line-height:1.75;margin-top:-14px}
@@ -64,7 +65,7 @@
     .prose table{font-size:13.5px}
     .prose th,.prose td{padding:11px 8px}
     .prose td:first-child{font-weight:750}
-    .prose .num-cell{font-size:12.5px;white-space:normal}
+    .prose .num-cell{font-size:12px;white-space:nowrap}
   }
 </style>
 <script type="application/ld+json">
@@ -157,7 +158,8 @@
     <header class="article-head">
       <span class="tag update">업데이트 요약</span>
       <h1>메이플 겨울 쇼케이스 '셀렉션'<br>핵심만 정리했습니다</h1>
-      <p class="dek">2026년 12월 12일 킨텍스에서 열린 <b>2026 메이플스토리 윈터 쇼케이스 '셀렉션(SELECTION)'</b>에서 <b>최고 레벨 350 확장</b>, <b>전 직업 자유 전직</b>, 네 번째 6차 스킬 코어 <b>어셈블 14종</b>이 발표됐습니다. 업데이트는 <b>2026-12-17 · 2027-01-21 · 2027-02-18</b> 세 차례로 나뉩니다. 발표된 일정과 수치만 표로 모았습니다.</p>
+      <p class="dek">2026년 12월 12일 킨텍스에서 열린 <b>2026 메이플스토리 윈터 쇼케이스 '셀렉션(SELECTION)'</b>에서 <b>최고 레벨 350 확장</b>, <b>전 직업 자유 전직</b>, 네 번째 6차 스킬 코어 <b>어셈블 14종</b>이 발표됐습니다.</p>
+      <p class="dek">업데이트는 <b>2026-12-17 · 2027-01-21 · 2027-02-18</b> 세 차례로 나뉩니다. 발표된 일정과 수치만 표로 모았습니다.</p>
       <div class="byline"><b>이득 연구소</b><span>·</span><span>2026년 12월 13일</span><span>·</span><span>약 11분</span><span>·</span><span>근거: 게임사 공식 발표·보도 5건</span></div>
     </header>
 

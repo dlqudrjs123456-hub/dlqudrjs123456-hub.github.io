@@ -48,7 +48,7 @@
   .sec-title h2{font-size:clamp(19px,3vw,23px);letter-spacing:-.035em;margin:0;font-weight:820;line-height:1.35}
   .sec-title span{font-size:12.5px;color:var(--ink-3)}
 
-  .sum-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:10px}
+  .sum-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(176px,1fr));gap:10px}
   .sum-card{
     display:flex;flex-direction:column;gap:5px;text-align:left;font:inherit;cursor:pointer;
     background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:13px 14px;
@@ -82,7 +82,7 @@
   .hl .v{font-size:14.5px;font-weight:800;color:var(--ink);font-variant-numeric:tabular-nums}
   .hl .v em{font-style:normal;color:var(--brand-ink)}
 
-  .p-table{width:100%;border-collapse:collapse;font-size:14.5px}
+  .p-table{width:100%;max-width:720px;border-collapse:collapse;font-size:14.5px}
   .p-table th,.p-table td{padding:11px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
   .p-table th{font-size:12px;color:var(--ink-3);font-weight:800;background:var(--surface-2);letter-spacing:.01em}
   .p-table th.num,.p-table td.num{text-align:right}
@@ -130,7 +130,11 @@
     .sum-grid{grid-template-columns:repeat(2,1fr);gap:8px}
     .sum-card{padding:11px 12px}
     .sum-card .pr{font-size:16px}
-    .hl{padding:9px 11px}
+    .hl{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 12px}
+    .hl .k{margin:0;flex:none}
+    .hl .v{text-align:right;font-size:14px}
+    .hl .v br{display:none}
+    .hl .v > span{margin-left:5px}
   }
 </style>
 <script type="application/ld+json">

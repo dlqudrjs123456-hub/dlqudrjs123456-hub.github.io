@@ -149,6 +149,19 @@
   .tipcard p{margin:0;font-size:13.5px;color:var(--ink-2);line-height:1.8}
   .tipcard a{font-weight:700}
 
+  /* ── 쿠팡 파트너스 게이밍 기어 ─────────────────── */
+  .gear{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:8px 0 4px}
+  @media (max-width:900px){.gear{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:430px){.gear{grid-template-columns:1fr}}
+  .gear-card{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:15px 16px;text-decoration:none;color:inherit;transition:border-color .15s ease,transform .15s ease}
+  .gear-card:hover{border-color:var(--line-strong);transform:translateY(-1px);color:inherit}
+  .gear-card .kind{font-size:11.5px;font-weight:800;color:var(--tag-gear);background:var(--tag-gear-bg);border-radius:999px;padding:2px 9px;align-self:flex-start;line-height:1.7;margin-bottom:8px}
+  .gear-card .nm{font-size:14.5px;font-weight:800;line-height:1.5;letter-spacing:-.02em;color:var(--ink);word-break:keep-all}
+  .gear-card .pr{margin-top:7px;font-size:16px;font-weight:850;color:var(--brand-ink);font-variant-numeric:tabular-nums}
+  .gear-card .pr em{font-style:normal;font-size:12px;font-weight:700;color:var(--ink-3);margin-left:4px}
+  .gear-card .go{margin-top:10px;font-size:12.5px;font-weight:700;color:var(--ink-3)}
+  .ad-note{font-size:12.5px;color:var(--ink-3);margin:12px 0 0;line-height:1.8}
+
   #priceApp[data-state="loading"] .panel,#priceApp[data-state="loading"] .sum-grid{opacity:.6}
   @media (min-width:601px){
     .p-table{table-layout:fixed}
@@ -315,6 +328,40 @@
         </div>
       </div>
       <p class="sponsor-note" id="disclosure"><b>광고·제휴 안내:</b> 게임별 아이디팜 링크는 아이디팜 파트너스 활동의 일부로 수수료를 받을 수 있습니다. 아이템매니아 링크는 제휴 링크가 아니며 수수료를 받지 않습니다. 링크에서 확인하는 가격은 각 사이트에 직접 접속한 것과 같습니다. 게임 계정·게임머니 거래는 19세 미만은 이용할 수 없습니다.</p>
+    </section>
+
+    <section class="tips" id="gear" aria-labelledby="gearTitle">
+      <div class="sec-title">
+        <h2 id="gearTitle">게이밍 기어, 지금 많이 사는 4종</h2>
+        <a class="more" href="fee-compare.html">4사 수수료 비교 →</a>
+      </div>
+      <div class="gear">
+        <a class="gear-card" href="https://link.coupang.com/a/jrR0RUVP08" target="_blank" rel="noopener noreferrer sponsored">
+          <span class="kind">게이밍 마우스</span>
+          <span class="nm">로지텍 G102IC 2세대 LIGHTSYNC 유선 마우스, 블랙</span>
+          <span class="pr">23,150원</span>
+          <span class="go">쿠팡에서 보기 →</span>
+        </a>
+        <a class="gear-card" href="https://link.coupang.com/a/jrR3ArpuiO" target="_blank" rel="noopener noreferrer sponsored">
+          <span class="kind">기계식 키보드</span>
+          <span class="nm">앱코 3모드 퀵스압 유무선 기계식 키보드, 마일드 블루, A108K</span>
+          <span class="pr">66,000원<em>정가 185,000원</em></span>
+          <span class="go">쿠팡에서 보기 →</span>
+        </a>
+        <a class="gear-card" href="https://link.coupang.com/a/jrR5KArg8i" target="_blank" rel="noopener noreferrer sponsored">
+          <span class="kind">게이밍 헤드셋</span>
+          <span class="nm">앱코 가상 7.1 RGB 노이즈 캔슬링 게이밍 헤드셋, 화이트, H58</span>
+          <span class="pr">18,900원</span>
+          <span class="go">쿠팡에서 보기 →</span>
+        </a>
+        <a class="gear-card" href="https://link.coupang.com/a/jrR8WYcLKK" target="_blank" rel="noopener noreferrer sponsored">
+          <span class="kind">마우스 패드</span>
+          <span class="nm">스틸시리즈 Qck Large 게이밍 마우스 패드, 블랙</span>
+          <span class="pr">21,100원</span>
+          <span class="go">쿠팡에서 보기 →</span>
+        </a>
+      </div>
+      <p class="ad-note"><b>이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</b> 상품 가격·재고·배송 조건은 쿠팡 결제 직전에 확인하세요. 구매·배송·환불은 쿠팡에서 이루어집니다.</p>
     </section>
   </div>
 

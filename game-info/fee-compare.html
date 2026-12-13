@@ -1,0 +1,686 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="google-adsense-account" content="ca-pub-6994157936075128">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6994157936075128" crossorigin="anonymous"></script>
+<title>아이디팜·아이템매니아·아이템베이·바로템 수수료 비교 — 판매·출금·200% 보상 | 이득 연구소</title>
+<meta name="description" content="아이디팜·아이템매니아·아이템베이·바로템 4개 거래소의 판매 수수료(5%, 최저·최대 상한), 출금 수수료, 200% 회수·사기 보상 한도, 바로패스 같은 정액제를 2026년 12월 13일 공식 안내 기준으로 비교했습니다. 100만 원·300만 원 판매 시 실제 입금액까지 표로 계산합니다.">
+<meta name="theme-color" content="#0E7A5F">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
+<meta name="keywords" content="아이디팜 수수료, 아이템매니아 수수료, 아이템베이 수수료, 바로템 수수료, 게임머니 판매 수수료 비교, 200% 구매보상, 바로패스, 출금 수수료, 게임 계정 거래 수수료">
+<link rel="canonical" href="https://dlqudrjs123456-hub.github.io/game-info/fee-compare.html">
+<meta property="og:site_name" content="이득 연구소">
+<meta property="og:type" content="article">
+<meta property="og:title" content="아이디팜·아이템매니아·아이템베이·바로템 수수료 비교">
+<meta property="og:description" content="판매 5%는 같아도 상한액·출금 수수료·200% 보상 한도가 다릅니다. 4사 공식 안내 기준으로 100만 원·300만 원 판매 실입금액까지 계산했습니다.">
+<meta property="og:url" content="https://dlqudrjs123456-hub.github.io/game-info/fee-compare.html">
+<meta property="og:locale" content="ko_KR">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230E7A5F'/%3E%3Cpath d='M8 22l5-5 3.5 3 6-7' stroke='%23fff' stroke-width='2.8' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  /* ── 4사 수수료 비교 전용 ─────────────────────── */
+  .lead{line-height:1.78}
+  .tldr{padding:18px 20px;line-height:1.8}
+  .tldr li{font-size:15px;line-height:1.8;margin:0 0 8px}
+  .tldr li b{color:var(--ink)}
+  .doc p{line-height:1.82;margin:0 0 15px}
+  .doc li{line-height:1.8;margin:0 0 8px}
+  .doc h2{margin:44px 0 12px}
+
+  .pick{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:6px 0 8px}
+  @media (max-width:820px){.pick{grid-template-columns:1fr}}
+  .pick-card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 17px;line-height:1.75}
+  .pick-card .who{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.02em;color:var(--tag-game);background:var(--tag-game-bg);border-radius:999px;padding:2px 9px;line-height:1.7;margin-bottom:7px}
+  .pick-card b{display:block;font-size:16.5px;font-weight:850;letter-spacing:-.02em;color:var(--brand-ink);margin-bottom:5px}
+  .pick-card p{margin:0;font-size:13.5px;color:var(--ink-2);line-height:1.78}
+  .pick-card .save{display:block;margin-top:7px;font-size:12.5px;font-weight:700;color:var(--ink-3);font-variant-numeric:tabular-nums}
+
+  .cmp-table{width:100%;border-collapse:collapse;font-size:14px}
+  .cmp-table th,.cmp-table td{padding:12px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;line-height:1.65}
+  .cmp-table thead th{font-size:12.5px;font-weight:800;color:var(--ink);background:var(--surface-2);white-space:nowrap}
+  .cmp-table tbody th{font-size:13px;font-weight:800;color:var(--ink);background:var(--surface-2);white-space:nowrap;width:118px}
+  .cmp-table td{color:var(--ink-2);font-size:13.5px}
+  .cmp-table td b{color:var(--ink)}
+  .cmp-table .num{font-variant-numeric:tabular-nums;white-space:nowrap}
+  .cmp-table tr.best td{background:color-mix(in srgb,var(--brand) 7%,var(--surface))}
+  .cmp-table tr:last-child th,.cmp-table tr:last-child td{border-bottom:0}
+  .cmp-table .hi{color:var(--brand-ink);font-weight:800}
+
+  .fee-cards{display:none}
+  .fee-card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:15px 16px;margin:0 0 10px}
+  .fee-card h3{margin:0 0 4px;font-size:16.5px;letter-spacing:-.02em}
+  .fee-card .sub{display:block;font-size:12px;color:var(--ink-3);margin-bottom:9px;line-height:1.6}
+  .fee-card dl{display:grid;grid-template-columns:auto 1fr;gap:5px 12px;margin:0}
+  .fee-card dt{font-size:12.5px;font-weight:700;color:var(--ink-3);white-space:nowrap}
+  .fee-card dd{margin:0;font-size:13.5px;color:var(--ink-2);line-height:1.6;text-align:right}
+  .fee-card dd b{color:var(--ink)}
+
+  .note-box{background:var(--surface-2);border-radius:12px;padding:13px 15px;font-size:13.5px;color:var(--ink-2);line-height:1.8;margin:0 0 20px}
+  .note-box b{color:var(--ink)}
+
+  .gear{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:6px 0 4px}
+  @media (max-width:900px){.gear{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:430px){.gear{grid-template-columns:1fr}}
+  .gear-card{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:15px 16px;text-decoration:none;color:inherit;transition:border-color .15s ease,transform .15s ease}
+  .gear-card:hover{border-color:var(--line-strong);transform:translateY(-1px);color:inherit}
+  .gear-card .kind{font-size:11.5px;font-weight:800;color:var(--tag-gear);background:var(--tag-gear-bg);border-radius:999px;padding:2px 9px;align-self:flex-start;line-height:1.7;margin-bottom:8px}
+  .gear-card .nm{font-size:14.5px;font-weight:800;line-height:1.5;letter-spacing:-.02em;color:var(--ink);word-break:keep-all}
+  .gear-card .pr{margin-top:7px;font-size:16px;font-weight:850;color:var(--brand-ink);font-variant-numeric:tabular-nums}
+  .gear-card .pr em{font-style:normal;font-size:12px;font-weight:700;color:var(--ink-3);margin-left:4px}
+  .gear-card .go{margin-top:10px;font-size:12.5px;font-weight:700;color:var(--ink-3)}
+
+  .ad-note{font-size:12.5px;color:var(--ink-3);margin:10px 0 0;line-height:1.8}
+  .src{font-size:12.5px;color:var(--ink-3);line-height:1.8;margin:0 0 6px}
+  .src a{font-weight:600}
+
+  @media (max-width:640px){
+    .tldr{padding:15px 16px}
+    .tldr li{font-size:14.5px}
+    .cmp-table{display:none}
+    .fee-cards{display:block}
+    .section-head h2{font-size:20px}
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://dlqudrjs123456-hub.github.io/game-info/fee-compare.html#webpage",
+      "url": "https://dlqudrjs123456-hub.github.io/game-info/fee-compare.html",
+      "name": "아이디팜·아이템매니아·아이템베이·바로템 수수료 비교 — 판매·출금·200% 보상",
+      "description": "게임머니·계정 거래소 4곳(아이디팜·아이템매니아·아이템베이·바로템)의 판매 수수료와 최저·최대 상한, 출금 수수료, 200% 회수 보상 한도, 바로패스 정액제를 2026년 12월 13일 공식 안내 기준으로 비교합니다.",
+      "inLanguage": "ko",
+      "datePublished": "2026-12-13",
+      "dateModified": "2026-12-13",
+      "isPartOf": { "@type": "WebSite", "@id": "https://dlqudrjs123456-hub.github.io/#website", "name": "이득 연구소", "url": "https://dlqudrjs123456-hub.github.io/" },
+      "publisher": { "@type": "Organization", "name": "이득 연구소", "url": "https://dlqudrjs123456-hub.github.io/about.html" },
+      "mainEntity": { "@id": "https://dlqudrjs123456-hub.github.io/game-info/fee-compare.html#faq" },
+      "about": [
+        { "@type": "Thing", "name": "게임머니 거래 수수료" },
+        { "@type": "Thing", "name": "아이디팜·아이템매니아·아이템베이·바로템 비교" },
+        { "@type": "Thing", "name": "200% 회수 사기 보상" }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://dlqudrjs123456-hub.github.io/game-info/fee-compare.html#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "이득 연구소", "item": "https://dlqudrjs123456-hub.github.io/" },
+        { "@type": "ListItem", "position": 2, "name": "게임 정보", "item": "https://dlqudrjs123456-hub.github.io/game-info/" },
+        { "@type": "ListItem", "position": 3, "name": "4사 수수료 비교", "item": "https://dlqudrjs123456-hub.github.io/game-info/fee-compare.html" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://dlqudrjs123456-hub.github.io/game-info/fee-compare.html#faq",
+      "url": "https://dlqudrjs123456-hub.github.io/game-info/fee-compare.html",
+      "inLanguage": "ko",
+      "isPartOf": { "@id": "https://dlqudrjs123456-hub.github.io/game-info/fee-compare.html#webpage" },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "아이디팜·아이템매니아·아이템베이·바로템 판매 수수료는 각각 얼마인가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "네 곳 모두 기본 판매 수수료는 거래금액의 5%입니다. 상한액이 달라서 아이디팜은 최대 45,000원(90만 원 이상), 아이템매니아와 아이템베이는 최대 53,000원(106만 원 이상), 바로템은 최대 55,000원(110만 원 이상)입니다. 아이템매니아는 1,000원 이하 거래에 50원, 아이템베이는 최저 50원을 적용하고, 바로템 상품권 판매는 3%(최대 55,000원)입니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "100만 원어치 게임머니를 팔면 실제로 얼마를 받나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "부가서비스를 쓰지 않고 판매 후 한 번에 출금한다고 가정하면 아이디팜은 954,000원(판매 수수료 45,000원+출금 1,000원), 아이템매니아·아이템베이·바로템은 949,000원(판매 수수료 50,000원+출금 1,000원)입니다. 차이는 5,000원입니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "출금 수수료는 어디가 가장 싼가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "기본은 네 곳 모두 은행 계좌 출금 건당 1,000원입니다. 다만 바로템은 유료 정액제인 바로패스(30일 33,000원) 기간에 출금 수수료가 면제되고, 아이템매니아는 VIP 등급에서 월 12회까지 면제됩니다. 아이템베이는 은행 출금 1,000원이며 티캐시 출금 경로를 따로 운영합니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "200% 보상은 네 곳 모두 같나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "아닙니다. 한도와 지급 형태가 다릅니다. 아이디팜은 거래금액의 200%(최대 500만 원)에 이용료가 1~3%이고, 아이템매니아는 200%(최대 2,000만 원)이며 계정 거래는 1년 안에 신청할 수 있습니다. 아이템베이는 마일리지 100%+포인트 100%로 최대 300만 원이고, 포인트 100%는 현금 출금이 안 될 수 있습니다. 바로템은 200% 대신 보증 서비스로 거래금액의 100%를 보상합니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "바로패스 33,000원은 언제 이득인가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "바로패스는 30일 동안 판매 수수료를 5%에서 4%로 낮추고 출금 수수료를 면제합니다. 110만 원 이하 판매 건에서는 판매금액의 1%와 출금 1,000원씩이 절약되므로, 30일 안에 판매금액 합계가 약 300만 원을 넘고 출금을 여러 번 한다면 이용권 값(33,000원)을 넘깁니다. 300만 원을 한 건으로 팔면 수수료 상한 때문에 절약액이 1,000원뿐이라 손해입니다." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M8 22l5-5 3.5 3 6-7" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      이득 연구소
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="../">홈</a>
+      <a href="https://dlqudrjs123456-hub.github.io/delivery-calc/">계산기</a>
+      <a href="../guides/">가이드</a>
+      <a href="./" aria-current="page">게임 정보</a>
+      <a href="../about.html" data-hide-sm>소개</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero wrap">
+    <span class="eyebrow">🎮 거래소 4곳 수수료 비교 · 2026-12-13 공식 안내 기준</span>
+    <h1>판매 5%는 같아도,<br>상한과 보상은 다릅니다.</h1>
+    <p class="lead">게임머니·계정을 팔 때 <b>아이디팜 · 아이템매니아 · 아이템베이 · 바로템</b> 중 어디가 유리한지는 수수료율이 아니라 <b>상한액·출금 수수료·보상 한도</b>에서 갈립니다. 네 곳이 공개한 판매 수수료, 최저·최대 수수료, 출금 수수료, 200% 보상, 정액제를 같은 기준으로 놓고 100만 원·300만 원을 팔았을 때 통장에 남는 금액까지 계산했습니다.</p>
+    <div class="hero-meta">
+      <span><b>4곳</b> 공식 고객센터·약관 확인</span>
+      <span><b>5%</b> 공통 판매 수수료</span>
+      <span><b>45,000~55,000원</b> 상한액 차이</span>
+      <span><b>19세 이상</b> 이용</span>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="tldr" style="margin-top:18px">
+      <span class="ttl">한눈에 보기 (TL;DR)</span>
+      <ul>
+        <li><b>기본료는 사실상 같습니다</b> — 네 곳 모두 판매 수수료 <b>5%</b>, 구매자 부담 수수료 <b>0원</b>. 90만 원 이하 거래에서는 어디서 팔아도 떼이는 돈이 같습니다.</li>
+        <li><b>고액에서 갈립니다</b> — 상한액이 아이디팜 <b>45,000원</b>, 아이템매니아·아이템베이 <b>53,000원</b>, 바로템 <b>55,000원</b>. 300만 원을 팔면 실입금액 차이는 최대 1만 원입니다.</li>
+        <li><b>출금은 모두 1,000원</b> — 단, 바로템은 <b>바로패스(30일 33,000원)</b> 기간에 면제, 아이템매니아는 <b>VIP 월 12회</b> 무료입니다. 소액을 자주 빼면 이 1,000원이 수수료보다 큽니다.</li>
+        <li><b>200% 보상은 이름만 같습니다</b> — 한도가 아이디팜 500만 원, 아이템매니아 2,000만 원, 아이템베이 300만 원이고, 아이템베이는 절반이 <b>포인트</b>입니다.</li>
+        <li><b>결론</b> — 계정·고액은 <a href="prices.html">시세 확인</a> 후 아이디팜(상한 낮음·보증 계약서), 반복 판매는 바로패스, 소액 다건은 아이템베이·아이템매니아가 무난합니다.</li>
+      </ul>
+    </div>
+  </div>
+
+  <section class="section wrap" id="pick">
+    <div class="section-head">
+      <div>
+        <h2>먼저 결론 — 얼마를 파느냐로 갈립니다</h2>
+        <p>같은 5%라도 거래 단위와 출금 횟수에 따라 유리한 곳이 달라집니다.</p>
+      </div>
+    </div>
+    <div class="pick">
+      <div class="pick-card">
+        <span class="who">10만~90만 원 · 1건</span>
+        <b>어디서 팔아도 같습니다</b>
+        <p>판매 수수료 5%와 출금 1,000원이 네 곳 모두 같습니다. 이 구간에서는 수수료보다 <b>매물이 빨리 팔리는 곳</b>, 보상 서비스 가입 여부로 고르세요.</p>
+        <span class="save">100만 원 미만은 차액 0원</span>
+      </div>
+      <div class="pick-card">
+        <span class="who">100만~300만 원 · 고액</span>
+        <b>아이디팜이 가장 쌉니다</b>
+        <p>상한액이 45,000원으로 가장 낮아 90만 원을 넘는 순간부터 유리해집니다. 계정 거래는 <b>보증 전자계약서</b>(3개월 5%+10,000원)로 100% 보상까지 붙일 수 있습니다.</p>
+        <span class="save">300만 원 판매 시 +1만 원</span>
+      </div>
+      <div class="pick-card">
+        <span class="who">월 300만 원 이상 · 반복</span>
+        <b>바로템 바로패스 검토</b>
+        <p>30일 33,000원에 판매 4%·출금 무료·전서버 등록. 110만 원 이하로 <b>여러 건</b> 팔고 출금도 여러 번이면 이용권 값를 넘깁니다. 한 건에 몰아 팔면 손해입니다.</p>
+        <span class="save">손익분기 약 300만 원</span>
+      </div>
+    </div>
+    <p class="note-box">이 페이지의 모든 숫자는 <b>2026년 12월 13일</b> 각 사 공식 고객센터·약관에 적힌 조건입니다. 이벤트·쿠폰·회원 등급에 따른 할인은 반영하지 않았고, 실제 결제·정산 화면의 금액이 우선합니다.</p>
+  </section>
+
+  <section class="section wrap" id="table">
+    <div class="section-head">
+      <div>
+        <h2>4사 수수료 한 표 비교</h2>
+        <p>판매자 기준입니다. 아이템베이는 공식 안내에 “구매자에게 부과되는 수수료는 전혀 없다”고 적혀 있고, 아이디팜·바로템은 약관에 구매수수료가 보증구매 등 구매 유형에 따라 건당 붙을 수 있다고 명시합니다. 아이템매니아 고객센터 수수료 안내는 판매 수수료만 다룹니다.</p>
+      </div>
+    </div>
+
+    <div class="table-wrap" style="margin-top:0">
+      <table class="cmp-table">
+        <caption class="sr-only" style="position:absolute;left:-9999px">아이디팜·아이템매니아·아이템베이·바로템 수수료 비교</caption>
+        <thead>
+          <tr>
+            <th scope="col">항목</th>
+            <th scope="col">아이디팜</th>
+            <th scope="col">아이템매니아</th>
+            <th scope="col">아이템베이</th>
+            <th scope="col">바로템</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">판매 수수료</th>
+            <td><b>5%</b></td>
+            <td><b>5%</b> <span style="color:var(--ink-3)">(1,000원 이하 50원)</span></td>
+            <td><b>5%</b> <span style="color:var(--ink-3)">(최저 50원)</span></td>
+            <td><b>5%</b> <span style="color:var(--ink-3)">(상품권 3%)</span></td>
+          </tr>
+          <tr class="best">
+            <th scope="row">최대 수수료</th>
+            <td class="num"><b class="hi">45,000원</b></td>
+            <td class="num">53,000원</td>
+            <td class="num">53,000원</td>
+            <td class="num">55,000원</td>
+          </tr>
+          <tr>
+            <th scope="row">상한 적용 시작</th>
+            <td class="num"><b>90만 원</b></td>
+            <td class="num">106만 원</td>
+            <td class="num">106만 원</td>
+            <td class="num">110만 원</td>
+          </tr>
+          <tr>
+            <th scope="row">출금 수수료</th>
+            <td>건당 <b>1,000원</b><br><span style="color:var(--ink-3)">최소 출금 2,000원</span></td>
+            <td>건당 <b>1,000원</b><br><span style="color:var(--ink-3)">VIP 월 12회 무료</span></td>
+            <td>은행 <b>1,000원</b><br><span style="color:var(--ink-3)">티캐시 출금 별도</span></td>
+            <td>건당 <b>1,000원</b><br><span style="color:var(--ink-3)">바로패스 기간 무료</span></td>
+          </tr>
+          <tr>
+            <th scope="row">정액제</th>
+            <td>없음</td>
+            <td>없음 <span style="color:var(--ink-3)">(등급 혜택)</span></td>
+            <td>없음 <span style="color:var(--ink-3)">(등급 혜택)</span></td>
+            <td><b>바로패스</b> 33,000원 / 30일<br><span style="color:var(--ink-3)">판매 4% · 출금 무료 · 전서버</span></td>
+          </tr>
+          <tr>
+            <th scope="row">회수·사기 보상</th>
+            <td>200% <b>최대 500만 원</b><br><span style="color:var(--ink-3)">이용료 1~3%</span></td>
+            <td>200% <b>최대 2,000만 원</b><br><span style="color:var(--ink-3)">계정은 1년 내 신청</span></td>
+            <td>마일리지 100% + 포인트 100%<br><b>최대 300만 원</b></td>
+            <td>200% 아님 · <b>100% 보상</b><br><span style="color:var(--ink-3)">보증 서비스(프리미엄 7%)</span></td>
+          </tr>
+          <tr>
+            <th scope="row">전자계약서</th>
+            <td>일반 10,000원<br>보증 3개월 5%+10,000원 / 1년 10%+10,000원</td>
+            <td>계정 거래 시 별도 안내</td>
+            <td>전자계약서 가이드 운영<br><span style="color:var(--ink-3)">가격은 화면 확인</span></td>
+            <td><b>11,000원</b><br><span style="color:var(--ink-3)">일반보증 100%·최대 1년</span></td>
+          </tr>
+          <tr>
+            <th scope="row">충전 수수료</th>
+            <td>결제수단별</td>
+            <td>결제수단별</td>
+            <td>결제수단별</td>
+            <td><b>무통장·계좌이체 무료</b></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="fee-cards">
+      <div class="fee-card">
+        <h3>아이디팜</h3>
+        <span class="sub">상한액이 가장 낮아 고액 판매에 유리</span>
+        <dl>
+          <dt>판매</dt><dd><b>5% · 최대 45,000원</b></dd>
+          <dt>상한 시작</dt><dd>90만 원</dd>
+          <dt>출금</dt><dd>건당 1,000원 · 최소 2,000원</dd>
+          <dt>200% 보상</dt><dd>최대 500만 원 · 이용료 1~3%</dd>
+          <dt>전자계약서</dt><dd>10,000원~</dd>
+        </dl>
+      </div>
+      <div class="fee-card">
+        <h3>아이템매니아</h3>
+        <span class="sub">보상 한도가 가장 큼(최대 2,000만 원)</span>
+        <dl>
+          <dt>판매</dt><dd><b>5%</b> · 1,000원 이하 50원</dd>
+          <dt>최대</dt><dd>53,000원 (106만 원~)</dd>
+          <dt>출금</dt><dd>건당 1,000원 · VIP 월 12회 무료</dd>
+          <dt>200% 보상</dt><dd>최대 2,000만 원</dd>
+          <dt>정액제</dt><dd>없음</dd>
+        </dl>
+      </div>
+      <div class="fee-card">
+        <h3>아이템베이</h3>
+        <span class="sub">구매 수수료 0원, 소액 거래에 무난</span>
+        <dl>
+          <dt>판매</dt><dd><b>5%</b> · 최저 50원</dd>
+          <dt>최대</dt><dd>53,000원 (106만 원~)</dd>
+          <dt>출금</dt><dd>은행 1,000원 · 티캐시 별도</dd>
+          <dt>200% 보상</dt><dd>마일리지 100%+포인트 100%</dd>
+          <dt>한도</dt><dd>최대 300만 원</dd>
+        </dl>
+      </div>
+      <div class="fee-card">
+        <h3>바로템</h3>
+        <span class="sub">바로패스로 반복 판매자에게 유리</span>
+        <dl>
+          <dt>판매</dt><dd><b>5%</b> · 최대 55,000원</dd>
+          <dt>상품권</dt><dd>3% · 최대 55,000원</dd>
+          <dt>출금</dt><dd>건당 1,000원</dd>
+          <dt>바로패스</dt><dd>33,000원/30일 · 4%</dd>
+          <dt>보상</dt><dd>보증 100% (프리미엄 7%)</dd>
+        </dl>
+      </div>
+    </div>
+
+    <p class="src">출처: 아이디팜 이용약관(2026-11-16 시행) 제21·24조 및 유료서비스 안내 / 아이템매니아 고객센터 FAQ(수수료·출금)·200% 구매보상 안내 / 아이템베이 고객감동센터 수수료 안내·200% 회원보상 안내·출금 FAQ / 바로템 고객센터 FAQ(2024-08-06)·바로패스 안내. 모두 2026-12-13 직접 확인.</p>
+  </section>
+
+  <section class="section wrap" id="calc">
+    <div class="section-head">
+      <div>
+        <h2>얼마를 팔면 얼마가 들어오나</h2>
+        <p>부가서비스(전자계약서·보증) 없이 판매 후 한 번에 출금했을 때의 실입금액입니다.</p>
+      </div>
+    </div>
+
+    <div class="table-wrap">
+      <table class="cmp-table">
+        <thead>
+          <tr>
+            <th scope="col">판매 금액</th>
+            <th scope="col">아이디팜</th>
+            <th scope="col">아이템매니아</th>
+            <th scope="col">아이템베이</th>
+            <th scope="col">바로템</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">100,000원</th>
+            <td class="num">94,000원</td>
+            <td class="num">94,000원</td>
+            <td class="num">94,000원</td>
+            <td class="num">94,000원</td>
+          </tr>
+          <tr>
+            <th scope="row">500,000원</th>
+            <td class="num">474,000원</td>
+            <td class="num">474,000원</td>
+            <td class="num">474,000원</td>
+            <td class="num">474,000원</td>
+          </tr>
+          <tr>
+            <th scope="row">1,000,000원</th>
+            <td class="num"><b class="hi">954,000원</b></td>
+            <td class="num">949,000원</td>
+            <td class="num">949,000원</td>
+            <td class="num">949,000원</td>
+          </tr>
+          <tr>
+            <th scope="row">3,000,000원</th>
+            <td class="num"><b class="hi">2,954,000원</b></td>
+            <td class="num">2,946,000원</td>
+            <td class="num">2,946,000원</td>
+            <td class="num">2,944,000원</td>
+          </tr>
+          <tr>
+            <th scope="row">10,000,000원</th>
+            <td class="num"><b class="hi">9,954,000원</b></td>
+            <td class="num">9,946,000원</td>
+            <td class="num">9,946,000원</td>
+            <td class="num">9,944,000원</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="note-box"><b>차액은 100만 원에 5,000원, 300만 원에 1만 원 수준입니다.</b> 수수료 1%를 아끼려고 매물이 안 팔리는 사이트에 올리면 오히려 손해입니다. 고액일수록 <b>파는 가격(시세)</b>이 수수료 차이보다 훨씬 큰 돈입니다. 오늘 서버별 단가는 <a href="prices.html">통합 시세표</a>에서 확인하세요.</p>
+  </section>
+
+  <section class="section wrap" id="withdraw">
+    <div class="section-head">
+      <div>
+        <h2>출금 — 건당 1,000원, 면제 조건이 더 중요합니다</h2>
+        <p>판매 수수료를 아껴도 출금을 자주 하면 그 돈이 다시 나갑니다.</p>
+      </div>
+    </div>
+    <div class="doc">
+      <ul>
+        <li><b>아이디팜</b> — 건당 1,000원, 최소 출금 2,000원. 본인 명의 계좌만 가능하고, 비정상 거래로 보이면 소명 자료를 요구하며 출금이 보류될 수 있습니다.</li>
+        <li><b>아이템매니아</b> — 건당 1,000원. VIP 등급은 월 12회까지 면제. 은행 점검 시간에는 출금이 막히므로 급할 때는 시간을 확인하세요.</li>
+        <li><b>아이템베이</b> — 은행 계좌 출금 1,000원, 신청 후 보통 10분 이내 처리. 티캐시 출금은 별도 경로로 1회·1일 1,000만 원 한도, 최소 2,000원입니다.</li>
+        <li><b>바로템</b> — 건당 1,000원. <b>바로패스 기간에는 무료</b>이고, 무료 적용은 입금 시각이 아니라 <b>출금 신청 시각</b> 기준입니다.</li>
+      </ul>
+      <p>10만 원을 10번 출금하면 수수료만 10,000원입니다. 같은 돈을 한 번에 빼면 1,000원이니, <b>모아서 출금</b>하는 것만으로 9,000원이 남습니다.</p>
+    </div>
+  </section>
+
+  <section class="section wrap" id="comp">
+    <div class="section-head">
+      <div>
+        <h2>200% 보상 — 이름은 같아도 한도와 지급 형태가 다릅니다</h2>
+        <p>회수·해킹 사고는 수수료 몇천 원이 아니라 거래금액 전액이 걸린 문제입니다.</p>
+      </div>
+    </div>
+
+    <div class="table-wrap">
+      <table class="cmp-table">
+        <thead>
+          <tr>
+            <th scope="col">구분</th>
+            <th scope="col">아이디팜</th>
+            <th scope="col">아이템매니아</th>
+            <th scope="col">아이템베이</th>
+            <th scope="col">바로템</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">보상률</th>
+            <td>거래금액 <b>200%</b></td>
+            <td>거래금액 <b>200%</b></td>
+            <td><b>마일리지 100% + 포인트 100%</b></td>
+            <td>보증 <b>100%</b> (200% 아님)</td>
+          </tr>
+          <tr>
+            <th scope="row">한도</th>
+            <td><b>500만 원</b></td>
+            <td><b class="hi">2,000만 원</b></td>
+            <td>300만 원</td>
+            <td>보증 상품에 따름</td>
+          </tr>
+          <tr>
+            <th scope="row">이용료</th>
+            <td>1%(10만 미만) / 2%(10만~100만) / 3%(100만 이상)</td>
+            <td>공식 페이지에 금액 표기 없음<span style="color:var(--ink-3)"> — 결제 화면 확인</span></td>
+            <td>보상마크 상품 기준, 별도 이용료 안내 없음</td>
+            <td>프리미엄 보증 물품금액 <b>7%</b> / 일반보증은 금액별</td>
+          </tr>
+          <tr>
+            <th scope="row">신청 기한</th>
+            <td>거래 종료 후 <b>30일</b> 이내<br><span style="color:var(--ink-3)">증빙은 신청 후 15일 이내</span></td>
+            <td>게임머니·아이템 30일 / <b>계정 1년</b></td>
+            <td>구매 완료 후 <b>30일</b> 이내<br><span style="color:var(--ink-3)">증빙은 35일 이내</span></td>
+            <td>보증 기간 내</td>
+          </tr>
+          <tr>
+            <th scope="row">세금</th>
+            <td>보상 5만 원 초과분 <b>22%</b> 공제</td>
+            <td>보상 5만 원 초과분 <b>22%</b> 공제</td>
+            <td><b>22% 부담 없음</b>(회사 부담)</td>
+            <td>상품 안내 확인</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="doc">
+      <div class="callout warn">
+        <span class="callout-title">숫자만 보면 놓치는 것</span>
+        <p><b>아이템베이의 200%는 절반이 포인트입니다.</b> 마일리지 100%는 현금 출금이 되지만, 포인트 100%는 사이트 안에서만 쓰는 경우가 많습니다. “최대 300만 원”은 마일리지 150만 원 + 포인트 150만 원 구조로 읽어야 합니다.</p>
+        <p><b>아이디팜은 보상 이용료가 붙습니다.</b> 100만 원 거래면 3%(30,000원)를 미리 내고 최대 200만 원 보상을 받는 구조입니다. 반대로 <b>아이템매니아는 한도가 2,000만 원</b>이라 고가 계정에 유리하지만, 보상 이용료가 공식 페이지에 숫자로 적혀 있지 않아 결제 화면에서 확인해야 합니다.</p>
+        <p><b>바로템은 200%가 아닙니다.</b> 보증 서비스로 거래금액의 100%를 보상하고, 회수·탈퇴·영구정지까지 1년 고정으로 보는 프리미엄 보증은 물품 금액의 7%입니다.</p>
+      </div>
+      <p>보상은 어느 사이트든 <b>신청하지 않으면 효력이 없습니다.</b> 결제 화면에서 200% 구매보상(또는 보증)을 직접 선택해야 하고, 사고가 나면 게임사 답변(블럭 사유서)과 사건사고사실확인원을 기한 안에 내야 합니다. 거래 채팅·계약서·거래번호는 지우지 말고 보관하세요.</p>
+    </div>
+  </section>
+
+  <section class="section wrap" id="pass">
+    <div class="section-head">
+      <div>
+        <h2>바로패스 33,000원, 쓸까 말까</h2>
+        <p>30일 정액제의 손익분기점을 직접 계산했습니다.</p>
+      </div>
+    </div>
+    <div class="doc">
+      <p>바로패스는 30일 동안 <b>판매 수수료 5% → 4%</b>, <b>출금 수수료 1,000원 → 0원</b>, 게임머니·기타 <b>전서버 등록 30일</b>을 제공합니다. 상품권 판매는 할인 대상이 아닙니다.</p>
+      <div class="table-wrap">
+        <table class="cmp-table">
+          <thead><tr><th scope="col">30일 동안</th><th scope="col">절약액</th><th scope="col">이용권 값 반영</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">100만 원 1건 · 출금 1회</th><td class="num">10,000원 + 1,000원</td><td class="num">−22,000원</td></tr>
+            <tr class="best"><th scope="row">100만 원 3건 · 출금 3회</th><td class="num">30,000원 + 3,000원</td><td class="num">±0원</td></tr>
+            <tr><th scope="row">100만 원 5건 · 출금 5회</th><td class="num">50,000원 + 5,000원</td><td class="num"><b>+22,000원</b></td></tr>
+            <tr><th scope="row">300만 원 1건 · 출금 1회</th><td class="num">0원 + 1,000원</td><td class="num">−32,000원</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>핵심은 <b>한 건에 몰아 팔면 상한액(55,000원) 때문에 1% 할인이 사라진다</b>는 점입니다. 110만 원 이하로 나눠 여러 번 팔고, 출금도 여러 번 하는 사람에게만 이득입니다.</p>
+    </div>
+    <div class="cta" style="margin-top:6px">
+      <div class="cta-text">
+        <b>🎮 오늘 서버별 시세부터 확인</b>
+        <span>10개 게임·서버별 아이디팜 최저가와 아이템매니아 시세를 한 화면에서 비교합니다.</span>
+      </div>
+      <a href="prices.html">통합 시세표 열기 →</a>
+    </div>
+  </section>
+
+  <section class="section wrap" id="safe">
+    <div class="section-head">
+      <div>
+        <h2>수수료보다 먼저 — 사고 안 나는 5가지</h2>
+        <p>어느 사이트를 고르든 이 다섯 개는 같습니다.</p>
+      </div>
+    </div>
+    <ul class="checklist">
+      <li><b>1. 플랫폼 안에서만 결제</b><span class="why">직거래·외부 메신저 송금은 200% 보상·전자계약서·채팅 기록이 모두 사라집니다. 수수료 5%를 아끼려다 전액을 잃는 전형적인 경로입니다.</span></li>
+      <li><b>2. 명의자 = 1대 본주</b><span class="why">판매자 명의와 계정 최초 생성자가 같아야 합니다. 대리 판매·명의 대여 계정은 회수 위험이 큽니다.</span></li>
+      <li><b>3. 보상은 결제 화면에서 직접 신청</b><span class="why">보상 마크가 붙은 물품이어도 신청하지 않으면 보상 대상이 아닙니다. 아이디팜·아이템매니아·아이템베이 모두 같은 원칙입니다.</span></li>
+      <li><b>4. 증빙 서류 기한 지키기</b><span class="why">게임사 블럭 사유서와 사건사고사실확인원을 기한(아이디팜 신청 후 15일, 아이템베이 35일) 안에 내야 심사가 진행됩니다.</span></li>
+      <li><b>5. 출금은 본인 명의 계좌로, 모아서</b><span class="why">타인 명의 계좌는 보류 사유입니다. 소액을 여러 번 빼면 건당 1,000원이 수수료보다 커집니다.</span></li>
+    </ul>
+  </section>
+
+  <section class="section wrap" id="gear">
+    <div class="section-head">
+      <div>
+        <h2>게이밍 기어, 지금 많이 사는 4종</h2>
+        <p>게임머니를 정리하고 장비를 바꾸는 타이밍에 함께 보는 상품입니다. 가격은 확인 시점 기준입니다.</p>
+      </div>
+    </div>
+    <div class="gear">
+      <a class="gear-card" href="https://link.coupang.com/a/jrR0RUVP08" target="_blank" rel="noopener noreferrer sponsored">
+        <span class="kind">게이밍 마우스</span>
+        <span class="nm">로지텍 G102IC 2세대 LIGHTSYNC 유선 마우스, 블랙</span>
+        <span class="pr">23,150원</span>
+        <span class="go">쿠팡에서 보기 →</span>
+      </a>
+      <a class="gear-card" href="https://link.coupang.com/a/jrR3ArpuiO" target="_blank" rel="noopener noreferrer sponsored">
+        <span class="kind">기계식 키보드</span>
+        <span class="nm">앱코 3모드 퀵스압 유무선 기계식 키보드, 마일드 블루, A108K</span>
+        <span class="pr">66,000원<em>정가 185,000원</em></span>
+        <span class="go">쿠팡에서 보기 →</span>
+      </a>
+      <a class="gear-card" href="https://link.coupang.com/a/jrR5KArg8i" target="_blank" rel="noopener noreferrer sponsored">
+        <span class="kind">게이밍 헤드셋</span>
+        <span class="nm">앱코 가상 7.1 RGB 노이즈 캔슬링 게이밍 헤드셋, 화이트, H58</span>
+        <span class="pr">18,900원</span>
+        <span class="go">쿠팡에서 보기 →</span>
+      </a>
+      <a class="gear-card" href="https://link.coupang.com/a/jrR8WYcLKK" target="_blank" rel="noopener noreferrer sponsored">
+        <span class="kind">마우스 패드</span>
+        <span class="nm">스틸시리즈 Qck Large 게이밍 마우스 패드, 블랙</span>
+        <span class="pr">21,100원</span>
+        <span class="go">쿠팡에서 보기 →</span>
+      </a>
+    </div>
+    <p class="ad-note"><b>이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</b> 상품 가격·재고·배송 조건은 쿠팡에서 결제 직전에 확인하세요. 이득 연구소는 판매자가 아니며, 구매·배송·환불은 쿠팡에서 이루어집니다.</p>
+  </section>
+
+  <section class="section wrap" id="faq">
+    <div class="section-head">
+      <div>
+        <h2>자주 묻는 질문</h2>
+        <p>검색으로 들어온 분들이 가장 먼저 확인하는 다섯 가지입니다.</p>
+      </div>
+    </div>
+    <div class="doc">
+      <h3>아이디팜·아이템매니아·아이템베이·바로템 판매 수수료는 각각 얼마인가요?</h3>
+      <p>네 곳 모두 기본 판매 수수료는 <b>거래금액의 5%</b>입니다. 상한액이 달라서 아이디팜 <b>최대 45,000원</b>(90만 원 이상), 아이템매니아·아이템베이 <b>최대 53,000원</b>(106만 원 이상), 바로템 <b>최대 55,000원</b>(110만 원 이상)입니다. 아이템매니아는 1,000원 이하 거래에 50원, 아이템베이는 최저 50원을 적용하고, 바로템의 상품권 판매는 3%(최대 55,000원)입니다.</p>
+
+      <h3>100만 원어치 게임머니를 팔면 실제로 얼마를 받나요?</h3>
+      <p>부가서비스를 쓰지 않고 판매 후 한 번에 출금하면 아이디팜 <b>954,000원</b>(45,000원+1,000원), 아이템매니아·아이템베이·바로템 <b>949,000원</b>(50,000원+1,000원)입니다. 차이는 5,000원입니다.</p>
+
+      <h3>출금 수수료는 어디가 가장 싼가요?</h3>
+      <p>기본은 네 곳 모두 은행 계좌 출금 <b>건당 1,000원</b>입니다. 바로템은 바로패스(30일 33,000원) 기간에 면제되고, 아이템매니아는 VIP 등급에서 월 12회까지 면제됩니다. 아이템베이는 은행 출금 1,000원과 별도로 티캐시 출금 경로를 운영합니다.</p>
+
+      <h3>200% 보상은 네 곳 모두 같나요?</h3>
+      <p>아닙니다. 아이디팜은 200%(최대 500만 원)에 이용료 1~3%, 아이템매니아는 200%(최대 2,000만 원, 계정은 1년 내 신청), 아이템베이는 <b>마일리지 100%+포인트 100%</b>로 최대 300만 원입니다. 바로템은 200%가 아니라 보증 서비스로 거래금액의 100%를 보상합니다.</p>
+
+      <h3>바로패스 33,000원은 언제 이득인가요?</h3>
+      <p>30일 안에 110만 원 이하 거래를 여러 건 팔고 출금도 여러 번 할 때입니다. 100만 원 3건·출금 3회면 절약액이 33,000원으로 이용권 값과 같고, 5건이면 22,000원이 남습니다. 300만 원을 한 건으로 팔면 수수료 상한 때문에 절약액이 1,000원뿐이라 손해입니다.</p>
+
+      <p class="src" style="margin-top:18px">요율·정책은 각 사 사정으로 바뀔 수 있습니다. 결제·정산 전에 각 사이트 결제 화면과 고객센터에서 최신 내용을 확인하세요. 아이디팜 1577-4562 · 아이템매니아 1544-8278 · 아이템베이 1644-3333 · 바로템 1666-1391.</p>
+    </div>
+
+    <div class="cta" style="margin-top:10px">
+      <div class="cta-text">
+        <b>아이디팜에서 계정·게임머니 둘러보기</b>
+        <span>결제 화면에서 200% 구매보상 신청 여부를 꼭 확인하세요. 계정 거래는 보증 전자계약서를 권합니다.</span>
+      </div>
+      <a href="https://idfarm.co.kr/ItemMarket/gameMoney?trx_type=SELL" target="_blank" rel="sponsored noopener">아이디팜 매물 보기 →</a>
+    </div>
+    <p class="ad-note"><b>광고·제휴 안내:</b> 아이디팜 링크는 아이디팜 파트너스 활동의 일환으로 수수료를 받을 수 있습니다. 쿠팡 링크는 쿠팡 파트너스 활동의 일환입니다. 아이템매니아·아이템베이·바로템 링크는 제휴 링크가 아니며 수수료를 받지 않습니다. 게임 계정·게임머니 거래는 19세 미만 이용할 수 없습니다.</p>
+  </section>
+
+  <section class="section wrap" id="more">
+    <div class="section-head">
+      <div>
+        <h2>함께 보면 좋은 페이지</h2>
+      </div>
+    </div>
+    <div class="grid">
+      <a class="card" href="prices.html">
+        <div class="card-top"><span class="tag game">시세</span><span class="card-no">10개 게임</span></div>
+        <h3>아이디팜 vs 아이템매니아 서버별 시세</h3>
+        <p>서버별 최저가와 최소 구매 금액, 확인 시각까지. 어디서 사는 게 싼지 배지로 표시합니다.</p>
+        <span class="read">통합 시세표 →</span>
+      </a>
+      <a class="card" href="../game-deal/idfarm-fee.html">
+        <div class="card-top"><span class="tag game">아이디팜</span><span class="card-no">계산표</span></div>
+        <h3>아이디팜 수수료 5% 계산표</h3>
+        <p>거래금액별 수수료·정산액과 200% 구매보상 이용료, 보증 전자계약서 비용을 예시로 정리했습니다.</p>
+        <span class="read">요율표 보기 →</span>
+      </a>
+      <a class="card" href="./">
+        <div class="card-top"><span class="tag update">게임 정보</span><span class="card-no">허브</span></div>
+        <h3>게임 정보 — 시세·업데이트·안전거래</h3>
+        <p>인기 게임 업데이트 핵심 요약과 계정 회수 사기 방지 4단계를 한 칸에 모았습니다.</p>
+        <span class="read">게임 정보 열기 →</span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../">
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M8 22l5-5 3.5 3 6-7" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          이득 연구소
+        </a>
+        <p>게임머니 시세와 거래 수수료를 숫자로 정리합니다.</p>
+      </div>
+      <nav class="footer-links" aria-label="사이트 정보">
+        <a href="../about.html">소개</a>
+        <a href="./">게임 정보</a>
+        <a href="prices.html">통합 시세표</a>
+        <a href="fee-compare.html">4사 수수료 비교</a>
+        <a href="../game-deal/idfarm-fee.html">아이디팜 수수료</a>
+        <a href="../privacy.html">개인정보처리방침</a>
+        <a href="../sitemap.xml">사이트맵</a>
+      </nav>
+    </div>
+    <div class="footer-note">
+      <p>© 2026 이득 연구소. 운영: 이병건 (사업자등록번호 535-33-01371, 상호 '지금가요') · <a href="mailto:dlqudrjs123456@gmail.com">dlqudrjs123456@gmail.com</a></p>
+      <p>게임머니·계정 거래는 19세 이상만 이용할 수 있습니다. 요율·보상 조건은 2026-12-13 각 사 공식 안내 기준이며 변경될 수 있습니다. 거래·결제·보증은 각 사이트에서 이루어지고 이득 연구소는 거래 당사자가 아닙니다.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

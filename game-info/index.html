@@ -48,6 +48,18 @@
   .checklist li .why{grid-column:2;grid-row:2;display:block;font-size:13.5px;line-height:1.78;margin-top:0}
   .game-strip{gap:9px;margin:18px 0 8px}
   .game-strip a{padding:9px 13px;font-size:14px}
+
+  /* ── 쿠팡 파트너스 게이밍 기어 ─────────────────── */
+  .gear{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:8px 0 4px}
+  @media (max-width:900px){.gear{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:430px){.gear{grid-template-columns:1fr}}
+  .gear-card{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:15px 16px;text-decoration:none;color:inherit;transition:border-color .15s ease,transform .15s ease}
+  .gear-card:hover{border-color:var(--line-strong);transform:translateY(-1px);color:inherit}
+  .gear-card .kind{font-size:11.5px;font-weight:800;color:var(--tag-gear);background:var(--tag-gear-bg);border-radius:999px;padding:2px 9px;align-self:flex-start;line-height:1.7;margin-bottom:8px}
+  .gear-card .nm{font-size:14.5px;font-weight:800;line-height:1.5;letter-spacing:-.02em;color:var(--ink);word-break:keep-all}
+  .gear-card .pr{margin-top:7px;font-size:16px;font-weight:850;color:var(--brand-ink);font-variant-numeric:tabular-nums}
+  .gear-card .pr em{font-style:normal;font-size:12px;font-weight:700;color:var(--ink-3);margin-left:4px}
+  .gear-card .go{margin-top:10px;font-size:12.5px;font-weight:700;color:var(--ink-3)}
   @media (max-width:600px){
     .tldr{padding:15px 16px}
     .tldr li{font-size:14.5px}
@@ -97,7 +109,8 @@
         { "@type": "ListItem", "position": 2, "name": "메이플 겨울 쇼케이스 '셀렉션' 핵심 요약", "url": "https://dlqudrjs123456-hub.github.io/game-info/maple-showcase-2026-12.html" },
         { "@type": "ListItem", "position": 3, "name": "메이플랜드 메소 시세·환산표", "url": "https://dlqudrjs123456-hub.github.io/game-deal/mapleland.html" },
         { "@type": "ListItem", "position": 4, "name": "리니지M 다이아·리니지 클래식 아데나 시세", "url": "https://dlqudrjs123456-hub.github.io/game-deal/lineage-m.html" },
-        { "@type": "ListItem", "position": 5, "name": "아이디팜 수수료·200% 구매보상·전자계약서", "url": "https://dlqudrjs123456-hub.github.io/game-deal/idfarm-fee.html" }
+        { "@type": "ListItem", "position": 5, "name": "아이디팜 수수료·200% 구매보상·전자계약서", "url": "https://dlqudrjs123456-hub.github.io/game-deal/idfarm-fee.html" },
+        { "@type": "ListItem", "position": 6, "name": "아이디팜·아이템매니아·아이템베이·바로템 4사 수수료 비교", "url": "https://dlqudrjs123456-hub.github.io/game-info/fee-compare.html" }
       ]
     },
     {
@@ -175,7 +188,7 @@
       <ul>
         <li><b>시세</b> — 메이플스토리·메이플스토리월드·메이플랜드·리니지 클래식·리니지M·리니지W·아이온2·로스트아크·던전앤파이터·오딘 <b>10개 게임</b>의 <b>서버별 단가를 아이디팜과 아이템매니아 두 사이트로 나란히 비교</b>해 <a href="prices.html">통합 시세표</a>에 모았습니다. 더 싼 쪽 배지와 차액, 최소 구매 금액, <b>실제 마지막 갱신 시각</b>(최근 2026-12-13 20:05 기준)과 출처를 함께 보여 줍니다.</li>
         <li><b>업데이트</b> — 2026 메이플 윈터 쇼케이스 '셀렉션': 최고 레벨 350 확장, 전 직업 자유 전직, 6차 '어셈블' 14종. <a href="maple-showcase-2026-12.html">핵심 요약 보기 →</a></li>
-        <li><b>거래</b> — 아이디팜 판매 수수료 5%(최대 4만 5,000원), 200% 구매보상 이용료 1~3%, 계정 회수 사기 방지 4단계. 계정·게임머니 거래는 <b>19세 미만 불가</b>.</li>
+        <li><b>거래</b> — 아이디팜 판매 수수료 5%(최대 4만 5,000원), 200% 구매보상 이용료 1~3%, 계정 회수 사기 방지 4단계. 네 곳(아이디팜·아이템매니아·아이템베이·바로템) 수수료·출금·보상은 <a href="fee-compare.html">4사 수수료 비교</a>에서 한 표로 봅니다. 계정·게임머니 거래는 <b>19세 미만 불가</b>.</li>
       </ul>
     </div>
   </div>
@@ -275,6 +288,59 @@
     <p class="sponsor-note"><b>광고·제휴 안내:</b> 게임 링크는 아이디팜 파트너스 활동의 일환으로 수수료를 받을 수 있습니다. 링크로 들어가 확인하는 가격은 아이디팜에 직접 접속한 것과 같습니다. 표에 없는 서버·게임은 <a href="https://idfarm.co.kr/ItemMarket/gameMoney?trx_type=SELL" target="_blank" rel="sponsored noopener">아이디팜 게임머니</a>에서 확인합니다.</p>
   </section>
 
+  <section class="section wrap" id="fee-compare">
+    <div class="section-head">
+      <div>
+        <h2>어디서 팔아야 유리한가 — 4사 수수료 비교</h2>
+        <p>판매 5%는 같은데 상한액·출금 수수료·200% 보상 한도가 다릅니다. 100만 원·300만 원 판매 시 실입금액까지 계산했습니다.</p>
+      </div>
+      <a class="more" href="fee-compare.html">4사 수수료 비교 →</a>
+    </div>
+    <div class="doc">
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>항목</th><th>아이디팜</th><th>아이템매니아</th><th>아이템베이</th><th>바로템</th></tr></thead>
+          <tbody>
+            <tr><td>판매 수수료</td><td>5%</td><td>5% (1,000원 이하 50원)</td><td>5% (최저 50원)</td><td>5% (상품권 3%)</td></tr>
+            <tr><td>최대 수수료</td><td><b>45,000원</b></td><td>53,000원</td><td>53,000원</td><td>55,000원</td></tr>
+            <tr><td>출금 수수료</td><td>1,000원</td><td>1,000원 (VIP 월 12회 무료)</td><td>은행 1,000원</td><td>1,000원 (바로패스 무료)</td></tr>
+            <tr><td>200% 보상</td><td>최대 500만 원 (이용료 1~3%)</td><td>최대 2,000만 원</td><td>마일리지 100%+포인트 100% / 300만 원</td><td>보증 100% (프리미엄 7%)</td></tr>
+            <tr><td>백만 원 판매 후 실입금</td><td><b>954,000원</b></td><td>949,000원</td><td>949,000원</td><td>949,000원</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-caption">2026-12-13 각 사 공식 안내 기준, 부가서비스 미포함·출금 1회 기준입니다. 거래금액·조건별 계산과 출처는 <a href="fee-compare.html">4사 수수료 비교</a>에서 볼 수 있습니다.</p>
+    </div>
+
+    <div class="gear" style="margin-top:16px">
+      <a class="gear-card" href="https://link.coupang.com/a/jrR0RUVP08" target="_blank" rel="noopener noreferrer sponsored">
+        <span class="kind">게이밍 마우스</span>
+        <span class="nm">로지텍 G102IC 2세대 LIGHTSYNC 유선 마우스, 블랙</span>
+        <span class="pr">23,150원</span>
+        <span class="go">쿠팡에서 보기 →</span>
+      </a>
+      <a class="gear-card" href="https://link.coupang.com/a/jrR3ArpuiO" target="_blank" rel="noopener noreferrer sponsored">
+        <span class="kind">기계식 키보드</span>
+        <span class="nm">앱코 3모드 퀵스압 유무선 기계식 키보드, 마일드 블루, A108K</span>
+        <span class="pr">66,000원<em>정가 185,000원</em></span>
+        <span class="go">쿠팡에서 보기 →</span>
+      </a>
+      <a class="gear-card" href="https://link.coupang.com/a/jrR5KArg8i" target="_blank" rel="noopener noreferrer sponsored">
+        <span class="kind">게이밍 헤드셋</span>
+        <span class="nm">앱코 가상 7.1 RGB 노이즈 캔슬링 게이밍 헤드셋, 화이트, H58</span>
+        <span class="pr">18,900원</span>
+        <span class="go">쿠팡에서 보기 →</span>
+      </a>
+      <a class="gear-card" href="https://link.coupang.com/a/jrR8WYcLKK" target="_blank" rel="noopener noreferrer sponsored">
+        <span class="kind">마우스 패드</span>
+        <span class="nm">스틸시리즈 Qck Large 게이밍 마우스 패드, 블랙</span>
+        <span class="pr">21,100원</span>
+        <span class="go">쿠팡에서 보기 →</span>
+      </a>
+    </div>
+    <p class="sponsor-note"><b>이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</b> 상품 가격·재고·배송 조건은 쿠팡 결제 직전에 확인하세요. 구매·배송·환불은 쿠팡에서 이루어집니다.</p>
+  </section>
+
   <section class="section wrap" id="safe">
     <div class="section-head">
       <div>
@@ -345,6 +411,7 @@
         <a href="../about.html">소개</a>
         <a href="../guides/">가이드 전체</a>
         <a href="prices.html">통합 시세표</a>
+        <a href="fee-compare.html">4사 수수료 비교</a>
         <a href="../privacy.html">개인정보처리방침</a>
         <a href="../contact.html">문의하기</a>
         <a href="../sitemap.xml">사이트맵</a>

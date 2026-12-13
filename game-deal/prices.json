@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-13T16:35:00+09:00",
+  "updatedLabel": "2026-12-13 16:35",
+  "sourceName": "아이디팜 게임머니 매물 최저가",
+  "sourceNote": "각 게임의 아이디팜 게임머니 페이지 '최저가 물품' 목록을 서버별로 정리했습니다. 같은 서버라도 수량·판매자 등급에 따라 단가가 달라지고, 표시 시각 이후 매물이 바뀌면 값도 바뀝니다. 이 파일(prices.json)이 갱신되면 통합 시세표가 바로 바뀝니다.",
+  "disclosure": "게임별 링크는 아이디팜 파트너스 활동의 일부로 수수료를 받을 수 있습니다. 링크에서 확인하는 가격은 아이디팜에 직접 접속한 것과 같습니다.",
+  "ageNotice": "게임 계정·게임머니 거래는 청소년유해매체물로 19세 미만은 이용할 수 없습니다.",
+  "games": [
+    {
+      "id": "maple-story",
+      "name": "메이플스토리",
+      "shortName": "메이플스토리",
+      "tag": "메이플",
+      "money": "메소",
+      "partnerUrl": "https://idfarm.co.kr/p/0uykzjMj",
+      "listUrl": "https://idfarm.co.kr/ItemMarket/gameMoney/10?trx_type=SELL",
+      "detailUrl": "../game-deal/mapleland.html",
+      "detailLabel": "메이플랜드·본섭 환산표",
+      "checkedAt": "2026-12-13 16:31",
+      "note": "본섭 기준. 에오스는 대량 매물 저가, 루나·스카니아는 1,600~1,650원대입니다. 베라·크로아·오로라 등 다른 서버는 링크에서 확인하세요.",
+      "servers": [
+        { "server": "에오스", "price": 910, "unit": "1억 메소", "minOrder": 637000 },
+        { "server": "서버전체", "price": 1449, "unit": "1억 메소", "minOrder": 862000 },
+        { "server": "엘리시움", "price": 1580, "unit": "1억 메소", "minOrder": 15800 },
+        { "server": "루나", "price": 1600, "unit": "1억 메소", "minOrder": 32000 },
+        { "server": "스카니아", "price": 1650, "unit": "1억 메소", "minOrder": 16500 }
+      ]
+    },
+    {
+      "id": "maple-world",
+      "name": "메이플스토리월드",
+      "shortName": "메이플월드",
+      "tag": "메이플",
+      "money": "메소",
+      "partnerUrl": "https://idfarm.co.kr/p/EW2TPmT3",
+      "listUrl": "https://idfarm.co.kr/ItemMarket/gameMoney/397?trx_type=SELL",
+      "detailUrl": "../game-deal/mapleland.html",
+      "detailLabel": "메이플랜드·본섭 환산표",
+      "checkedAt": "2026-12-13 16:32",
+      "note": "월드(서버)마다 단가 기준이 다릅니다. 메이플플래닛은 100만 메소, 메이플어스·메이플포텐셜은 1억 메소 기준으로 표시했습니다.",
+      "servers": [
+        { "server": "메이플플래닛", "price": 372, "unit": "100만 메소", "minOrder": 6320 },
+        { "server": "메이플어스", "price": 7990, "unit": "1억 메소", "minOrder": 39950 },
+        { "server": "메이플포텐셜", "price": 13000, "unit": "1억 메소", "minOrder": 13000 }
+      ]
+    },
+    {
+      "id": "mapleland",
+      "name": "메이플랜드",
+      "shortName": "메이플랜드",
+      "tag": "메이플",
+      "money": "메소",
+      "partnerUrl": "https://idfarm.co.kr/p/sfJovECm",
+      "listUrl": "https://idfarm.co.kr/ItemMarket/gameMoney/504?trx_type=SELL",
+      "detailUrl": "../game-deal/mapleland.html",
+      "detailLabel": "메이플랜드 100만 메소 시세·환산표",
+      "checkedAt": "2026-12-13 16:34",
+      "note": "서버 지정 없이 받는 '서버전체'가 일반 지정 서버보다 쌉니다. 프리미엄 매물은 1,830원(100만당)대입니다.",
+      "servers": [
+        { "server": "서버전체", "price": 1750, "unit": "100만 메소", "minOrder": 192500 },
+        { "server": "일반(지정 서버)", "price": 1800, "unit": "100만 메소", "minOrder": 360000 }
+      ]
+    },
+    {
+      "id": "lineage-classic",
+      "name": "리니지 클래식",
+      "shortName": "리니지 클래식",
+      "tag": "리니지",
+      "money": "아데나",
+      "partnerUrl": "https://idfarm.co.kr/p/3vZfuIn6",
+      "listUrl": "https://idfarm.co.kr/ItemMarket/gameMoney/455?trx_type=SELL",
+      "detailUrl": "../game-deal/lineage-m.html",
+      "detailLabel": "리니지 시리즈 시세 정리",
+      "checkedAt": "2026-12-13 16:35",
+      "note": "서버별 최저가 상위 6개. 데포로쥬·켄라우헬이 50원대로 가장 낮습니다.",
+      "servers": [
+        { "server": "데포로쥬", "price": 50, "unit": "1,000 아데나", "minOrder": 200000 },
+        { "server": "켄라우헬", "price": 50, "unit": "1,000 아데나", "minOrder": 129000 },
+        { "server": "아덴", "price": 62, "unit": "1,000 아데나", "minOrder": 186000 },
+        { "server": "아툰", "price": 92, "unit": "1,000 아데나", "minOrder": 92000 },
+        { "server": "크리스터", "price": 120, "unit": "1,000 아데나", "minOrder": 60000 },
+        { "server": "파아그리오", "price": 160, "unit": "1,000 아데나", "minOrder": 80000 }
+      ]
+    },
+    {
+      "id": "lineage-m",
+      "name": "리니지M",
+      "shortName": "리니지M",
+      "tag": "리니지",
+      "money": "다이아",
+      "partnerUrl": "https://idfarm.co.kr/p/JP3PWGzl",
+      "listUrl": "https://idfarm.co.kr/ItemMarket/gameMoney/2?trx_type=SELL",
+      "detailUrl": "../game-deal/lineage-m.html",
+      "detailLabel": "리니지M 다이아 시세",
+      "checkedAt": "2026-12-13 16:35",
+      "note": "1,000 다이아당 370원 매물은 금액이 비정상적으로 낮아 표에서 제외했습니다. 서버·수량 편차가 가장 큰 게임입니다.",
+      "servers": [
+        { "server": "오렌4", "price": 9000, "unit": "1,000 다이아", "minOrder": 18000 },
+        { "server": "그림리퍼2", "price": 15000, "unit": "1,000 다이아", "minOrder": 15000 },
+        { "server": "윈다우드2", "price": 16000, "unit": "1,000 다이아", "minOrder": 160000 }
+      ]
+    },
+    {
+      "id": "lineage-w",
+      "name": "리니지W",
+      "shortName": "리니지W",
+      "tag": "리니지",
+      "money": "다이아",
+      "partnerUrl": "https://idfarm.co.kr/p/DrAIYWE5",
+      "listUrl": "https://idfarm.co.kr/ItemMarket/gameMoney/62?trx_type=SELL",
+      "detailUrl": "../game-deal/lineage-m.html",
+      "detailLabel": "리니지W 다이아 시세",
+      "checkedAt": "2026-12-13 16:35",
+      "note": "매물 수가 적어(8건) 서버별 표본이 좁습니다. 최소 구매 20만 원대부터 시작합니다.",
+      "servers": [
+        { "server": "알폰스1", "price": 16667, "unit": "1,000 다이아", "minOrder": 200000 },
+        { "server": "데스나이트01", "price": 17000, "unit": "1,000 다이아", "minOrder": 255000 },
+        { "server": "데몬03", "price": 17500, "unit": "1,000 다이아", "minOrder": 70000 },
+        { "server": "서버전체", "price": 18125, "unit": "1,000 다이아", "minOrder": 145000 }
+      ]
+    },
+    {
+      "id": "aion2",
+      "name": "아이온2",
+      "shortName": "아이온2",
+      "tag": "아이온2",
+      "money": "키나",
+      "partnerUrl": "https://idfarm.co.kr/p/G8eJz4yZ",
+      "listUrl": "https://idfarm.co.kr/ItemMarket/gameMoney/407?trx_type=SELL",
+      "detailUrl": null,
+      "detailLabel": null,
+      "checkedAt": "2026-12-13 16:35",
+      "note": "천족·마족 구분이 있는 게임입니다. 서버전체가 가장 싸고 종족 지정 서버는 3,000원대입니다.",
+      "servers": [
+        { "server": "서버전체", "price": 1600, "unit": "1,000만 키나", "minOrder": 16000 },
+        { "server": "월드거래소(천족)", "price": 3000, "unit": "1,000만 키나", "minOrder": 3000 },
+        { "server": "월드거래소(마족)", "price": 3000, "unit": "1,000만 키나", "minOrder": 60000 },
+        { "server": "콰이링(마족)", "price": 3000, "unit": "1,000만 키나", "minOrder": null },
+        { "server": "울고른(마족)", "price": 3125, "unit": "1,000만 키나", "minOrder": null },
+        { "server": "시엘(천족)", "price": 3300, "unit": "1,000만 키나", "minOrder": 3300 },
+        { "server": "이슈타르(천족)", "price": 6000, "unit": "1,000만 키나", "minOrder": 60000 },
+        { "server": "오다르(마족)", "price": 6000, "unit": "1,000만 키나", "minOrder": 60000 }
+      ]
+    },
+    {
+      "id": "lostark",
+      "name": "로스트아크",
+      "shortName": "로스트아크",
+      "tag": "로스트아크",
+      "money": "골드",
+      "partnerUrl": "https://idfarm.co.kr/p/MVazoIFz",
+      "listUrl": "https://idfarm.co.kr/ItemMarket/gameMoney/30?trx_type=SELL",
+      "detailUrl": null,
+      "detailLabel": null,
+      "checkedAt": "2026-12-13 16:35",
+      "note": "서버전체가 444원(1만당)으로 가장 저렴하고, 카단·실리안·니나브 지정 매물은 590원대입니다.",
+      "servers": [
+        { "server": "서버전체", "price": 444, "unit": "1만 골드", "minOrder": 16000 },
+        { "server": "카단", "price": 590, "unit": "1만 골드", "minOrder": 5900 },
+        { "server": "실리안", "price": 590, "unit": "1만 골드", "minOrder": 590 },
+        { "server": "니나브", "price": 590, "unit": "1만 골드", "minOrder": 590 }
+      ]
+    },
+    {
+      "id": "dungeon-fighter",
+      "name": "던전앤파이터",
+      "shortName": "던전앤파이터",
+      "tag": "던파",
+      "money": "골드",
+      "partnerUrl": null,
+      "listUrl": "https://idfarm.co.kr/ItemMarket/gameMoney/11?trx_type=SELL",
+      "detailUrl": null,
+      "detailLabel": null,
+      "checkedAt": "2026-12-13 16:35",
+      "note": "확인 시점 아이디팜 매물은 카인·통합서버 두 곳만 잡혔습니다. 디레지에 등 다른 서버는 매물이 없어 표에 넣지 않았습니다.",
+      "servers": [
+        { "server": "카인", "price": 600, "unit": "100만 골드", "minOrder": 6000 },
+        { "server": "통합서버", "price": 700, "unit": "100만 골드", "minOrder": 35000 }
+      ]
+    }
+  ]
+}

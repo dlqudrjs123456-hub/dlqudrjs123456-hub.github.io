@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="google-adsense-account" content="ca-pub-6994157936075128">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6994157936075128" crossorigin="anonymous"></script>
+<title>게임별·서버별 통합 시세표 — 메이플·리니지·로스트아크·던파 최저가 | 이득 연구소</title>
+<meta name="description" content="메이플스토리·메이플랜드·메이플스토리월드·리니지 클래식·리니지M·리니지W·아이온2·로스트아크·던전앤파이터의 서버별 게임머니 최저가를 한 화면에서 비교합니다. 표시된 갱신 시각과 출처(아이디팜 매물)를 함께 적고, 게임마다 아이디팜 링크를 바로 붙였습니다.">
+<meta name="theme-color" content="#0E7A5F">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
+<meta name="keywords" content="게임머니 시세, 서버별 시세, 메이플스토리 스카니아 시세, 메이플스토리 루나 시세, 메이플랜드 메소 시세, 리니지 클래식 아데나 시세, 리니지M 다이아 시세, 아이온2 키나 시세, 로스트아크 골드 시세, 던전앤파이터 카인 골드 시세">
+<link rel="canonical" href="https://dlqudrjs123456-hub.github.io/game-info/prices.html">
+<meta property="og:site_name" content="이득 연구소">
+<meta property="og:type" content="website">
+<meta property="og:title" content="게임별·서버별 통합 시세표 — 9개 게임 최저가">
+<meta property="og:description" content="메이플·리니지·아이온2·로스트아크·던파 게임머니를 서버별로 비교. 갱신 시각과 출처를 표시하고, 게임마다 아이디팜 링크를 붙였습니다.">
+<meta property="og:url" content="https://dlqudrjs123456-hub.github.io/game-info/prices.html">
+<meta property="og:locale" content="ko_KR">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230E7A5F'/%3E%3Cpath d='M8 22l5-5 3.5 3 6-7' stroke='%23fff' stroke-width='2.8' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  .price-head{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin:6px 0 2px}
+  .stamp{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;font-weight:700;color:var(--brand-ink);background:var(--brand-soft);border-radius:999px;padding:5px 12px;font-variant-numeric:tabular-nums}
+  .stamp .dot{width:7px;height:7px;border-radius:50%;background:var(--brand);flex:none}
+  .stamp.muted{color:var(--ink-2);background:var(--surface-2)}
+  .tabs{display:flex;gap:7px;overflow-x:auto;padding:4px 0 12px;margin:14px 0 0;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+  .tabs button{
+    flex:none;font:inherit;font-size:13.5px;font-weight:700;color:var(--ink-2);
+    background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:8px 14px;cursor:pointer;white-space:nowrap;
+  }
+  .tabs button[aria-selected="true"]{color:#fff;background:var(--brand);border-color:var(--brand)}
+  .panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}
+  .panel h2{font-size:20px;margin:0 0 4px;letter-spacing:-.03em}
+  .panel .meta{font-size:12.5px;color:var(--ink-3);margin:0 0 12px;font-variant-numeric:tabular-nums}
+  .panel table{width:100%;border-collapse:collapse;font-size:14.5px}
+  .panel th,.panel td{padding:9px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
+  .panel th{font-size:12.5px;color:var(--ink-3);font-weight:700;background:var(--surface-2)}
+  .panel td.num{font-family:var(--mono);white-space:nowrap;font-variant-numeric:tabular-nums}
+  .panel td strong{font-size:15.5px}
+  .panel tr:last-child td{border-bottom:0}
+  .panel .note{font-size:13px;color:var(--ink-2);margin:12px 0 0;line-height:1.65}
+  .panel .actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  .btn-idfarm{
+    display:inline-flex;align-items:center;gap:6px;background:var(--brand);color:#fff;text-decoration:none;
+    font-weight:800;font-size:14px;padding:10px 16px;border-radius:11px;
+  }
+  .btn-idfarm:hover{background:var(--brand-ink);color:#fff}
+  .btn-ghost{
+    display:inline-flex;align-items:center;gap:6px;background:var(--surface-2);color:var(--ink);
+    text-decoration:none;font-weight:700;font-size:13.5px;padding:10px 14px;border-radius:11px;border:1px solid var(--line);
+  }
+  .btn-ghost:hover{border-color:var(--line-strong);color:var(--brand-ink)}
+  .panel .checked{font-size:11.5px;color:var(--ink-3);margin-top:10px;font-variant-numeric:tabular-nums}
+  .legend{font-size:12.5px;color:var(--ink-3);margin:12px 0 0;line-height:1.7}
+  #priceApp[data-state="loading"] .panel{opacity:.65}
+  @media (max-width:560px){
+    .panel{padding:14px}
+    .panel table{font-size:13.5px}
+    .panel th,.panel td{padding:8px 5px}
+    .panel td strong{font-size:14.5px}
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://dlqudrjs123456-hub.github.io/game-info/prices.html#webpage",
+      "url": "https://dlqudrjs123456-hub.github.io/game-info/prices.html",
+      "name": "게임별·서버별 통합 시세표 — 메이플·리니지·로스트아크·던파 최저가",
+      "description": "9개 게임의 서버별 게임머니 최저가를 한 화면에서 비교합니다. 데이터는 game-deal/prices.json에서 불러오고, 화면에 마지막 갱신 시각과 출처를 표시합니다.",
+      "inLanguage": "ko",
+      "datePublished": "2026-12-13",
+      "dateModified": "2026-12-13",
+      "isPartOf": { "@type": "WebSite", "@id": "https://dlqudrjs123456-hub.github.io/#website", "name": "이득 연구소", "url": "https://dlqudrjs123456-hub.github.io/" },
+      "publisher": { "@type": "Organization", "name": "이득 연구소", "url": "https://dlqudrjs123456-hub.github.io/about.html" },
+      "about": [ { "@type": "Thing", "name": "게임머니 서버별 시세" } ],
+      "isBasedOn": "https://dlqudrjs123456-hub.github.io/game-deal/prices.json"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "이득 연구소", "item": "https://dlqudrjs123456-hub.github.io/" },
+        { "@type": "ListItem", "position": 2, "name": "게임 정보", "item": "https://dlqudrjs123456-hub.github.io/game-info/" },
+        { "@type": "ListItem", "position": 3, "name": "통합 시세표", "item": "https://dlqudrjs123456-hub.github.io/game-info/prices.html" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M8 22l5-5 3.5 3 6-7" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      이득 연구소
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="../">홈</a>
+      <a href="https://dlqudrjs123456-hub.github.io/delivery-calc/">계산기</a>
+      <a href="../guides/">가이드</a>
+      <a href="./" aria-current="page">게임 정보</a>
+      <a href="../about.html" data-hide-sm>소개</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero wrap">
+    <span class="eyebrow">🎮 통합 시세표 · 서버별</span>
+    <h1>게임별·서버별 시세를<br>한 화면에서.</h1>
+    <p class="lead">메이플스토리·메이플랜드·리니지·아이온2·로스트아크·던전앤파이터 게임머니를 서버별 최저가로 비교합니다. 표 위에 <b>실제 마지막 갱신 시각</b>과 출처를 표시하고, 표 바로 아래에 그 게임의 아이디팜 링크를 붙였습니다.</p>
+    <div class="price-head">
+      <span class="stamp" id="stamp"><span class="dot" aria-hidden="true"></span><span id="stampText">갱신 시각 불러오는 중…</span></span>
+      <span class="stamp muted" id="sourceStamp">출처: 아이디팜 게임머니 매물</span>
+    </div>
+  </section>
+
+  <div class="wrap" id="priceApp" data-state="loading">
+    <div class="tabs" id="tabs" role="tablist" aria-label="게임 선택"></div>
+
+    <div id="panels">
+      <section class="panel" aria-live="polite">
+        <h2>시세를 불러오는 중입니다…</h2>
+        <p class="meta">잠시만 기다려 주세요. 화면이 바뀌지 않으면 아래 게임별 페이지에서 확인할 수 있습니다.</p>
+        <div class="actions">
+          <a class="btn-ghost" href="../game-deal/">게임머니 시세 허브 열기</a>
+        </div>
+      </section>
+    </div>
+
+    <p class="legend" id="legend">
+      숫자는 확인 시점의 <b>서버별 최저가 매물</b> 기준입니다. 서버·수량·판매자 등급에 따라 단가가 달라지고, 매물이 팔리면 다음 최저가로 바뀝니다. 실제 결제 금액은 링크에서 확인하세요.
+    </p>
+    <p class="legend"><b>데이터 구조:</b> 이 표는 <a href="../game-deal/prices.json">/game-deal/prices.json</a>을 그대로 불러와 그립니다. 시세 스크립트가 이 파일만 갱신하면 표와 갱신 시각이 함께 바뀝니다. 갱신되지 않은 값을 '실시간'으로 표시하지 않습니다.</p>
+  </div>
+
+  <noscript>
+    <div class="wrap">
+      <div class="callout note" style="margin-top:20px">
+        <span class="callout-title">JavaScript가 꺼져 있습니다</span>
+        <p>통합 시세표는 <a href="../game-deal/prices.json">prices.json</a>을 불러와 그립니다. 게임별 시세는 <a href="../game-deal/">게임머니 시세 허브</a>에서, 업데이트 요약은 <a href="./">게임 정보</a>에서 볼 수 있습니다.</p>
+      </div>
+    </div>
+  </noscript>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../">
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M8 22l5-5 3.5 3 6-7" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          이득 연구소
+        </a>
+        <p>게임머니 시세를 서버별로, 갱신 시각과 함께 정리합니다.</p>
+      </div>
+      <nav class="footer-links" aria-label="사이트 정보">
+        <a href="../about.html">소개</a>
+        <a href="./">게임 정보</a>
+        <a href="../game-deal/">게임머니 시세 허브</a>
+        <a href="../game-deal/prices.json">시세 데이터(JSON)</a>
+        <a href="../privacy.html">개인정보처리방침</a>
+        <a href="../sitemap.xml">사이트맵</a>
+      </nav>
+    </div>
+    <div class="footer-note">
+      <p>© 2026 이득 연구소. 운영: 이병건 (사업자등록번호 535-33-01371, 상호 '지금가요') · <a href="mailto:dlqudrjs123456@gmail.com">dlqudrjs123456@gmail.com</a></p>
+      <p>게임머니·계정 거래는 19세 이상만 이용할 수 있습니다. 링크는 아이디팜 파트너스 활동의 일부로 수수료를 받을 수 있으며, 거래·결제·보증은 아이디팜에서 이루어집니다.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var app = document.getElementById('priceApp');
+  var tabsEl = document.getElementById('tabs');
+  var panelsEl = document.getElementById('panels');
+  var stampText = document.getElementById('stampText');
+  var sourceStamp = document.getElementById('sourceStamp');
+
+  function fmt(n) {
+    return Number(n).toLocaleString('ko-KR');
+  }
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+
+  function renderPanel(g) {
+    var rows = (g.servers || []).map(function (s) {
+      var price = '<strong>' + fmt(s.price) + '원</strong>';
+      var unit = ' / ' + esc(s.unit);
+      var min = (s.minOrder === null || s.minOrder === undefined) ? '—' : fmt(s.minOrder) + '원';
+      return '<tr><td>' + esc(s.server) + '</td><td class="num">' + price + unit + '</td><td class="num">' + min + '</td></tr>';
+    }).join('');
+
+    var partner = g.partnerUrl
+      ? '<a class="btn-idfarm" href="' + esc(g.partnerUrl) + '" target="_blank" rel="sponsored noopener">아이디팜에서 ' + esc(g.shortName || g.name) + ' 시세 보기 →</a>'
+      : '<a class="btn-idfarm" href="' + esc(g.listUrl) + '" target="_blank" rel="noopener">아이디팜에서 ' + esc(g.shortName || g.name) + ' 보기 →</a>';
+    var detail = g.detailUrl
+      ? '<a class="btn-ghost" href="' + esc(g.detailUrl) + '">' + esc(g.detailLabel || '상세 시세') + ' →</a>'
+      : '';
+
+    return '<section class="panel" role="tabpanel" id="panel-' + esc(g.id) + '" aria-labelledby="tab-' + esc(g.id) + '">' +
+      '<h2>' + esc(g.name) + ' <span style="font-size:14px;color:var(--ink-3);font-weight:700">' + esc(g.money) + '</span></h2>' +
+      '<p class="meta">서버별 최저가 매물 · 확인 ' + esc(g.checkedAt || '') + ' 기준</p>' +
+      '<div class="table-wrap" style="margin:0"><table><thead><tr><th>서버</th><th>최저 단가</th><th>최소 구매</th></tr></thead><tbody>' + rows + '</tbody></table></div>' +
+      (g.note ? '<p class="note">' + esc(g.note) + '</p>' : '') +
+      '<div class="actions">' + partner + detail + '</div>' +
+      '<p class="checked">출처: <a href="' + esc(g.listUrl) + '" target="_blank" rel="noopener">아이디팜 ' + esc(g.name) + ' 게임머니 페이지</a>' + (g.partnerUrl ? ' · 파트너스 링크' : ' · 파트너스 링크 없음(일반 링크)') + '</p>' +
+      '</section>';
+  }
+
+  function renderGame(games, idx) {
+    panelsEl.innerHTML = renderPanel(games[idx]);
+    Array.prototype.forEach.call(tabsEl.querySelectorAll('button'), function (b, i) {
+      b.setAttribute('aria-selected', i === idx ? 'true' : 'false');
+      b.setAttribute('tabindex', i === idx ? '0' : '-1');
+    });
+  }
+
+  function render(data) {
+    var games = data.games || [];
+    if (!games.length) throw new Error('empty');
+    app.setAttribute('data-state', 'ready');
+    stampText.textContent = (data.updatedLabel || data.updatedAt || '') + ' 기준 · 마지막 갱신';
+    if (data.sourceName) sourceStamp.textContent = '출처: ' + data.sourceName;
+    tabsEl.innerHTML = games.map(function (g, i) {
+      return '<button type="button" role="tab" id="tab-' + esc(g.id) + '" aria-controls="panel-' + esc(g.id) + '" aria-selected="' + (i === 0 ? 'true' : 'false') + '">' +
+        esc(g.shortName || g.name) + '</button>';
+    }).join('');
+    renderGame(games, 0);
+    var hash = (location.hash || '').replace('#', '');
+    if (hash) {
+      for (var i = 0; i < games.length; i++) {
+        if (games[i].id === hash) { renderGame(games, i); break; }
+      }
+    }
+    window.addEventListener('hashchange', function () {
+      var h = (location.hash || '').replace('#', '');
+      for (var k = 0; k < games.length; k++) {
+        if (games[k].id === h) { renderGame(games, k); break; }
+      }
+    });
+    tabsEl.addEventListener('click', function (e) {
+      var b = e.target.closest('button');
+      if (!b) return;
+      var i = Array.prototype.indexOf.call(tabsEl.children, b);
+      if (i >= 0) renderGame(games, i);
+    });
+    tabsEl.addEventListener('keydown', function (e) {
+      var cur = Array.prototype.indexOf.call(tabsEl.children, document.activeElement);
+      if (cur < 0) return;
+      var next = null;
+      if (e.key === 'ArrowRight') next = (cur + 1) % games.length;
+      if (e.key === 'ArrowLeft') next = (cur - 1 + games.length) % games.length;
+      if (next === null) return;
+      e.preventDefault();
+      renderGame(games, next);
+      tabsEl.children[next].focus();
+    });
+    var legend = document.getElementById('legend');
+    if (data.sourceNote) legend.innerHTML = esc(data.sourceNote).replace(/\n/g, '<br>');
+    if (data.disclosure) {
+      var d = document.createElement('p');
+      d.className = 'sponsor-note';
+      d.innerHTML = '<b>광고·제휴 안내:</b> ' + esc(data.disclosure) + ' ' + esc(data.ageNotice || '');
+      legend.parentNode.insertBefore(d, legend.nextSibling);
+    }
+  }
+
+  function fallback() {
+    app.setAttribute('data-state', 'error');
+    stampText.textContent = '갱신 시각을 불러오지 못했습니다';
+    sourceStamp.textContent = '직접 링크로 확인';
+    panelsEl.innerHTML = '<section class="panel"><h2>시세 데이터를 불러오지 못했습니다</h2>' +
+      '<p class="meta">네트워크나 캐시 문제일 수 있습니다. 아래 게임별 페이지에서 오늘의 시세를 확인하세요.</p>' +
+      '<div class="actions"><a class="btn-idfarm" href="../game-deal/">게임머니 시세 허브 열기 →</a>' +
+      '<a class="btn-ghost" href="../game-deal/prices.json">prices.json 보기</a></div></section>';
+  }
+
+  fetch('../game-deal/prices.json', { cache: 'no-store' })
+    .then(function (r) { if (!r.ok) throw new Error('http ' + r.status); return r.json(); })
+    .then(render)
+    .catch(fallback);
+})();
+</script>
+</body>
+</html>

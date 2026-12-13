@@ -1,4 +1,4 @@
-/* 하루순수익 연구소 — 공용 스타일 (외부 의존성 0) */
+/* 이득 연구소 — 공용 스타일 (외부 의존성 0) */
 :root{
   --sans:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Pretendard Variable","Malgun Gothic","Noto Sans KR","Segoe UI",system-ui,sans-serif;
   --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"D2Coding",monospace;
@@ -21,6 +21,8 @@
   --tag-living-bg:#FBF0DC;
   --tag-gear:#6B3FA0;
   --tag-gear-bg:#F1EAF9;
+  --tag-game:#0B6178;
+  --tag-game-bg:#E2F1F7;
   --warn:#9C3B12;
   --warn-bg:#FDF1E7;
   --tip-bg:#F0F6EC;
@@ -51,6 +53,8 @@
     --tag-living-bg:#2B2113;
     --tag-gear:#C3A6EC;
     --tag-gear-bg:#241B33;
+    --tag-game:#7FD3EC;
+    --tag-game-bg:#10262E;
     --warn:#F0B48A;
     --warn-bg:#2C1D14;
     --tip-bg:#182417;
@@ -180,6 +184,9 @@ h1{font-size:clamp(28px,6.2vw,44px);line-height:1.24;letter-spacing:-.045em;marg
 .tag.living{color:var(--tag-living);background:var(--tag-living-bg)}
 .tag.gear{color:var(--tag-gear);background:var(--tag-gear-bg)}
 .tag.fate{color:#8A5A12;background:#F8EEDA}
+.tag.game{color:var(--tag-game);background:var(--tag-game-bg)}
+.tag.update{color:#8A4B00;background:#FCEEDC}
+@media (prefers-color-scheme:dark){.tag.update{color:#F0C48A;background:#2C2113}}
 .card-no{font-family:var(--mono);font-size:12px;color:var(--ink-3);letter-spacing:.04em}
 .card h3{font-size:17px;line-height:1.45;letter-spacing:-.03em;margin:0 0 8px;font-weight:800;word-break:keep-all}
 .card p{margin:0;color:var(--ink-2);font-size:14px;line-height:1.62;flex:1}
@@ -191,6 +198,28 @@ h1{font-size:clamp(28px,6.2vw,44px);line-height:1.24;letter-spacing:-.045em;marg
   .card p{font-size:13.5px}
   .card .read{margin-top:7px}
 }
+
+/* ── TL;DR 요약 블록 ──────────────────── */
+.tldr{
+  background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:var(--radius-sm);padding:15px 18px 13px;margin:14px 0 22px;
+}
+.tldr .ttl{display:block;font-size:12px;font-weight:800;letter-spacing:.06em;color:var(--brand-ink);margin-bottom:7px}
+.tldr ul{margin:0;padding-left:19px}
+.tldr li{margin:0 0 5px;font-size:14.5px;line-height:1.62;color:var(--ink-2)}
+.tldr li:last-child{margin-bottom:0}
+.tldr li b{color:var(--ink)}
+
+/* ── 게임 바로가기 칩 ──────────────────── */
+.game-strip{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 6px}
+.game-strip a{
+  display:inline-flex;align-items:center;gap:5px;font-size:13.5px;font-weight:700;text-decoration:none;
+  color:var(--ink);background:var(--surface);border:1px solid var(--line);padding:7px 12px;border-radius:999px;
+}
+.game-strip a:hover{border-color:var(--line-strong);color:var(--brand-ink)}
+.game-strip a small{font-weight:600;color:var(--ink-3);font-size:11.5px}
+.sponsor-note{font-size:12.5px;color:var(--ink-3);margin:8px 0 0;line-height:1.6}
+.pill-head{display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap}
 
 /* ── 신뢰/소개 블록 ───────────────────── */
 .trust{

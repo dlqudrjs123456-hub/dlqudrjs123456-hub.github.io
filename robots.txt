@@ -1,4 +1,4 @@
-# 하루순수익 연구소 — robots.txt
+# 이득 연구소 — robots.txt
 # 2026-12-09: 네이버(Yeti)·구글·AI 검색 크롤러 허용 명시
 
 User-agent: *

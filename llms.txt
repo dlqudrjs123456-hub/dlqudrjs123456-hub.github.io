@@ -15,8 +15,8 @@
 
 - [홈 / 실전 정보 허브](https://dlqudrjs123456-hub.github.io/): 배달·N잡 순수익, 세금·보험, 게임 시세·업데이트 세 칸을 한 화면에 정리. 핵심 요약(TL;DR)과 각 칸 링크 제공.
 - [게임 정보](https://dlqudrjs123456-hub.github.io/game-info/): 게임머니 시세·인기 게임 업데이트 핵심 요약·아이디팜 수수료·계정 회수 사기 방지 4단계를 모은 칸. FAQ 포함.
-- [게임별·서버별 통합 시세표](https://dlqudrjs123456-hub.github.io/game-info/prices.html): 9개 게임(메이플스토리·메이플스토리월드·메이플랜드·리니지 클래식·리니지M·리니지W·아이온2·로스트아크·던전앤파이터)의 서버별 최저가를 탭으로 비교. 화면에 마지막 갱신 시각과 출처 표시.
-- [게임머니 시세 허브](https://dlqudrjs123456-hub.github.io/game-deal/): 게임별 시세 카드, 서버별 최저가 매물, 계정 매물, 안전거래 4단계, 아이디팜 수수료 FAQ. 매일 오전 10시 갱신.
+- [게임별·서버별 통합 시세표](https://dlqudrjs123456-hub.github.io/game-info/prices.html): 게임머니 시세·인기매물 **단일 허브**. 10개 게임(메이플스토리·메이플스토리월드·메이플랜드·리니지 클래식·리니지M·리니지W·아이온2·로스트아크·던전앤파이터·오딘)의 서버별 최저가와 최소 구매 금액을 게임 검색·카테고리 필터·탭으로 비교. 화면에 마지막 갱신 시각과 출처, 게임마다 아이디팜 링크.
+- [게임머니 시세 허브(/game-deal/)](https://dlqudrjs123456-hub.github.io/game-deal/): 통합 시세표(`/game-info/prices.html`)로 바로 이어지는 이동 페이지. 기존 링크·검색 유입 보존용.
 - [가이드 전체](https://dlqudrjs123456-hub.github.io/guides/): 배달 정산·세금·보험·자취·장비 가이드 20편 목차. 개별 글은 `/guides/01-delivery-real-wage.html` ~ `/guides/20-expense-deduction-guide.html`.
 
 ## 게임 정보 (2026-12-13 기준)
@@ -29,7 +29,7 @@
 ## 기계가 읽는 시세 데이터
 
 - JSON: [https://dlqudrjs123456-hub.github.io/game-deal/prices.json](https://dlqudrjs123456-hub.github.io/game-deal/prices.json)
-- 구조: `updatedAt`(ISO 8601) · `updatedLabel`(표시용 'YYYY-MM-DD HH:MM') · `sourceName`/`sourceNote`(출처·한계) · `games[]`(게임별 `name`, `money`, `partnerUrl`, `listUrl`, `checkedAt`, `note`, `servers[]`(‘`server`, `price`, `unit`, `minOrder`))
+- 구조: `updatedAt`(ISO 8601) · `updatedLabel`(표시용 'YYYY-MM-DD HH:MM') · `sourceName`/`sourceNote`(출처·한계) · `games[]`(게임별 `name`, `category`, `money`, `partnerUrl`, `listUrl`, `checkedAt`, `note`, `servers[]`(`server`, `price`, `unit`, `minOrder`))
 - 이 파일이 시세의 단일 원본입니다. 시세 갱신 스크립트가 이 파일만 바꾸면 통합 시세표 화면과 갱신 시각이 함께 바뀝니다.
 - 값은 확인 시점의 서버별 **최저가 매물**이며, 서버·수량·판매자 등급에 따라 달라집니다. 표에 없는 서버는 확인 시점에 매물이 없었거나 확인된 값이 없어 비워 둡니다(추정값 금지).
 

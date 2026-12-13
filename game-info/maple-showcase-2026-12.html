@@ -27,6 +27,46 @@
 <meta property="og:locale" content="ko_KR">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230E7A5F'/%3E%3Cpath d='M8 22l5-5 3.5 3 6-7' stroke='%23fff' stroke-width='2.8' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="../styles.css">
+<style>
+  /* ── 읽기 편하게: 짧은 문단·넉넉한 줄간격·표 강조 ─────────── */
+  .article-head .dek{font-size:17.5px;line-height:1.85;color:var(--ink-2)}
+  .prose{font-size:17px}
+  .prose p{line-height:1.9;margin:0 0 20px}
+  .prose li{line-height:1.86;margin-bottom:8px}
+  .prose h2{
+    margin:54px 0 16px;padding-top:6px;font-size:clamp(21px,3.2vw,25px);line-height:1.4;
+    border-top:1px solid var(--line);padding-top:18px;
+  }
+  .prose h2:first-of-type{border-top:0;padding-top:0;margin-top:34px}
+  .prose h3{margin:34px 0 12px;font-size:18px}
+  .prose .tldr{padding:18px 20px;margin-bottom:26px}
+  .prose .tldr li{font-size:15.5px;line-height:1.85;margin-bottom:9px}
+  .prose .table-wrap{margin:10px 0 24px}
+  .prose table{font-size:14.5px}
+  .prose th,.prose td{padding:13px 12px;line-height:1.68}
+  .prose th{font-size:12.5px;letter-spacing:.01em;color:var(--ink-2)}
+  .prose td{color:var(--ink-2)}
+  .prose td:first-child{color:var(--ink);font-weight:750}
+  .prose td strong{color:var(--brand-ink);font-weight:850}
+  .prose .num-cell{font-size:13.5px}
+  .prose ol{padding-left:22px}
+  .prose ol li{margin-bottom:14px;line-height:1.86}
+  .prose .checklist li{padding:15px 17px}
+  .prose .checklist li b{font-size:15.5px;line-height:1.55}
+  .prose .checklist li .why{line-height:1.78;margin-top:5px}
+  .prose .callout{padding:17px 19px;line-height:1.85}
+  .prose .callout p{line-height:1.85;margin-bottom:6px}
+  .prose .table-caption{font-size:13px;line-height:1.75;margin-top:-14px}
+  @media (max-width:600px){
+    .article-head .dek{font-size:16.5px;line-height:1.8}
+    .prose p{font-size:16px;line-height:1.86;margin-bottom:17px}
+    .prose h2{margin-top:44px;padding-top:16px}
+    .prose table{font-size:13.5px}
+    .prose th,.prose td{padding:11px 8px}
+    .prose td:first-child{font-weight:750}
+    .prose .num-cell{font-size:12.5px;white-space:normal}
+  }
+</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -304,19 +344,19 @@
       </div>
 
       <h2><span class="num">10</span>시세·거래 포인트 — 업데이트가 게임머니 값에 닿는 경로</h2>
-      <p>업데이트 내용을 시세 관점에서 보면, 가격을 직접 예측하기보다 <strong>수요가 어디로 움직이는지</strong>를 체크하는 편이 안전합니다. 이득 연구소가 확인한 2026-12-13 10:12 기준 시세는 다음과 같습니다.</p>
+      <p>업데이트 내용을 시세 관점에서 보면, 가격을 직접 예측하기보다 <strong>수요가 어디로 움직이는지</strong>를 체크하는 편이 안전합니다. 이득 연구소가 확인한 2026-12-13 17:45 기준 시세는 다음과 같습니다.</p>
       <div class="table-wrap">
         <table>
-          <thead><tr><th>게임</th><th>표기 단가 (2026-12-13 10:12)</th><th>이번 업데이트와 닿는 지점</th></tr></thead>
+          <thead><tr><th>게임</th><th>표기 단가 (2026-12-13 17:45)</th><th>이번 업데이트와 닿는 지점</th></tr></thead>
           <tbody>
-            <tr><td>메이플스토리</td><td class="num-cell">1억 메소당 1,449~1,580원</td><td>스타포스·강화·장비 세팅 수요가 몰리는 이벤트 구간에 메소 소비가 늘어남</td></tr>
-            <tr><td>메이플랜드</td><td class="num-cell">100만 메소당 1,780~1,830원</td><td>본섭 업데이트와 별개 버전 — 시세는 메이플랜드 자체 수급을 따름</td></tr>
-            <tr><td>메이플스토리월드</td><td class="num-cell">100만 메소당 380원(메이플플래닛 최저)</td><td>같은 메소라도 서버별 단가 차이가 큼</td></tr>
-            <tr><td>리니지M</td><td class="num-cell">1,000 다이아당 9,000~22,000원</td><td>메이플 업데이트와 무관 — 서버·수량 편차가 큰 게임</td></tr>
+            <tr><td>메이플스토리</td><td class="num-cell">1억 메소당 1,449~1,650원</td><td>스타포스·강화·장비 세팅 수요가 몰리는 이벤트 구간에 메소 소비가 늘어남</td></tr>
+            <tr><td>메이플랜드</td><td class="num-cell">100만 메소당 1,750~1,800원</td><td>본섭 업데이트와 별개 버전 — 시세는 메이플랜드 자체 수급을 따름</td></tr>
+            <tr><td>메이플스토리월드</td><td class="num-cell">100만 메소당 372원(메이플플래닛 최저)</td><td>같은 메소라도 서버별 단가 차이가 큼</td></tr>
+            <tr><td>리니지M</td><td class="num-cell">1,000 다이아당 9,000~16,000원</td><td>메이플 업데이트와 무관 — 서버·수량 편차가 큰 게임</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="table-caption">시세는 아이디팜 매물의 서버별 최저가 스냅샷입니다. 실시간 값은 <a href="../game-deal/">게임머니 시세 허브</a>에서 매일 오전 10시에 갱신됩니다.</p>
+      <p class="table-caption">시세는 아이디팜 매물의 서버별 최저가 스냅샷입니다. 서버별 표와 최소 구매 금액은 <a href="prices.html">통합 시세표</a>에서 매일 오전 10시에 갱신됩니다.</p>
 
       <h3>체크 포인트 4가지</h3>
       <ol>
@@ -350,9 +390,9 @@
       <div class="cta">
         <div class="cta-text">
           <b>오늘의 게임머니 시세 확인</b>
-          <span>메이플스토리·메이플랜드 메소, 리니지 다이아, 로스트아크 골드 8종 — 매일 오전 10시 갱신</span>
+          <span>메이플스토리·메이플랜드 메소, 리니지 다이아, 로스트아크 골드 10종 — 매일 오전 10시 갱신</span>
         </div>
-        <a href="../game-deal/">시세 허브 →</a>
+        <a href="prices.html">통합 시세표 →</a>
       </div>
 
       <div class="next-up">
@@ -361,7 +401,7 @@
           <a href="./"><em>게임 정보</em>게임 시세·업데이트·안전거래 한 칸</a>
           <a href="../game-deal/mapleland.html"><em>시세</em>메이플랜드 100만 메소 환산표</a>
           <a href="../game-deal/idfarm-fee.html"><em>수수료</em>아이디팜 수수료·200% 구매보상</a>
-          <a href="../game-deal/"><em>시세 허브</em>게임머니 8종 실시간 매물</a>
+          <a href="prices.html"><em>통합 시세표</em>게임머니 10종 서버별 최저가</a>
         </div>
       </div>
 
@@ -388,7 +428,7 @@
         <a href="../about.html">소개</a>
         <a href="../guides/">가이드 전체</a>
         <a href="./">게임 정보</a>
-        <a href="../game-deal/">게임머니 시세</a>
+        <a href="prices.html">게임머니 통합 시세표</a>
         <a href="../privacy.html">개인정보처리방침</a>
         <a href="../sitemap.xml">사이트맵</a>
       </nav>

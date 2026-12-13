@@ -78,9 +78,22 @@
   @media (max-width:640px){
     .tldr{padding:15px 16px}
     .tldr li{font-size:14.5px}
-    .cmp-table{display:none}
+    .cmp-table{font-size:12.5px}
+    .cmp-main{display:none}
     .fee-cards{display:block}
     .section-head h2{font-size:20px}
+
+    /* 세로 카드형 표 */
+    .stackable{display:block;border:0;background:none;margin:0 0 6px}
+    .stackable thead{display:none}
+    .stackable tbody{display:block}
+    .stackable tr{display:block;background:var(--surface);border:1px solid var(--line);border-radius:13px;margin:0 0 9px;padding:11px 14px}
+    .stackable tbody th,.stackable td{display:block;border:0;padding:4px 0;font-size:13.5px;line-height:1.65;text-align:right}
+    .stackable tbody th{width:auto;background:none;font-size:15.5px;font-weight:850;color:var(--ink);padding:2px 0 7px;text-align:left}
+    .stackable td{color:var(--ink-2);white-space:normal}
+    .stackable td::before{content:attr(data-label);float:left;margin-right:12px;font-weight:700;color:var(--ink-3);font-size:12.5px;text-align:left;white-space:nowrap}
+    .stackable td b{color:var(--ink)}
+    .stackable tr:last-child{border-bottom:1px solid var(--line)}
   }
 </style>
 <script type="application/ld+json">
@@ -236,7 +249,7 @@
     </div>
 
     <div class="table-wrap" style="margin-top:0">
-      <table class="cmp-table">
+      <table class="cmp-table cmp-main">
         <caption class="sr-only" style="position:absolute;left:-9999px">아이디팜·아이템매니아·아이템베이·바로템 수수료 비교</caption>
         <thead>
           <tr>
@@ -367,7 +380,7 @@
     </div>
 
     <div class="table-wrap">
-      <table class="cmp-table">
+      <table class="cmp-table stackable">
         <thead>
           <tr>
             <th scope="col">판매 금액</th>
@@ -380,38 +393,38 @@
         <tbody>
           <tr>
             <th scope="row">100,000원</th>
-            <td class="num">94,000원</td>
-            <td class="num">94,000원</td>
-            <td class="num">94,000원</td>
-            <td class="num">94,000원</td>
+            <td class="num" data-label="아이디팜">94,000원</td>
+            <td class="num" data-label="아이템매니아">94,000원</td>
+            <td class="num" data-label="아이템베이">94,000원</td>
+            <td class="num" data-label="바로템">94,000원</td>
           </tr>
           <tr>
             <th scope="row">500,000원</th>
-            <td class="num">474,000원</td>
-            <td class="num">474,000원</td>
-            <td class="num">474,000원</td>
-            <td class="num">474,000원</td>
+            <td class="num" data-label="아이디팜">474,000원</td>
+            <td class="num" data-label="아이템매니아">474,000원</td>
+            <td class="num" data-label="아이템베이">474,000원</td>
+            <td class="num" data-label="바로템">474,000원</td>
           </tr>
           <tr>
             <th scope="row">1,000,000원</th>
-            <td class="num"><b class="hi">954,000원</b></td>
-            <td class="num">949,000원</td>
-            <td class="num">949,000원</td>
-            <td class="num">949,000원</td>
+            <td class="num" data-label="아이디팜"><b class="hi">954,000원</b></td>
+            <td class="num" data-label="아이템매니아">949,000원</td>
+            <td class="num" data-label="아이템베이">949,000원</td>
+            <td class="num" data-label="바로템">949,000원</td>
           </tr>
           <tr>
             <th scope="row">3,000,000원</th>
-            <td class="num"><b class="hi">2,954,000원</b></td>
-            <td class="num">2,946,000원</td>
-            <td class="num">2,946,000원</td>
-            <td class="num">2,944,000원</td>
+            <td class="num" data-label="아이디팜"><b class="hi">2,954,000원</b></td>
+            <td class="num" data-label="아이템매니아">2,946,000원</td>
+            <td class="num" data-label="아이템베이">2,946,000원</td>
+            <td class="num" data-label="바로템">2,944,000원</td>
           </tr>
           <tr>
             <th scope="row">10,000,000원</th>
-            <td class="num"><b class="hi">9,954,000원</b></td>
-            <td class="num">9,946,000원</td>
-            <td class="num">9,946,000원</td>
-            <td class="num">9,944,000원</td>
+            <td class="num" data-label="아이디팜"><b class="hi">9,954,000원</b></td>
+            <td class="num" data-label="아이템매니아">9,946,000원</td>
+            <td class="num" data-label="아이템베이">9,946,000원</td>
+            <td class="num" data-label="바로템">9,944,000원</td>
           </tr>
         </tbody>
       </table>
@@ -447,7 +460,7 @@
     </div>
 
     <div class="table-wrap">
-      <table class="cmp-table">
+      <table class="cmp-table stackable">
         <thead>
           <tr>
             <th scope="col">구분</th>
@@ -460,38 +473,38 @@
         <tbody>
           <tr>
             <th scope="row">보상률</th>
-            <td>거래금액 <b>200%</b></td>
-            <td>거래금액 <b>200%</b></td>
-            <td><b>마일리지 100% + 포인트 100%</b></td>
-            <td>보증 <b>100%</b> (200% 아님)</td>
+            <td data-label="아이디팜">거래금액 <b>200%</b></td>
+            <td data-label="아이템매니아">거래금액 <b>200%</b></td>
+            <td data-label="아이템베이"><b>마일리지 100% + 포인트 100%</b></td>
+            <td data-label="바로템">보증 <b>100%</b> (200% 아님)</td>
           </tr>
           <tr>
             <th scope="row">한도</th>
-            <td><b>500만 원</b></td>
-            <td><b class="hi">2,000만 원</b></td>
-            <td>300만 원</td>
-            <td>보증 상품에 따름</td>
+            <td data-label="아이디팜"><b>500만 원</b></td>
+            <td data-label="아이템매니아"><b class="hi">2,000만 원</b></td>
+            <td data-label="아이템베이">300만 원</td>
+            <td data-label="바로템">보증 상품에 따름</td>
           </tr>
           <tr>
             <th scope="row">이용료</th>
-            <td>1%(10만 미만) / 2%(10만~100만) / 3%(100만 이상)</td>
-            <td>공식 페이지에 금액 표기 없음<span style="color:var(--ink-3)"> — 결제 화면 확인</span></td>
-            <td>보상마크 상품 기준, 별도 이용료 안내 없음</td>
-            <td>프리미엄 보증 물품금액 <b>7%</b> / 일반보증은 금액별</td>
+            <td data-label="아이디팜">1%(10만 미만) / 2%(10만~100만) / 3%(100만 이상)</td>
+            <td data-label="아이템매니아">공식 페이지에 금액 표기 없음 — 결제 화면 확인</td>
+            <td data-label="아이템베이">보상마크 상품 기준, 별도 이용료 안내 없음</td>
+            <td data-label="바로템">프리미엄 보증 물품금액 <b>7%</b> / 일반보증은 금액별</td>
           </tr>
           <tr>
             <th scope="row">신청 기한</th>
-            <td>거래 종료 후 <b>30일</b> 이내<br><span style="color:var(--ink-3)">증빙은 신청 후 15일 이내</span></td>
-            <td>게임머니·아이템 30일 / <b>계정 1년</b></td>
-            <td>구매 완료 후 <b>30일</b> 이내<br><span style="color:var(--ink-3)">증빙은 35일 이내</span></td>
-            <td>보증 기간 내</td>
+            <td data-label="아이디팜">거래 종료 후 <b>30일</b> 이내 (증빙은 신청 후 15일 이내)</td>
+            <td data-label="아이템매니아">게임머니·아이템 30일 / <b>계정 1년</b></td>
+            <td data-label="아이템베이">구매 완료 후 <b>30일</b> 이내 (증빙은 35일 이내)</td>
+            <td data-label="바로템">보증 기간 내</td>
           </tr>
           <tr>
             <th scope="row">세금</th>
-            <td>보상 5만 원 초과분 <b>22%</b> 공제</td>
-            <td>보상 5만 원 초과분 <b>22%</b> 공제</td>
-            <td><b>22% 부담 없음</b>(회사 부담)</td>
-            <td>상품 안내 확인</td>
+            <td data-label="아이디팜">보상 5만 원 초과분 <b>22%</b> 공제</td>
+            <td data-label="아이템매니아">보상 5만 원 초과분 <b>22%</b> 공제</td>
+            <td data-label="아이템베이"><b>22% 부담 없음</b>(회사 부담)</td>
+            <td data-label="바로템">상품 안내 확인</td>
           </tr>
         </tbody>
       </table>
@@ -518,13 +531,13 @@
     <div class="doc">
       <p>바로패스는 30일 동안 <b>판매 수수료 5% → 4%</b>, <b>출금 수수료 1,000원 → 0원</b>, 게임머니·기타 <b>전서버 등록 30일</b>을 제공합니다. 상품권 판매는 할인 대상이 아닙니다.</p>
       <div class="table-wrap">
-        <table class="cmp-table">
+        <table class="cmp-table stackable">
           <thead><tr><th scope="col">30일 동안</th><th scope="col">절약액</th><th scope="col">이용권 값 반영</th></tr></thead>
           <tbody>
-            <tr><th scope="row">100만 원 1건 · 출금 1회</th><td class="num">10,000원 + 1,000원</td><td class="num">−22,000원</td></tr>
-            <tr class="best"><th scope="row">100만 원 3건 · 출금 3회</th><td class="num">30,000원 + 3,000원</td><td class="num">±0원</td></tr>
-            <tr><th scope="row">100만 원 5건 · 출금 5회</th><td class="num">50,000원 + 5,000원</td><td class="num"><b>+22,000원</b></td></tr>
-            <tr><th scope="row">300만 원 1건 · 출금 1회</th><td class="num">0원 + 1,000원</td><td class="num">−32,000원</td></tr>
+            <tr><th scope="row">100만 원 1건 · 출금 1회</th><td class="num" data-label="절약액">10,000원 + 1,000원</td><td class="num" data-label="이용권 값 반영 후">−22,000원</td></tr>
+            <tr class="best"><th scope="row">100만 원 3건 · 출금 3회</th><td class="num" data-label="절약액">30,000원 + 3,000원</td><td class="num" data-label="이용권 값 반영 후">±0원</td></tr>
+            <tr><th scope="row">100만 원 5건 · 출금 5회</th><td class="num" data-label="절약액">50,000원 + 5,000원</td><td class="num" data-label="이용권 값 반영 후"><b>+22,000원</b></td></tr>
+            <tr><th scope="row">300만 원 1건 · 출금 1회</th><td class="num" data-label="절약액">0원 + 1,000원</td><td class="num" data-label="이용권 값 반영 후">−32,000원</td></tr>
           </tbody>
         </table>
       </div>

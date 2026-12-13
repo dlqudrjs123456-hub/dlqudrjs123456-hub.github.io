@@ -199,8 +199,13 @@ h1{font-size:clamp(28px,6.2vw,44px);line-height:1.24;letter-spacing:-.045em;marg
   .card .read{margin-top:7px}
 }
 
-/* ── TL;DR 요약 블록 ──────────────────── */
-.tldr{
+/* ── 기사 대표 그림 ──────────────────── */
+.hero-figure{margin:20px auto 4px;max-width:var(--max)}
+.hero-figure picture{display:block}
+.hero-figure img{width:100%;height:auto;display:block;border-radius:var(--radius-sm);border:1px solid var(--line);box-shadow:var(--shadow)}
+.hero-figure figcaption{font-size:12.5px;color:var(--ink-3);margin:9px 2px 0;line-height:1.65}
+
+/* ── TL;DR 요약 블록 ──────────────────── */.tldr{
   background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);
   border-radius:var(--radius-sm);padding:15px 18px 13px;margin:14px 0 22px;
 }

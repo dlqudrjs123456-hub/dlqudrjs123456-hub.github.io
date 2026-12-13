@@ -701,15 +701,20 @@
   }
   function applyFilter() {
     var q = (qEl && qEl.value || '').trim().toLowerCase();
-    var rowsAll = document.querySelectorAll('#priceTableBody tr, #priceRows .p-row');
+    var trs = document.querySelectorAll('#priceTableBody tr');
+    var cards = document.querySelectorAll('#priceRows .p-row');
     var shown = 0;
-    Array.prototype.forEach.call(rowsAll, function (el) {
+    Array.prototype.forEach.call(trs, function (el) {
       var hit = !q || (el.getAttribute('data-srv') || '').toLowerCase().indexOf(q) >= 0;
       el.hidden = !hit;
       if (hit) shown++;
     });
+    Array.prototype.forEach.call(cards, function (el) {
+      var hit = !q || (el.getAttribute('data-srv') || '').toLowerCase().indexOf(q) >= 0;
+      el.hidden = !hit;
+    });
     if (emptyEl) emptyEl.hidden = !(q && shown === 0);
-    if (countEl) countEl.textContent = (q ? shown : shown) + '개 서버';
+    if (countEl) countEl.textContent = shown + '개 서버';
   }
   if (qEl) qEl.addEventListener('input', applyFilter);
 

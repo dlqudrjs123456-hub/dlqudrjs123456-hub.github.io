@@ -68,7 +68,7 @@
     .prose .num-cell{font-size:12px;white-space:nowrap}
     /* 넓은 표는 모바일에서 세로 카드로 */
     .prose .table-wrap:has(> table.cards){overflow:visible;margin-bottom:18px}
-    .prose table.cards{display:block;border:0;background:none}
+    .prose table.cards{display:block;border:0;background:none;min-width:0}
     .prose table.cards thead{display:none}
     .prose table.cards tbody{display:block}
     .prose table.cards tr{display:block;border:1px solid var(--line);border-radius:13px;background:var(--surface);padding:13px 15px;margin:0 0 9px}
@@ -249,7 +249,7 @@
         <li><strong>확인 메시지 확인</strong> — 카카오톡 또는 문자로 신청 확인이 옵니다. 하루가 지나도 오지 않으면 고객센터 문의로 접수하라고 안내돼 있습니다.</li>
       </ol>
       <div class="table-wrap">
-        <table>
+        <table class="cards">
           <thead><tr><th>항목</th><th>내용</th></tr></thead>
           <tbody>
             <tr><td>기간</td><td class="num-cell">2026-12-02(수) ~ 12-23(수) 정기 점검 전</td></tr>
@@ -287,7 +287,7 @@
       <h2><span class="num">4</span>12월 16일이 진짜 마감 — PICK THE NAME</h2>
       <p>사전등록과 함께 열린 <strong>PICK THE NAME</strong>은 최근 초기화된 <strong>장기 미접속 캐릭터의 이름</strong>을 선점하는 이벤트입니다. 업데이트를 앞두고 비어 있는 이름들 가운데 원하는 것을 골라 응모하는 방식입니다.</p>
       <div class="table-wrap">
-        <table>
+        <table class="cards">
           <thead><tr><th>항목</th><th>내용</th></tr></thead>
           <tbody>
             <tr><td>응모 대상</td><td>최근 초기화된 <strong>장기 미접속 캐릭터의 이름</strong></td></tr>
@@ -307,7 +307,7 @@
       <h2><span class="num">5</span>12월 19일 16시 — 쇼케이스에서 무엇이 나오나</h2>
       <p>업데이트의 <strong>구체적인 로드맵</strong>은 12월 19일(토) <strong>2026 윈터 쇼케이스</strong>에서 공개됩니다. 이 자리에서 다음 콘텐츠의 순서와 시기가 정해지므로, 12월 23일에 무엇부터 할지가 여기서 갈립니다.</p>
       <div class="table-wrap">
-        <table>
+        <table class="cards">
           <thead><tr><th>시간</th><th>프로그램</th></tr></thead>
           <tbody>
             <tr><td class="num-cell">11:00</td><td>모험가 입장 · 현장 이벤트 오픈(미니게임 3종 아케이드존·포토존·응원 메시지월·럭키드로우)</td></tr>
@@ -318,7 +318,7 @@
       </div>
       <p class="table-caption">근거: 디스이즈게임 2026-12-11 현장 안내, 스마일게이트 보도자료. 발표 종료 시각은 <b>예정</b>이며 현장 진행에 따라 달라질 수 있습니다. 콘서트와 발표는 로스트아크 공식 유튜브 채널에서 생중계됩니다.</p>
       <div class="table-wrap">
-        <table>
+        <table class="cards">
           <thead><tr><th>구분</th><th>내용</th></tr></thead>
           <tbody>
             <tr><td>일시·장소</td><td>2026-12-19(토) · 일산 킨텍스 제2전시장 9홀</td></tr>
@@ -335,16 +335,16 @@
       <h2><span class="num">6</span>12월 23일 — 확인된 것과 아직 모르는 것</h2>
       <p>지금 시점에서 확정된 사실과, 쇼케이스 이후에 정해질 사실을 나눠 두는 것이 좋습니다. 확정된 내용만으로 미리 준비하고, 나머지는 19일 발표를 보고 정하는 편이 헛수고가 적습니다.</p>
       <div class="table-wrap">
-        <table>
-          <thead><tr><th>구분</th><th>내용</th></tr></thead>
+        <table class="cards">
+          <thead><tr><th>항목</th><th>내용</th><th>상태</th></tr></thead>
           <tbody>
-            <tr><td>확정</td><td>업데이트 시작일 <strong>2026-12-23(수)</strong>, 콘텐츠는 이날부터 <strong>순차 공개</strong></td></tr>
-            <tr><td>확정</td><td><strong>새 바다와 대륙</strong> 추가 — 탐험 가능한 지역 확장</td></tr>
-            <tr><td>확정</td><td><strong>메인 스토리</strong> 진행과 함께 세계관 확장(2부 '신들의 전쟁')</td></tr>
-            <tr><td>확정</td><td>세계관 확장에 맞춘 <strong>신규 레이드</strong> 등 콘텐츠 추가</td></tr>
-            <tr><td>미공개</td><td>레이드 이름·입장 레벨·보상, 신규 지역의 레벨 구간, 성장 지원의 구체적 내용</td></tr>
-            <tr><td>미공개</td><td>각 콘텐츠의 <strong>정확한 공개 순서와 날짜</strong> — 12월 19일 쇼케이스에서 발표</td></tr>
-            <tr><td>주의</td><td>해외 글로벌 티저의 <strong>2027년 1월 20일</strong>은 <strong>국내 일정과 별개</strong>입니다</td></tr>
+            <tr><td>업데이트 시작일</td><td data-label="내용"><strong>2026-12-23(수)</strong>, 콘텐츠는 이날부터 <strong>순차 공개</strong></td><td data-label="상태">확정</td></tr>
+            <tr><td>신규 지역</td><td data-label="내용"><strong>새 바다와 대륙</strong> 추가 — 탐험 가능한 지역 확장</td><td data-label="상태">확정</td></tr>
+            <tr><td>메인 스토리</td><td data-label="내용">이야기 진행과 함께 세계관 확장(2부 '신들의 전쟁')</td><td data-label="상태">확정</td></tr>
+            <tr><td>신규 레이드</td><td data-label="내용">세계관 확장에 맞춘 신규 레이드 등 콘텐츠 추가</td><td data-label="상태">확정</td></tr>
+            <tr><td>레이드 상세</td><td data-label="내용">레이드 이름·입장 레벨·보상, 신규 지역의 레벨 구간, 성장 지원의 구체적 내용</td><td data-label="상태">미공개</td></tr>
+            <tr><td>공개 순서</td><td data-label="내용">각 콘텐츠의 <strong>정확한 공개 순서와 날짜</strong> — 12월 19일 쇼케이스에서 발표</td><td data-label="상태">미공개</td></tr>
+            <tr><td>해외 일정</td><td data-label="내용">글로벌 티저의 <strong>2027년 1월 20일</strong>은 <strong>국내 일정과 별개</strong>입니다</td><td data-label="상태">주의</td></tr>
           </tbody>
         </table>
       </div>

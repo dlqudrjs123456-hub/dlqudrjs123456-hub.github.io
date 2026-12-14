@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-13T20:05:00+09:00",
-  "updatedLabel": "2026-12-13 20:05",
+  "updatedAt": "2026-12-14T10:35:00+09:00",
+  "updatedLabel": "2026-12-14 10:35",
   "sourceName": "아이디팜 매물 최저가 · 아이템매니아 전일 시세",
   "sourceNote": "게임별·서버별로 아이디팜 '최저가 물품' 단가와 아이템매니아 게임머니 시세(전일 평균·최저가)를 나란히 담았습니다. 두 사이트 모두 비로그인으로 확인되는 값만 넣었고, 단가 기준이 다르면 같은 단위로 환산해 원값(raw)을 함께 남겼습니다. 같은 서버라도 수량·판매자 등급에 따라 값이 달라지고, 매물이 팔리면 다음 값으로 바뀝니다. 이 파일(prices.json)이 갱신되면 통합 시세표가 바로 바뀝니다.",
   "disclosure": "게임별 아이디팜 링크는 아이디팜 파트너스 활동의 일부로 수수료를 받을 수 있습니다. 아이템매니아 링크는 제휴 링크가 아니며 수수료를 받지 않습니다. 링크에서 확인하는 가격은 각 사이트에 직접 접속한 것과 같습니다.",
@@ -11,15 +11,15 @@
       "name": "아이디팜",
       "what": "게임머니 '최저가 물품' 단가(1,000당·1억당 등 매물 기준)와 최소 구매 금액",
       "access": "비로그인 조회 가능",
-      "checkedAt": "2026-12-13 (게임별 값은 각 표의 아이디팜 확인 시각)"
+      "checkedAt": "2026-12-14 (게임별 값은 각 표의 아이디팜 확인 시각)"
     },
     "itemmania": {
       "name": "아이템매니아",
       "what": "게임머니 시세 페이지의 일자별 평균 시세와 최저가",
       "access": "비로그인 조회 가능(19세 이상 고지)",
-      "quoteDate": "2026-12-12",
-      "publishedAt": "19시",
-      "checkedAt": "2026-12-13 20:05",
+      "quoteDate": "2026-12-13",
+      "publishedAt": "10시",
+      "checkedAt": "2026-12-14 10:05",
       "note": "아이템매니아는 게임별로 최저가를 함께 공개하는 경우와 평균만 공개하는 경우가 있습니다. 표의 배지는 같은 기준(최저가 대 최저가)일 때만 붙이고, 평균으로 비교한 행은 '평균가 대비'로 따로 표시합니다."
     }
   },
@@ -34,35 +34,35 @@
       "idfarm": {
         "partnerUrl": "https://idfarm.co.kr/p/0uykzjMj",
         "listUrl": "https://idfarm.co.kr/ItemMarket/gameMoney/10?trx_type=SELL",
-        "checkedAt": "2026-12-13 16:31"
+        "checkedAt": "2026-12-14 10:10"
       },
       "itemmania": {
         "gameCode": "138",
         "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=138",
-        "checkedAt": "2026-12-13 20:05",
-        "quoteDate": "2026-12-12",
+        "checkedAt": "2026-12-14 10:05",
+        "quoteDate": "2026-12-13",
         "hasMin": true
       },
       "detailUrl": "../game-deal/mapleland.html",
       "detailLabel": "메이플랜드·본섭 환산표",
-      "note": "본섭 기준입니다. 에오스는 대량 매물 저가, 루나·스카니아는 1,600~1,650원대입니다. 두 사이트 모두 1억 메소당 단가로 맞춰 비교했고, 아이템매니아는 전일(2026-12-12) 최저가 기준입니다. 베라·크로아·오로라 등 다른 서버는 링크에서 확인하세요.",
+      "note": "본섭 기준입니다. 에오스·서버전체가 1억 메소당 900원으로 가장 싸고, 루나·엘리시움은 1,500~1,600원대입니다. 두 사이트 모두 1억 메소당 단가로 맞춰 비교했고, 아이템매니아는 전일(2026-12-13) 최저가 기준입니다(에오스는 10억 메소 매물을 1억당으로 환산). 크로아·스카니아는 각 사이트 한쪽에만 값이 있습니다.",
       "servers": [
         {
           "server": "에오스",
           "unit": "1억 메소",
           "idfarm": {
-            "price": 910,
-            "minOrder": 637000
+            "price": 900,
+            "minOrder": 90000
           },
           "itemmania": {
             "code": "12030",
-            "price": 800,
+            "price": 842,
             "basis": "min",
             "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=12030",
-            "quoteDate": "2026-12-12",
+            "quoteDate": "2026-12-13",
             "raw": {
-              "avg": 8880,
-              "min": 8000,
+              "avg": 9050,
+              "min": 8421,
               "unit": "10억 메소"
             }
           }
@@ -71,8 +71,23 @@
           "server": "서버전체",
           "unit": "1억 메소",
           "idfarm": {
-            "price": 1449,
-            "minOrder": 862000
+            "price": 900,
+            "minOrder": 45000
+          }
+        },
+        {
+          "server": "스카니아",
+          "unit": "1억 메소",
+          "itemmania": {
+            "code": "660",
+            "price": 1400,
+            "basis": "min",
+            "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=660",
+            "quoteDate": "2026-12-13",
+            "raw": {
+              "avg": 1620,
+              "min": 1400
+            }
           }
         },
         {
@@ -84,13 +99,13 @@
           },
           "itemmania": {
             "code": "9942",
-            "price": 1375,
+            "price": 1500,
             "basis": "min",
             "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=9942",
-            "quoteDate": "2026-12-12",
+            "quoteDate": "2026-12-13",
             "raw": {
-              "avg": 1590,
-              "min": 1375
+              "avg": 1620,
+              "min": 1500
             }
           }
         },
@@ -103,33 +118,22 @@
           },
           "itemmania": {
             "code": "10102",
-            "price": 1440,
+            "price": 1450,
             "basis": "min",
             "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=10102",
-            "quoteDate": "2026-12-12",
+            "quoteDate": "2026-12-13",
             "raw": {
-              "avg": 1560,
-              "min": 1440
+              "avg": 1630,
+              "min": 1450
             }
           }
         },
         {
-          "server": "스카니아",
+          "server": "크로아",
           "unit": "1억 메소",
           "idfarm": {
             "price": 1650,
-            "minOrder": 16500
-          },
-          "itemmania": {
-            "code": "660",
-            "price": 1417,
-            "basis": "min",
-            "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=660",
-            "quoteDate": "2026-12-12",
-            "raw": {
-              "avg": 1580,
-              "min": 1417
-            }
+            "minOrder": 1650000
           }
         }
       ]
@@ -144,32 +148,32 @@
       "idfarm": {
         "partnerUrl": "https://idfarm.co.kr/p/EW2TPmT3",
         "listUrl": "https://idfarm.co.kr/ItemMarket/gameMoney/397?trx_type=SELL",
-        "checkedAt": "2026-12-13 16:32"
+        "checkedAt": "2026-12-14 10:10"
       },
       "itemmania": {
         "gameCode": "5233",
         "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=5233",
-        "checkedAt": "2026-12-13 20:05",
-        "quoteDate": "2026-12-12",
+        "checkedAt": "2026-12-14 10:05",
+        "quoteDate": "2026-12-13",
         "hasMin": false
       },
       "detailUrl": "../game-deal/mapleland.html",
       "detailLabel": "메이플랜드·본섭 환산표",
-      "note": "월드(서버)마다 단가 기준이 다릅니다. 메이플플래닛은 100만 메소, 나머지는 1억 메소 기준으로 표시했습니다. 아이템매니아는 이 게임의 최저가를 공개하지 않아 전일 평균 시세로만 비교하고, 아르테일·로나·메이플스타는 아이템매니아에만 시세가 있습니다.",
+      "note": "월드(서버)마다 단가 기준이 다릅니다. 메이플플래닛만 100만 메소, 나머지는 1억 메소 기준입니다. 아이템매니아는 이 게임의 최저가를 공개하지 않아 전일 평균 시세로만 비교합니다. 아르테일·로나·메이플스타는 아이템매니아에만 시세가 있습니다.",
       "servers": [
         {
           "server": "메이플플래닛",
           "unit": "100만 메소",
           "idfarm": {
-            "price": 372,
-            "minOrder": 6320
+            "price": 360,
+            "minOrder": 360000
           },
           "itemmania": {
             "code": "24423",
             "price": 390,
             "basis": "avg",
             "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=24423",
-            "quoteDate": "2026-12-12",
+            "quoteDate": "2026-12-13",
             "raw": {
               "avg": 390
             }
@@ -180,12 +184,12 @@
           "unit": "1억 메소",
           "itemmania": {
             "code": "22824",
-            "price": 7380,
+            "price": 7400,
             "basis": "avg",
             "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=22824",
-            "quoteDate": "2026-12-12",
+            "quoteDate": "2026-12-13",
             "raw": {
-              "avg": 7380
+              "avg": 7400
             }
           }
         },
@@ -194,12 +198,12 @@
           "unit": "1억 메소",
           "itemmania": {
             "code": "22825",
-            "price": 11220,
+            "price": 11190,
             "basis": "avg",
             "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=22825",
-            "quoteDate": "2026-12-12",
+            "quoteDate": "2026-12-13",
             "raw": {
-              "avg": 11220
+              "avg": 11190
             }
           }
         },
@@ -211,7 +215,7 @@
             "price": 13820,
             "basis": "avg",
             "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=23724",
-            "quoteDate": "2026-12-12",
+            "quoteDate": "2026-12-13",
             "raw": {
               "avg": 13820
             }
@@ -221,16 +225,16 @@
           "server": "메이플어스",
           "unit": "1억 메소",
           "idfarm": {
-            "price": 7990,
-            "minOrder": 39950
+            "price": 7000,
+            "minOrder": 7000
           }
         },
         {
           "server": "메이플포텐셜",
           "unit": "1억 메소",
           "idfarm": {
-            "price": 13000,
-            "minOrder": 13000
+            "price": 11500,
+            "minOrder": 11500
           }
         }
       ]
@@ -243,29 +247,29 @@
       "category": "메이플",
       "money": "메소",
       "idfarm": {
-        "partnerUrl": "https://idfarm.co.kr/p/sfJovECm",
+        "partnerUrl": "https://idfarm.co.kr/p/W2onPg44",
         "listUrl": "https://idfarm.co.kr/ItemMarket/gameMoney/504?trx_type=SELL",
-        "checkedAt": "2026-12-13 16:34"
+        "checkedAt": "2026-12-14 10:10"
       },
       "itemmania": null,
       "detailUrl": "../game-deal/mapleland.html",
       "detailLabel": "메이플랜드 100만 메소 시세·환산표",
-      "note": "서버 지정 없이 받는 '서버전체'가 일반 지정 서버보다 쌉니다. 프리미엄 매물은 1,830원(100만당)대입니다. 아이템매니아 게임머니 시세에는 메이플랜드가 없어 아이디팜 값만 표시합니다.",
+      "note": "서버 지정 없이 받는 '서버전체'가 지정 서버보다 쌉니다. 프리미엄(접속중) 매물은 100만당 1,820원대입니다. 아이템매니아 게임머니 시세에는 메이플랜드가 없어 아이디팜 값만 표시합니다.",
       "servers": [
         {
           "server": "서버전체",
           "unit": "100만 메소",
           "idfarm": {
-            "price": 1750,
-            "minOrder": 192500
+            "price": 1760,
+            "minOrder": 88000
           }
         },
         {
           "server": "일반(지정 서버)",
           "unit": "100만 메소",
           "idfarm": {
-            "price": 1800,
-            "minOrder": 360000
+            "price": 1790,
+            "minOrder": 1790
           }
         }
       ]
@@ -280,19 +284,38 @@
       "idfarm": {
         "partnerUrl": "https://idfarm.co.kr/p/3vZfuIn6",
         "listUrl": "https://idfarm.co.kr/ItemMarket/gameMoney/455?trx_type=SELL",
-        "checkedAt": "2026-12-13 16:35"
+        "checkedAt": "2026-12-14 10:10"
       },
       "itemmania": {
         "gameCode": "5913",
         "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=5913",
-        "checkedAt": "2026-12-13 20:05",
-        "quoteDate": "2026-12-12",
+        "checkedAt": "2026-12-14 10:05",
+        "quoteDate": "2026-12-13",
         "hasMin": false
       },
       "detailUrl": "../game-deal/lineage-m.html",
       "detailLabel": "리니지 시리즈 시세 정리",
-      "note": "서버별 최저가 상위 6개입니다. 데포로쥬·켄라우헬·아툰·크리스터·파아그리오는 1,000 아데나당, 아덴은 10만 아데나 매물을 1,000 아데나당으로 환산해 비교했습니다. 아이템매니아는 최저가 대신 전일 평균 시세를 공개합니다.",
+      "note": "서버별 최저가 상위입니다. 아덴은 10만 아데나 매물을 1,000 아데나당으로 환산해 비교했습니다. 아이템매니아는 최저가 대신 전일 평균 시세를 공개합니다. 크리스터가 1,000 아데나당 47원으로 가장 낮습니다.",
       "servers": [
+        {
+          "server": "크리스터",
+          "unit": "1,000 아데나",
+          "idfarm": {
+            "price": 47,
+            "minOrder": 470000
+          },
+          "itemmania": {
+            "code": "24196",
+            "price": 48,
+            "basis": "avg",
+            "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=24196",
+            "quoteDate": "2026-12-13",
+            "raw": {
+              "avg": 480,
+              "unit": "1만 아데나"
+            }
+          }
+        },
         {
           "server": "데포로쥬",
           "unit": "1,000 아데나",
@@ -302,12 +325,12 @@
           },
           "itemmania": {
             "code": "24188",
-            "price": 51,
+            "price": 52,
             "basis": "avg",
             "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=24188",
-            "quoteDate": "2026-12-12",
+            "quoteDate": "2026-12-13",
             "raw": {
-              "avg": 510,
+              "avg": 520,
               "unit": "1만 아데나"
             }
           }
@@ -324,7 +347,7 @@
             "price": 45,
             "basis": "avg",
             "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=24189",
-            "quoteDate": "2026-12-12",
+            "quoteDate": "2026-12-13",
             "raw": {
               "avg": 450,
               "unit": "1만 아데나"
@@ -340,12 +363,12 @@
           },
           "itemmania": {
             "code": "24995",
-            "price": 41,
+            "price": 44,
             "basis": "avg",
             "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=24995",
-            "quoteDate": "2026-12-12",
+            "quoteDate": "2026-12-13",
             "raw": {
-              "avg": 4120,
+              "avg": 4410,
               "unit": "10만 아데나"
             }
           }
@@ -353,35 +376,12 @@
         {
           "server": "아툰",
           "unit": "1,000 아데나",
-          "idfarm": {
-            "price": 92,
-            "minOrder": 92000
-          },
           "itemmania": {
             "code": "24198",
             "price": 48,
             "basis": "avg",
             "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=24198",
-            "quoteDate": "2026-12-12",
-            "raw": {
-              "avg": 480,
-              "unit": "1만 아데나"
-            }
-          }
-        },
-        {
-          "server": "크리스터",
-          "unit": "1,000 아데나",
-          "idfarm": {
-            "price": 120,
-            "minOrder": 60000
-          },
-          "itemmania": {
-            "code": "24196",
-            "price": 48,
-            "basis": "avg",
-            "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=24196",
-            "quoteDate": "2026-12-12",
+            "quoteDate": "2026-12-13",
             "raw": {
               "avg": 480,
               "unit": "1만 아데나"
@@ -391,16 +391,12 @@
         {
           "server": "파아그리오",
           "unit": "1,000 아데나",
-          "idfarm": {
-            "price": 160,
-            "minOrder": 80000
-          },
           "itemmania": {
             "code": "24213",
             "price": 40,
             "basis": "avg",
             "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=24213",
-            "quoteDate": "2026-12-12",
+            "quoteDate": "2026-12-13",
             "raw": {
               "avg": 400,
               "unit": "1만 아데나"
@@ -419,18 +415,18 @@
       "idfarm": {
         "partnerUrl": "https://idfarm.co.kr/p/JP3PWGzl",
         "listUrl": "https://idfarm.co.kr/ItemMarket/gameMoney/2?trx_type=SELL",
-        "checkedAt": "2026-12-13 20:02"
+        "checkedAt": "2026-12-14 10:10"
       },
       "itemmania": {
         "gameCode": "3449",
         "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=3449",
-        "checkedAt": "2026-12-13 20:05",
-        "quoteDate": "2026-12-12",
+        "checkedAt": "2026-12-14 10:05",
+        "quoteDate": "2026-12-13",
         "hasMin": false
       },
       "detailUrl": "../game-deal/lineage-m.html",
       "detailLabel": "리니지M 다이아 시세",
-      "note": "1,000 다이아당 단가입니다. 아이디팜 '최저가 물품'에는 1,000당 370원·9,000원처럼 시세와 크게 벌어진 매물이 섞여 있고, 실제 대부분 매물은 1만 8,000~2만 4,000원대입니다. 표의 아이디팜 값은 그 최저가 매물 기준이므로 수량·최소 구매를 링크에서 확인하세요. 데포로쥬·켄라우헬은 아이템매니아에만 있습니다.",
+      "note": "1,000 다이아당 단가입니다. 아이디팜 '최저가 물품' 맨 위에 1,000당 370원(최소 7,400원) 매물이 뜨는데 시세와 크게 벌어져 표에서 뺐습니다(어제와 같은 매물). 실제 대부분 매물은 1만 8,000~2만 4,000원대입니다. 데포로쥬·켄라우헬은 아이템매니아에만 있습니다.",
       "servers": [
         {
           "server": "오렌4",
@@ -452,7 +448,7 @@
             "price": 25400,
             "basis": "avg",
             "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=18099",
-            "quoteDate": "2026-12-12",
+            "quoteDate": "2026-12-13",
             "raw": {
               "avg": 2540,
               "unit": "100 다이아"
@@ -475,7 +471,7 @@
             "price": 21300,
             "basis": "avg",
             "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=14060",
-            "quoteDate": "2026-12-12",
+            "quoteDate": "2026-12-13",
             "raw": {
               "avg": 213000,
               "unit": "1만 다이아"
@@ -490,7 +486,7 @@
             "price": 21200,
             "basis": "avg",
             "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=14061",
-            "quoteDate": "2026-12-12",
+            "quoteDate": "2026-12-13",
             "raw": {
               "avg": 21200,
               "unit": "1,000 다이아"
@@ -509,13 +505,13 @@
       "idfarm": {
         "partnerUrl": "https://idfarm.co.kr/p/DrAIYWE5",
         "listUrl": "https://idfarm.co.kr/ItemMarket/gameMoney/62?trx_type=SELL",
-        "checkedAt": "2026-12-13 16:35"
+        "checkedAt": "2026-12-14 10:10"
       },
       "itemmania": {
         "gameCode": "4763",
         "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=4763",
-        "checkedAt": "2026-12-13 20:05",
-        "quoteDate": "2026-12-12",
+        "checkedAt": "2026-12-14 10:05",
+        "quoteDate": "2026-12-13",
         "hasMin": false
       },
       "detailUrl": "../game-deal/lineage-m.html",
@@ -542,7 +538,7 @@
             "price": 15500,
             "basis": "avg",
             "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=18455",
-            "quoteDate": "2026-12-12",
+            "quoteDate": "2026-12-13",
             "raw": {
               "avg": 1550,
               "unit": "100 다이아"
@@ -561,7 +557,7 @@
             "price": 16700,
             "basis": "avg",
             "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=18550",
-            "quoteDate": "2026-12-12",
+            "quoteDate": "2026-12-13",
             "raw": {
               "avg": 1670,
               "unit": "100 다이아"
@@ -588,18 +584,18 @@
       "idfarm": {
         "partnerUrl": "https://idfarm.co.kr/p/G8eJz4yZ",
         "listUrl": "https://idfarm.co.kr/ItemMarket/gameMoney/407?trx_type=SELL",
-        "checkedAt": "2026-12-13 16:35"
+        "checkedAt": "2026-12-14 10:10"
       },
       "itemmania": {
         "gameCode": "5799",
         "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=5799",
-        "checkedAt": "2026-12-13 20:05",
-        "quoteDate": "2026-12-12",
+        "checkedAt": "2026-12-14 10:05",
+        "quoteDate": "2026-12-13",
         "hasMin": false
       },
       "detailUrl": null,
       "detailLabel": null,
-      "note": "1,000만 키나당 단가입니다. 천족·마족 구분이 있는 게임이고, 아이템매니아는 100만 키나 기준 평균 시세를 공개해 1,000만 키나당으로 환산했습니다. 서버전체(아이디팜)는 종족 지정 없는 매물이라 아이템매니아와 직접 비교하지 않았습니다.",
+      "note": "1,000만 키나당 단가입니다. 천족·마족 구분이 있는 게임이고, 아이템매니아는 100만 키나 기준 평균 시세를 공개해 1,000만 키나당으로 환산했습니다. 아이디팜 전일 시세 패널은 2026-12-08 값(3,600원)에서 갱신되지 않고 있습니다. 서버전체(아이디팜)는 종족 지정 없는 매물이라 아이템매니아와 직접 비교하지 않았습니다.",
       "servers": [
         {
           "server": "서버전체",
@@ -621,7 +617,7 @@
             "price": 3000,
             "basis": "avg",
             "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=24084",
-            "quoteDate": "2026-12-12",
+            "quoteDate": "2026-12-13",
             "raw": {
               "avg": 300,
               "unit": "100만 게임머니"
@@ -637,12 +633,12 @@
           },
           "itemmania": {
             "code": "24085",
-            "price": 2900,
+            "price": 2800,
             "basis": "avg",
             "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=24085",
-            "quoteDate": "2026-12-12",
+            "quoteDate": "2026-12-13",
             "raw": {
-              "avg": 290,
+              "avg": 280,
               "unit": "100만 게임머니"
             }
           }
@@ -652,16 +648,16 @@
           "unit": "1,000만 키나",
           "idfarm": {
             "price": 3000,
-            "minOrder": null
+            "minOrder": 60000
           },
           "itemmania": {
             "code": "23887",
-            "price": 3000,
+            "price": 2800,
             "basis": "avg",
             "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=23887",
-            "quoteDate": "2026-12-12",
+            "quoteDate": "2026-12-13",
             "raw": {
-              "avg": 300,
+              "avg": 280,
               "unit": "100만 게임머니"
             }
           }
@@ -671,16 +667,16 @@
           "unit": "1,000만 키나",
           "idfarm": {
             "price": 3125,
-            "minOrder": null
+            "minOrder": 250000
           },
           "itemmania": {
             "code": "23880",
-            "price": 3300,
+            "price": 3000,
             "basis": "avg",
             "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=23880",
-            "quoteDate": "2026-12-12",
+            "quoteDate": "2026-12-13",
             "raw": {
-              "avg": 330,
+              "avg": 300,
               "unit": "100만 게임머니"
             }
           }
@@ -688,16 +684,12 @@
         {
           "server": "시엘(천족)",
           "unit": "1,000만 키나",
-          "idfarm": {
-            "price": 3300,
-            "minOrder": 3300
-          },
           "itemmania": {
             "code": "23755",
             "price": 3300,
             "basis": "avg",
             "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=23755",
-            "quoteDate": "2026-12-12",
+            "quoteDate": "2026-12-13",
             "raw": {
               "avg": 330,
               "unit": "100만 게임머니"
@@ -707,18 +699,14 @@
         {
           "server": "이슈타르(천족)",
           "unit": "1,000만 키나",
-          "idfarm": {
-            "price": 6000,
-            "minOrder": 60000
-          },
           "itemmania": {
             "code": "23970",
-            "price": 3400,
+            "price": 3300,
             "basis": "avg",
             "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=23970",
-            "quoteDate": "2026-12-12",
+            "quoteDate": "2026-12-13",
             "raw": {
-              "avg": 340,
+              "avg": 330,
               "unit": "100만 게임머니"
             }
           }
@@ -726,18 +714,14 @@
         {
           "server": "오다르(마족)",
           "unit": "1,000만 키나",
-          "idfarm": {
-            "price": 6000,
-            "minOrder": 60000
-          },
           "itemmania": {
             "code": "23882",
-            "price": 2800,
+            "price": 2700,
             "basis": "avg",
             "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=23882",
-            "quoteDate": "2026-12-12",
+            "quoteDate": "2026-12-13",
             "raw": {
-              "avg": 280,
+              "avg": 270,
               "unit": "100만 게임머니"
             }
           }
@@ -754,18 +738,18 @@
       "idfarm": {
         "partnerUrl": "https://idfarm.co.kr/p/MVazoIFz",
         "listUrl": "https://idfarm.co.kr/ItemMarket/gameMoney/30?trx_type=SELL",
-        "checkedAt": "2026-12-13 16:35"
+        "checkedAt": "2026-12-14 10:10"
       },
       "itemmania": {
         "gameCode": "2696",
         "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=2696",
-        "checkedAt": "2026-12-13 20:05",
-        "quoteDate": "2026-12-12",
+        "checkedAt": "2026-12-14 10:05",
+        "quoteDate": "2026-12-13",
         "hasMin": false
       },
       "detailUrl": null,
       "detailLabel": null,
-      "note": "1만 골드당 단가입니다. 아이디팜 서버전체가 444원으로 가장 저렴하고, 지정 서버는 590원대입니다. 아이템매니아는 10만 골드 기준 평균 시세를 1만 골드당으로 환산했고, 루페온은 아이템매니아에만 있습니다.",
+      "note": "1만 골드당 단가입니다. 아이디팜 서버전체가 444원으로 가장 저렴하고, 지정 서버는 500원입니다. 아이템매니아는 10만 골드 기준 평균 시세를 1만 골드당으로 환산했고, 카단·니나브는 오늘 아이디팜 최저가 목록에 없어 아이템매니아 값만 실었습니다.",
       "servers": [
         {
           "server": "서버전체",
@@ -778,18 +762,14 @@
         {
           "server": "카단",
           "unit": "1만 골드",
-          "idfarm": {
-            "price": 590,
-            "minOrder": 5900
-          },
           "itemmania": {
             "code": "17291",
-            "price": 465,
+            "price": 468,
             "basis": "avg",
             "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=17291",
-            "quoteDate": "2026-12-12",
+            "quoteDate": "2026-12-13",
             "raw": {
-              "avg": 4650,
+              "avg": 4680,
               "unit": "10만 골드"
             }
           }
@@ -798,17 +778,17 @@
           "server": "실리안",
           "unit": "1만 골드",
           "idfarm": {
-            "price": 590,
-            "minOrder": 590
+            "price": 500,
+            "minOrder": 500000
           },
           "itemmania": {
             "code": "16175",
-            "price": 504,
+            "price": 472,
             "basis": "avg",
             "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=16175",
-            "quoteDate": "2026-12-12",
+            "quoteDate": "2026-12-13",
             "raw": {
-              "avg": 5040,
+              "avg": 4720,
               "unit": "10만 골드"
             }
           }
@@ -816,18 +796,14 @@
         {
           "server": "니나브",
           "unit": "1만 골드",
-          "idfarm": {
-            "price": 590,
-            "minOrder": 590
-          },
           "itemmania": {
             "code": "18182",
-            "price": 471,
+            "price": 461,
             "basis": "avg",
             "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=18182",
-            "quoteDate": "2026-12-12",
+            "quoteDate": "2026-12-13",
             "raw": {
-              "avg": 4710,
+              "avg": 4610,
               "unit": "10만 골드"
             }
           }
@@ -835,14 +811,18 @@
         {
           "server": "루페온",
           "unit": "1만 골드",
+          "idfarm": {
+            "price": 500,
+            "minOrder": 150000
+          },
           "itemmania": {
             "code": "15409",
-            "price": 475,
+            "price": 477,
             "basis": "avg",
             "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=15409",
-            "quoteDate": "2026-12-12",
+            "quoteDate": "2026-12-13",
             "raw": {
-              "avg": 4750,
+              "avg": 4770,
               "unit": "10만 골드"
             }
           }
@@ -859,18 +839,18 @@
       "idfarm": {
         "partnerUrl": "https://idfarm.co.kr/p/UH4DxOEa",
         "listUrl": "https://idfarm.co.kr/ItemMarket/gameMoney/11?trx_type=SELL",
-        "checkedAt": "2026-12-13 17:42"
+        "checkedAt": "2026-12-14 10:10"
       },
       "itemmania": {
         "gameCode": "281",
         "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=281",
-        "checkedAt": "2026-12-13 20:05",
-        "quoteDate": "2026-12-12",
+        "checkedAt": "2026-12-14 10:05",
+        "quoteDate": "2026-12-13",
         "hasMin": true
       },
       "detailUrl": null,
       "detailLabel": null,
-      "note": "100만 골드당 단가입니다. 아이디팜 매물은 카인·통합서버 두 곳만 잡혔습니다. 아이템매니아는 두 서버 모두 전일 최저가와 평균을 함께 공개해 같은 기준(최저가)으로 비교했고, 디레지에는 아이템매니아에만 있습니다.",
+      "note": "100만 골드당 단가입니다. 아이디팜 최저가는 카인 600원이고, 통합서버는 프리미엄 매물 700원(최소 35,000원)입니다. 디레지에는 아이디팜 매물이 없어 아이템매니아 값만 실었습니다. 아이템매니아는 세 서버 모두 전일 최저가와 평균을 함께 공개해 같은 기준(최저가)으로 비교했습니다.",
       "servers": [
         {
           "server": "카인",
@@ -881,13 +861,13 @@
           },
           "itemmania": {
             "code": "2640",
-            "price": 567,
+            "price": 563,
             "basis": "min",
             "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=2640",
-            "quoteDate": "2026-12-12",
+            "quoteDate": "2026-12-13",
             "raw": {
-              "avg": 660,
-              "min": 567
+              "avg": 630,
+              "min": 563
             }
           }
         },
@@ -900,13 +880,13 @@
           },
           "itemmania": {
             "code": "12189",
-            "price": 567,
+            "price": 570,
             "basis": "min",
             "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=12189",
-            "quoteDate": "2026-12-12",
+            "quoteDate": "2026-12-13",
             "raw": {
-              "avg": 622,
-              "min": 5667,
+              "avg": 6140,
+              "min": 5700,
               "unit": "1,000만 골드"
             }
           }
@@ -919,9 +899,9 @@
             "price": 620,
             "basis": "min",
             "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=2641",
-            "quoteDate": "2026-12-12",
+            "quoteDate": "2026-12-13",
             "raw": {
-              "avg": 670,
+              "avg": 640,
               "min": 620
             }
           }
@@ -938,13 +918,13 @@
       "idfarm": {
         "partnerUrl": "https://idfarm.co.kr/p/mwamaI6J",
         "listUrl": "https://idfarm.co.kr/ItemMarket/gameMoney/33?trx_type=SELL",
-        "checkedAt": "2026-12-13 17:45"
+        "checkedAt": "2026-12-14 10:10"
       },
       "itemmania": {
         "gameCode": "4696",
         "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=4696",
-        "checkedAt": "2026-12-13 20:05",
-        "quoteDate": "2026-12-12",
+        "checkedAt": "2026-12-14 10:05",
+        "quoteDate": "2026-12-13",
         "hasMin": false
       },
       "detailUrl": null,
@@ -963,7 +943,7 @@
             "price": 40000,
             "basis": "avg",
             "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=18064",
-            "quoteDate": "2026-12-12",
+            "quoteDate": "2026-12-13",
             "raw": {
               "avg": 4000,
               "unit": "1,000 게임머니"
@@ -982,7 +962,7 @@
             "price": 33900,
             "basis": "avg",
             "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=21632",
-            "quoteDate": "2026-12-12",
+            "quoteDate": "2026-12-13",
             "raw": {
               "avg": 3390,
               "unit": "1,000 게임머니"
@@ -998,12 +978,12 @@
           },
           "itemmania": {
             "code": "18021",
-            "price": 39300,
+            "price": 38000,
             "basis": "avg",
             "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=18021",
-            "quoteDate": "2026-12-12",
+            "quoteDate": "2026-12-13",
             "raw": {
-              "avg": 3930,
+              "avg": 3800,
               "unit": "1,000 게임머니"
             }
           }
@@ -1017,12 +997,12 @@
           },
           "itemmania": {
             "code": "18057",
-            "price": 34100,
+            "price": 36900,
             "basis": "avg",
             "url": "https://www.itemmania.com/game_info/money/index.html?gamecode=18057",
-            "quoteDate": "2026-12-12",
+            "quoteDate": "2026-12-13",
             "raw": {
-              "avg": 3410,
+              "avg": 3690,
               "unit": "1,000 게임머니"
             }
           }

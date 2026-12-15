@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="google-adsense-account" content="ca-pub-6994157936075128">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6994157936075128" crossorigin="anonymous"></script>
+<title>실업급여 받으면서 배달·알바 — 하루 소득 신고 안 하면 그 4주가 통째로 날아갑니다 | 이득 연구소</title>
+<meta name="description" content="실업급여(구직급여)를 받는 중에 배달·아르바이트를 하면 실업인정일마다 근로일과 소득을 신고해야 합니다(고용보험법 §47). 하루 9만 원을 뛰면 그날 실업급여 5만 9,326원은 0원, 신고하지 않으면 그 실업인정대상기간 4주치 전액이 반환·지급정지되고 추가징수와 형사처벌까지 갑니다. 라이더(노무제공자) 감액 공식과 계산 예, 고용24 신고 순서를 정리했습니다.">
+<meta name="theme-color" content="#0E7A5F">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
+<meta name="keywords" content="실업급여 알바, 실업급여 배달, 수급 중 아르바이트, 실업인정 소득 신고, 고용보험법 47조, 구직급여 감액, 노무제공자 실업급여, 부정수급 반환 추가징수, 고용24 실업인정, 배달 라이더 실업급여">
+<link rel="canonical" href="https://dlqudrjs123456-hub.github.io/guides/25-unemployment-side-job.html">
+<meta property="og:site_name" content="이득 연구소">
+<meta property="og:type" content="article">
+<meta property="og:title" content="실업급여 받고 배달 3일 — 신고 안 하면 4주치 166만 원 통째로 반환">
+<meta property="og:description" content="하루 9만 원 뛰면 그날 실업급여 0원. 신고하면 3일 빼고 25일, 안 하면 4주 전액 지급정지 + 반환·추가징수.">
+<meta property="og:url" content="https://dlqudrjs123456-hub.github.io/guides/25-unemployment-side-job.html">
+<meta property="og:image" content="https://dlqudrjs123456-hub.github.io/assets/guide-25-unemployment-side-job-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="실업급여 수급 중 배달 알바 인포그래픽 — 하루 9만 원이면 그날 0원, 신고하면 3일 빼고 25일, 안 하면 4주치 166만 원 반환">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="실업급여 받고 배달 3일 — 신고 안 하면 4주치 166만 원 통째로 반환">
+<meta name="twitter:description" content="1일 소득 신고(§47) 안 하면 그 4주 전액 지급정지 · 반환 + 추가징수 · 3년 이하 징역 또는 3천만 원 이하 벌금">
+<meta name="twitter:image" content="https://dlqudrjs123456-hub.github.io/assets/guide-25-unemployment-side-job-og.jpg">
+<meta property="og:locale" content="ko_KR">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230E7A5F'/%3E%3Cpath d='M8 22l5-5 3.5 3 6-7' stroke='%23fff' stroke-width='2.8' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  /* ── 읽기 편하게: 짧은 문단·넉넉한 줄간격·표 강조 ─────────── */
+  .article-head .dek{font-size:17.5px;line-height:1.85;color:var(--ink-2)}
+  .prose{font-size:17px}
+  .prose p{line-height:1.9;margin:0 0 20px}
+  .prose li{line-height:1.86;margin-bottom:8px}
+  .prose h2{
+    margin:54px 0 16px;font-size:clamp(21px,3.2vw,25px);line-height:1.4;
+    border-top:1px solid var(--line);padding-top:18px;
+  }
+  .prose h2:first-of-type{border-top:0;padding-top:0;margin-top:34px}
+  .prose h3{margin:34px 0 12px;font-size:18px}
+  .prose .tldr{padding:18px 20px;margin-bottom:26px}
+  .prose .tldr li{font-size:15.5px;line-height:1.85;margin-bottom:9px}
+  .prose .table-wrap{margin:10px 0 24px}
+  .prose table{font-size:14.5px}
+  .prose th,.prose td{padding:13px 12px;line-height:1.68}
+  .prose th{font-size:12.5px;letter-spacing:.01em;color:var(--ink-2)}
+  .prose td{color:var(--ink-2)}
+  .prose td:first-child{color:var(--ink);font-weight:750}
+  .prose td strong{color:var(--brand-ink);font-weight:850}
+  .prose .num-cell{font-size:13.5px;background:color-mix(in srgb,var(--brand) 6%,transparent);color:var(--ink);font-weight:800}
+  .prose ol{padding-left:22px}
+  .prose ol li{margin-bottom:14px;line-height:1.86}
+  .prose .checklist li{display:grid;grid-template-columns:18px 1fr;column-gap:11px;row-gap:3px;align-items:start;padding:15px 17px}
+  .prose .checklist li::before{grid-column:1;grid-row:1 / span 2;margin-top:4px}
+  .prose .checklist li b{grid-column:2;grid-row:1;font-size:15.5px;line-height:1.55}
+  .prose .checklist li .why{grid-column:2;grid-row:2;display:block;line-height:1.78;margin-top:0}
+  .prose .callout{padding:17px 19px;line-height:1.85}
+  .prose .callout p{line-height:1.85;margin-bottom:6px}
+  .prose .table-caption{font-size:13px;line-height:1.75;margin-top:-14px}
+  .prose .guide-figure{margin:26px 0 30px}
+  .prose .guide-figure img{border-radius:14px;border:1px solid var(--line)}
+  .prose .guide-figure figcaption{font-size:13px;line-height:1.7;color:var(--ink-3);margin-top:9px}
+  @media (max-width:600px){
+    .article-head .dek{font-size:16.5px;line-height:1.8}
+    .prose p{font-size:16px;line-height:1.86;margin-bottom:17px}
+    .prose h2{margin-top:44px;padding-top:16px}
+    .prose table{font-size:13.5px}
+    .prose th,.prose td{padding:11px 8px}
+    .prose td:first-child{font-weight:750}
+    .prose .num-cell{font-size:12px;white-space:nowrap}
+    /* 넓은 표는 모바일에서 세로 카드로 */
+    .prose .table-wrap:has(> table.cards){overflow:visible;margin-bottom:18px}
+    .prose table.cards{display:block;border:0;background:none;min-width:0}
+    .prose table.cards thead{display:none}
+    .prose table.cards tbody{display:block}
+    .prose table.cards tr{display:block;border:1px solid var(--line);border-radius:13px;background:var(--surface);padding:13px 15px;margin:0 0 9px}
+    .prose table.cards tr:last-child{margin-bottom:0}
+    .prose table.cards td{display:block;border:0;padding:0;background:none!important;font-size:14.5px;line-height:1.66;white-space:normal}
+    .prose table.cards td + td{margin-top:7px;padding-top:7px;border-top:1px dashed var(--line)}
+    .prose table.cards td[data-label]::before{content:attr(data-label);display:block;font-size:11px;font-weight:800;letter-spacing:.03em;color:var(--ink-3);margin-bottom:2px}
+    .prose table.cards td:first-child{font-size:15.5px;font-weight:850;color:var(--ink)}
+    .prose table.cards td:first-child::before{display:none}
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://dlqudrjs123456-hub.github.io/guides/25-unemployment-side-job.html#article",
+      "headline": "실업급여 받으면서 배달·알바 — 하루 소득 신고 안 하면 그 4주가 통째로 날아갑니다",
+      "alternativeHeadline": "실업급여 받고 배달 3일, 신고 안 하면 4주치 166만 원 반환",
+      "description": "실업급여 수급 중 배달·아르바이트 소득 신고 의무(고용보험법 제47조)와 취업 인정 기준(시행규칙 제92조), 노무제공자 감액 계산(법 제77조의8 제8항·시행령 제104조의15 제7항), 신고하지 않았을 때의 지급 정지·반환·추가징수·형사처벌을 59,326원 일액 예시로 계산했습니다.",
+      "datePublished": "2026-12-16",
+      "dateModified": "2026-12-16",
+      "inLanguage": "ko",
+      "author": { "@type": "Person", "name": "이병건", "url": "https://dlqudrjs123456-hub.github.io/about.html" },
+      "publisher": { "@type": "Organization", "name": "이득 연구소", "url": "https://dlqudrjs123456-hub.github.io/about.html" },
+      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://dlqudrjs123456-hub.github.io/guides/25-unemployment-side-job.html" },
+      "isPartOf": { "@type": "WebSite", "@id": "https://dlqudrjs123456-hub.github.io/#website", "name": "이득 연구소" },
+      "image": "https://dlqudrjs123456-hub.github.io/assets/guide-25-unemployment-side-job.png",
+      "about": [ { "@type": "Thing", "name": "실업급여" }, { "@type": "Thing", "name": "고용보험법" }, { "@type": "Thing", "name": "부정수급" } ],
+      "citation": [
+        "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20261127&lsiSeq=286253",
+        "https://www.law.go.kr/lsLinkProc.do?joNo=006100000&lsNm=%EA%B3%A0%EC%9A%A9%EB%B3%B4%ED%97%98%EB%B2%95&mode=10",
+        "https://www.law.go.kr/lsLinkProc.do?joNo=006200000&lsNm=%EA%B3%A0%EC%9A%A9%EB%B3%B4%ED%97%98%EB%B2%95&mode=10",
+        "https://law.go.kr/lsLinkCommonInfo.do?lspttninfSeq=169705",
+        "https://1350.moel.go.kr/home/hp/data/faqView.do?faq_idx=1000001211"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "이득 연구소", "item": "https://dlqudrjs123456-hub.github.io/" },
+        { "@type": "ListItem", "position": 2, "name": "가이드", "item": "https://dlqudrjs123456-hub.github.io/guides/" },
+        { "@type": "ListItem", "position": 3, "name": "실업급여 수급 중 배달·알바", "item": "https://dlqudrjs123456-hub.github.io/guides/25-unemployment-side-job.html" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://dlqudrjs123456-hub.github.io/guides/25-unemployment-side-job.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "실업급여 받는 동안 하루 아르바이트도 신고해야 하나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "네. 금액과 관계없이 근로를 제공한 사실 자체를 실업인정일에 신고해야 합니다(고용보험법 제47조 제1항). 임금을 받지 못한 경우에도 신고 대상입니다. 신고하면 근로한 날을 뺀 나머지 날에 대해서만 구직급여가 지급됩니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "하루 소득이 얼마면 실업급여가 0원이 되나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "1일 소득이 구직급여일액 이상이면 취업으로 보아 그날 구직급여는 전액 지급되지 않습니다(고용보험법 시행규칙 제92조 제4호). 일액이 59,326원이면 하루 59,326원 이상 번 날이 전부 해당됩니다. 일액 미만이면 차액만 감액되고 일부는 지급됩니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "신고하지 않으면 어떻게 되나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "1회 위반이면 그 실업인정대상기간(통상 4주)에 한정해 구직급여를 지급하지 않고(고용보험법 제61조 제2항), 그 기간에 이미 받은 돈은 반환 대상이 됩니다(시행규칙 제104조 제2호). 여기에 지급받은 금액의 2배 이하 추가징수(제62조 제2항)와 3년 이하 징역 또는 3천만 원 이하 벌금(제116조 제2항)이 별도로 붙습니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "배달 라이더도 같은 기준인가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "노무제공자인 피보험자는 별도 특례가 적용됩니다(고용보험법 제77조의8 제8항). 단기노무제공자로 노무를 제공하는 등 취업에 해당하면 그 노무제공일수만큼 일액 전액이 감액되고, 그 밖의 경우에는 1일 평균소득에서 고시 금액(일액의 30%+초과분의 30%)을 뺀 만큼 감액됩니다. 1일 평균소득이 일액을 넘으면 전부 감액됩니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "실업급여 신청 직후 7일(대기기간)에 일하면 부정수급인가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "대기기간은 구직급여 지급 대상기간이 아니어서 그 기간에 단기 근로를 해도 부정수급이 아닙니다(고용노동부 1350 안내). 다만 대기기간이 끝난 뒤 실업인정대상기간에 일한 사실은 반드시 신고해야 합니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "신고를 깜빡했는데 나중에 자진신고하면 줄어드나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "조사 전에 스스로 신고하면 반환은 하되 추가징수를 면제받을 수 있습니다(시행규칙 제105조 제4항). 조사에 성실히 따르고 반환금·추가징수금 즉시 납부를 서면으로 확약하면 추가징수액의 60%만 내는 감경도 있습니다(같은 조 제3항)." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로가기</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M8 22l5-5 3.5 3 6-7" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>이득 연구소</a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="../">홈</a>
+      <a href="https://dlqudrjs123456-hub.github.io/delivery-calc/">계산기</a>
+      <a href="./" aria-current="page">가이드</a>
+      <a href="../game-info/">게임 정보</a>
+      <a href="../about.html" data-hide-sm>소개</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<article class="article">
+  <div class="wrap">
+    <p class="crumbs"><a href="../">홈</a><span>›</span><a href="./">가이드</a><span>›</span>실업급여 수급 중 배달·알바</p>
+    <header class="article-head">
+      <span class="tag tax">세금·보험</span>
+      <h1>실업급여 받고 배달 3일,<br>신고 안 하면<br>4주치 166만 원 통째로 반환</h1>
+      <p class="dek">하루 9만 원을 뛰면 그날 실업급여 <b>5만 9,326원</b>은 0원입니다. 신고하면 <b>3일만 빠지고 25일</b>이 들어오지만, 신고하지 않으면 <b>그 실업인정대상기간 4주치 전액</b>이 지급 정지·반환되고 <b>추가징수</b>와 <b>3년 이하 징역 또는 3천만 원 이하 벌금</b>이 따로 붙습니다. 2026년 12월 16일, 고용보험법 조문으로 확인했습니다.</p>
+      <div class="byline"><b>이득 연구소</b><span>·</span><span>2026년 12월 16일</span><span>·</span><span>약 9분</span></div>
+    </header>
+
+    <div class="prose">
+      <div class="tldr">
+        <span class="ttl">3줄 요약</span>
+        <ul>
+          <li><b>일한 날은 '실업한 날'이 아닙니다.</b> 구직급여는 실업한 날에만 지급되므로(고용보험법 §44①), 근로를 제공한 날은 그날 하루치가 통째로 빠집니다. 1일 소득이 일액 이상이면 아예 <b>취업</b>으로 봅니다(시행규칙 §92④).</li>
+          <li><b>신고는 금액과 무관하게 의무입니다.</b> 실업인정대상기간 중 근로 사실을 실업인정일에 신고하지 않으면, 그 <b>4주 전체</b>가 지급 정지되고(§61②) 이미 받은 돈은 반환 대상입니다. 여기에 <b>추가징수</b>(§62)와 형사처벌(§116)이 별개로 붙습니다.</li>
+          <li><b>숫자로 보면 차이가 큽니다.</b> 일액 59,326원 기준으로 4주(28일) 중 3일을 일하고 신고하면 <b>1,483,150원</b>, 신고하지 않으면 <b>3,322,256원</b>(반환 1,661,128 + 추가징수 1,661,128)을 토해낼 수 있습니다.</li>
+        </ul>
+      </div>
+
+      <p>실업급여를 받는 사람이 가장 많이 하는 질문이 <strong>"배달 좀 뛰어도 되나요?"</strong>입니다. 답은 <strong>"뛰어도 되지만, 뛴 날은 신고해야 한다"</strong>입니다. 신고하면 그날 하루치만 빠지고 나머지는 그대로 들어옵니다. 문제는 신고를 빼먹었을 때입니다. <strong>하루 이틀 일한 사실</strong> 하나로 <strong>4주치 전액</strong>이 날아갑니다.</p>
+
+      <figure class="guide-figure">
+        <img src="../assets/guide-25-unemployment-side-job.png" alt="실업급여 수급 중 배달·알바 인포그래픽. 새벽 눈 내린 골목에서 라이더가 휴대폰을 보는 장면 아래에 하루 배달 9만 원이면 그날 0원, 신고하면 3일 빼고 25일 148만 3,150원, 신고 안 하면 4주치 166만 원 반환과 추가징수를 정리한 카드." width="1080" height="1350" loading="lazy">
+        <figcaption>하루 9만 원이면 그날 0원 · 신고하면 3일 빼고 25일 · 신고 안 하면 4주치 166만 원 반환 (일액 59,326원 예시).</figcaption>
+      </figure>
+
+      <h2><span class="num">1</span>결론부터: 하루 9만 원 뛰면 그날 5만 9,326원은 0원</h2>
+      <p>구직급여는 <strong>"실업한 상태에 있는 날"</strong> 중 실업인정을 받은 날에 지급합니다(고용보험법 제44조 제1항). 근로를 제공한 날은 실업한 날이 아니므로 지급 대상에서 빠집니다. 금액을 나눠서 일부만 주는 구조가 아니라, <strong>그날은 없던 날이 되는</strong> 구조입니다.</p>
+      <p>여기에 하나 더 있습니다. 1일 소득이 <strong>구직급여일액 이상</strong>이면 아예 <strong>취업</strong>한 것으로 봅니다(시행규칙 제92조 제4호). 일액이 5만 9,326원이면 하루 9만 원을 뛴 날은 "취업"이 되고, 그날 5만 9,326원은 <strong>전액 0원</strong>입니다. 반대로 하루 3만 원을 벌었다면 감액만 되고 일부는 들어옵니다.</p>
+      <div class="callout">
+        <p><b>왜 이렇게 되나</b> — 실업급여는 "소득이 없어서 생활이 어려운 동안"을 메우는 돈입니다. 일해서 돈을 번 날까지 같이 주면 두 번 받는 셈이 되기 때문입니다. 그래서 일한 날은 <b>지급하지 않고</b>, 일하지 않은 날만 채워 줍니다.</p>
+      </div>
+
+      <h2><span class="num">2</span>무엇을 신고하나 — '취업'의 기준 9가지</h2>
+      <p>법은 "고용노동부령으로 정하는 기준에 해당하는 취업을 한 경우" 신고하라고만 정하고(제47조 제1항), 그 기준은 시행규칙 제92조에 있습니다. 아래 중 하나만 걸려도 신고 대상입니다.</p>
+      <div class="table-wrap">
+        <table class="cards">
+          <thead><tr><th>취업으로 보는 경우</th><th>배달·알바에서 흔한 모습</th><th>근거</th></tr></thead>
+          <tbody>
+            <tr><td>1개월 소정근로 60시간(주 15시간) 이상</td><td data-label="모습">주 3일 고정 알바, 매장 단기 계약</td><td data-label="근거">시행규칙 §92①</td></tr>
+            <tr><td>3개월 이상 계속 근로</td><td data-label="모습">한 지사에서 계속 배달</td><td data-label="근거">§92②</td></tr>
+            <tr><td>일용근로·단기노무제공</td><td data-label="모습">하루 이틀 배달대행·퀵</td><td data-label="근거">§92③</td></tr>
+            <tr><td>1일 소득이 구직급여일액 이상</td><td data-label="모습">하루 9만 원(일액 5만 9,326원 초과)</td><td data-label="근거">§92④</td></tr>
+            <tr><td>월보수 80만 원 이상 노무제공계약 새로 체결</td><td data-label="모습">다른 지사와 새 위탁계약</td><td data-label="근거">§92⑥</td></tr>
+            <tr><td>사업자등록</td><td data-label="모습">3.3% 대신 사업자로 정산</td><td data-label="근거">§92⑧</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-caption">출처: 고용보험법 시행규칙 제92조(취업의 인정기준). 고용노동부 1350 상담은 "금액과 관계없이, 임금을 받지 못했어도 근로 사실 신고는 필수"라고 안내합니다.</p>
+      <p>중요한 것은 <strong>신고 시점</strong>입니다. 신고는 급여가 입금된 날이 아니라 <strong>근로한 사실</strong>을 기준으로, 매 실업인정일에 합니다. 1일 소득은 그 소득의 원인이 된 날로 나눠서 판단하고, 연속해서 일했다면 전체 일수로 나눕니다(1350 안내).</p>
+
+      <h2><span class="num">3</span>라이더는 계산이 다릅니다 — 노무제공자 감액 공식</h2>
+      <p>배달대행·퀵서비스 기사는 <strong>노무제공자</strong>로 고용보험에 가입합니다(2022년 1월 1일부터 당연가입). 그래서 수급 중 소득이 있을 때 <strong>근로자와 다른 특례</strong>가 적용됩니다(고용보험법 제77조의8 제8항, 시행령 제104조의15 제7항).</p>
+      <div class="table-wrap">
+        <table class="cards">
+          <thead><tr><th>경우</th><th>감액 방식</th></tr></thead>
+          <tbody>
+            <tr><td>취업에 해당(단기노무제공·일액 이상 소득 등)</td><td data-label="감액">그 노무제공일수 × 구직급여일액 <strong>전부 감액</strong></td></tr>
+            <tr><td>그 밖의 소득</td><td data-label="감액">1일 평균소득 − (일액의 30% + 초과분의 30%)만큼 <strong>차감</strong></td></tr>
+            <tr><td>1일 평균소득이 일액 초과</td><td data-label="감액"><strong>전부 감액</strong> (고시 제2025-108호)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>일액 59,326원을 넣어 계산하면 기준선은 <strong>일액의 30% = 17,798원</strong>입니다. 하루 소득 I에 대해 감액액은 <strong>0.7 × I − 12,458원</strong>(단, I가 17,798원 이하면 0)이 됩니다.</p>
+      <div class="table-wrap">
+        <table class="cards">
+          <thead><tr><th>하루 소득</th><th>그날 감액</th><th>그날 받는 금액</th></tr></thead>
+          <tbody>
+            <tr><td>1만 5,000원</td><td data-label="감액" class="num-cell">0원</td><td data-label="지급" class="num-cell">59,326원</td></tr>
+            <tr><td>3만 원</td><td data-label="감액" class="num-cell">8,542원</td><td data-label="지급" class="num-cell">50,784원</td></tr>
+            <tr><td>4만 원</td><td data-label="감액" class="num-cell">15,542원</td><td data-label="지급" class="num-cell">43,784원</td></tr>
+            <tr><td>5만 원</td><td data-label="감액" class="num-cell">22,542원</td><td data-label="지급" class="num-cell">36,784원</td></tr>
+            <tr><td><strong>6만 원</strong></td><td data-label="감액" class="num-cell"><strong>59,326원</strong></td><td data-label="지급" class="num-cell"><strong>0원</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-caption">2026년 1월 1일 시행 고용노동부 고시 제2025-108호 기준. 하루 경계에서 금액이 뚝 떨어지는 이유는, 일액을 넘는 순간 '차감'이 아니라 '취업'으로 처리되기 때문입니다.</p>
+
+      <h2><span class="num">4</span>신고하면: 3일만 빠지고 25일이 들어옵니다</h2>
+      <p>실업인정대상기간은 보통 <strong>4주(28일)</strong>입니다. 여기서 3일을 배달하고 신고하면 나머지 <strong>25일</strong>에 대해 구직급여가 지급됩니다.</p>
+      <div class="table-wrap">
+        <table class="cards">
+          <thead><tr><th>구분</th><th>일수</th><th>금액</th></tr></thead>
+          <tbody>
+            <tr><td>실업인정대상기간</td><td data-label="일수">28일</td><td data-label="금액">—</td></tr>
+            <tr><td>배달한 날(취업·전액 감액)</td><td data-label="일수">3일</td><td data-label="금액" class="num-cell">0원</td></tr>
+            <tr><td>지급되는 날</td><td data-label="일수">25일</td><td data-label="금액" class="num-cell">1,483,150원</td></tr>
+            <tr><td>신고 안 했을 때</td><td data-label="일수">28일 전액</td><td data-label="금액" class="num-cell">1,661,128원 반환</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>즉 신고로 잃는 것은 <strong>3일치 17만 7,978원</strong>입니다. 신고하지 않으면 <strong>4주치 166만 1,128원</strong>이 반환 대상이 되고, 여기에 추가징수가 붙습니다. <strong>3일 번 27만 원 때문에 332만 원을 토해내는</strong> 구조입니다.</p>
+
+      <h2><span class="num">5</span>신고 안 하면: 4주 전체가 지급 정지됩니다</h2>
+      <p>부정행위에 대한 제재는 <strong>지급 제한</strong>, <strong>반환·추가징수</strong>, <strong>형사처벌</strong> 세 갈래로 따로 정해져 있습니다(제61조·제62조·제116조).</p>
+      <div class="table-wrap">
+        <table class="cards">
+          <thead><tr><th>제재</th><th>내용</th><th>근거</th></tr></thead>
+          <tbody>
+            <tr><td>지급 제한(1회)</td><td data-label="내용">그 <strong>실업인정대상기간에 한정</strong>해 구직급여 전부 지급 정지</td><td data-label="근거">§61②</td></tr>
+            <tr><td>지급 제한(2회 이상)</td><td data-label="내용">그 급여를 받은 날부터 <strong>남은 구직급여 전부</strong> 정지</td><td data-label="근거">§61①·②단서</td></tr>
+            <tr><td>반환</td><td data-label="내용">그 사유로 인정받은 실업기간에 받은 구직급여 <strong>전액</strong></td><td data-label="근거">§62①, 시행규칙 §104②</td></tr>
+            <tr><td>추가징수</td><td data-label="내용">받은 금액의 <strong>2배 이하</strong>(공모 시 5배) — 3회 미만 기준 1배</td><td data-label="근거">§62②, 시행규칙 §105①</td></tr>
+            <tr><td>형사처벌</td><td data-label="내용"><strong>3년 이하 징역 또는 3천만 원 이하 벌금</strong>(공모 시 5년·5천만 원)</td><td data-label="근거">§116②·①</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>대법원도 같은 방향입니다. 실업인정대상기간 41일 중 4일 취업 사실을 신고하지 않은 사건에서 <strong>그 기간 구직급여 전액 반환 명령</strong>이 재량권을 벗어나지 않는다고 봤습니다(대법원 2020두31323). "일한 날만 돌려주면 되는 것 아니냐"는 통하지 않습니다.</p>
+      <div class="callout">
+        <p><b>추가징수는 협상 대상이 아닙니다.</b> 10년간 지급 제한 횟수가 3회 미만이면 받은 금액의 100%(1배), 3~5회 미만 150%, 5회 이상 200%입니다(시행규칙 제105조). 1회 위반은 조사 전 자진신고로 면제받을 수 있고, 조사에 성실히 응하고 즉시 납부를 확약하면 60%로 줄어듭니다. 반환금·추가징수금은 통보받은 날부터 <b>30일 안</b>에 내야 하며, 금액이 크면 분할납부를 신청할 수 있습니다(시행령 제81조).</p>
+      </div>
+      <p>한 번 더 위반하면 규모가 달라집니다. <strong>10년 안에 3회 이상</strong> 지급 제한을 받으면, 그 뒤 새로 수급자격을 얻어도 <strong>1년(3회)·2년(4회)·3년(5회 이상)</strong> 동안 구직급여가 나오지 않습니다(§61⑤, 시행령 §80조의2).</p>
+
+      <h2><span class="num">6</span>실제 순서 4단계</h2>
+      <ol class="checklist">
+        <li><b>① 일한 날을 적어 둡니다</b><span class="why">날짜·지사·일한 시간·받은 금액. 정산서와 앱 캡처가 있으면 그대로 증빙이 됩니다. 배달은 <b>노무제공일</b>이 기준이고, 입금일이 아닙니다.</span></li>
+        <li><b>② 실업인정일에 고용24에서 '소득 발생'을 신고합니다</b><span class="why">실업인정 신청 화면의 취업·소득 신고 항목에 근로일과 금액을 입력합니다. 온라인 실업인정은 <b>당일 0~17시</b>에 제출해야 하고, 임시저장만 하면 미제출로 처리됩니다.</span></li>
+        <li><b>③ 애매하면 담당자에게 먼저 알립니다</b><span class="why">"며칠 일했는데 신고해야 하나"를 실업인정 담당자에게 물으면, 지급 여부와 필요 서류를 정확히 안내받습니다. 사후에 문제가 되는 것보다 먼저 알리는 편이 안전합니다.</span></li>
+        <li><b>④ 이미 놓쳤다면 조사 전에 자진신고합니다</b><span class="why">반환은 하되 추가징수를 면제받을 수 있는 길이 열려 있습니다(시행규칙 제105조 제4항). 조사가 시작된 뒤에는 이 감면이 사라집니다.</span></li>
+      </ol>
+
+      <h2><span class="num">7</span>대기 7일은 다릅니다</h2>
+      <p>실업을 신고한 날부터 <strong>7일</strong>은 대기기간으로 구직급여를 지급하지 않습니다(§49①). 지급 대상기간이 아니므로 이 기간에 단기 아르바이트를 해도 <strong>부정수급이 아닙니다</strong>(고용노동부 1350 안내). 다만 대기기간이 끝난 뒤 <strong>실업인정대상기간</strong>에 일한 사실은 반드시 신고해야 합니다. 1차 실업인정대상기간은 대기기간 다음 날부터 첫 실업인정일까지로, <strong>8일</strong>짜리인 경우가 많습니다.</p>
+      <p>그리고 <strong>계속 배달로 돌아가는 경우</strong>는 계산이 달라집니다. 주 15시간 이상 정해진 근로, 3개월 이상 계속 근로, 월보수 80만 원 이상 새 노무제공계약은 '취업'이므로 수급자격 자체가 문제됩니다. 잠깐의 알바와 본업 복귀는 구분해서 판단해야 합니다.</p>
+
+      <div class="cta">
+        <div class="cta-text">
+          <b>일한 날의 순수익부터 정확히</b>
+          <span>건수·시간·유류비를 넣으면 기름값과 보험료를 뺀 하루 순수익과 시급이 나옵니다. 실업급여와 비교할 기준이 됩니다.</span>
+        </div>
+        <a href="https://dlqudrjs123456-hub.github.io/delivery-calc/?source=guide25">계산기 열기 →</a>
+      </div>
+
+      <h2><span class="num">8</span>자주 묻는 질문</h2>
+      <h3>하루 2시간만 뛰었는데도 신고해야 하나요?</h3>
+      <p>네. 배달대행은 <strong>단기노무제공자</strong>로 노무를 제공한 경우에 해당해 '취업'으로 봅니다(시행규칙 §92③). 짧게 일했어도 그날 하루치는 전액 감액되고, 신고 의무는 그대로 있습니다.</p>
+      <h3>3.3%로 들어온 알바비도 신고 대상인가요?</h3>
+      <p>근로의 개연성이 있는 소득(자영업소득·수수료·프리랜서 활동비·강의료 등)은 신고 대상입니다(1350 안내). 사업자등록을 했다면 그 자체로 취업으로 봅니다(시행규칙 §92⑧).</p>
+      <h3>신고하면 실업급여가 아예 끊기나요?</h3>
+      <p>아니요. 일한 날만 빠지고 나머지 날은 그대로 지급됩니다. 다만 소득이 <strong>일액을 넘는 날이 반복</strong>되거나 계속 근로로 판단되면 담당자가 수급자격을 다시 검토합니다.</p>
+      <h3>추가징수를 꼭 2배로 내나요?</h3>
+      <p>아닙니다. 법의 상한이 2배이고, 실제 금액은 10년간 지급 제한 횟수로 정합니다. 3회 미만이면 1배(100%), 자진신고·1회 위반·생계 곤란 등은 면제될 수 있습니다(시행규칙 §105).</p>
+
+      <h2><span class="num">9</span>세 줄 요약</h2>
+      <p><strong>①</strong> 실업급여 수급 중 배달·알바는 <strong>할 수 있지만, 일한 날은 실업인정일에 반드시 신고</strong>해야 합니다(§47①). 하루 9만 원을 뛰면 그날 일액 5만 9,326원은 0원입니다. <strong>②</strong> 신고하면 4주 중 3일만 빠져 <strong>1,483,150원</strong>이 들어오고, 신고하지 않으면 <strong>4주치 1,661,128원 반환 + 추가징수</strong>로 <strong>3,322,256원</strong>이 됩니다. <strong>③</strong> 2회 이상이면 남은 급여 전부가 정지되고 <strong>3년 이하 징역 또는 3천만 원 이하 벌금</strong>까지 붙으니, 일한 날은 그날 저녁에 적어 두고 실업인정일에 그대로 신고하세요.</p>
+
+      <div class="next-list">
+        <a href="21-rider-unemployment-benefit.html"><em>세금·보험</em>배달기사도 실업급여 — 1년에 28만 원 내고 890만 원 받는 보험</a>
+        <a href="23-benefit-application-steps.html"><em>세금·보험</em>실업급여 신청 5단계 — 3단계에서 갈립니다</a>
+        <a href="14-2026-insurance-calc.html"><em>세금·보험</em>2026년 보험료, 월 300만 원이면 1년 11만 2,788원 더 빠집니다</a>
+        <a href="11-business-vs-freelancer.html"><em>배달정산</em>사업자 등록 vs 프리랜서(3.3%) 배달 수익 비교</a>
+      </div>
+
+      <div class="author-box">
+        <div class="avatar" aria-hidden="true">득</div>
+        <p><b>이득 연구소</b>배달·N잡·자취 생활의 실제 수익 구조를 직접 계산해 정리합니다. 실업급여·고용보험 계산은 고용보험법·시행령·시행규칙 조문과 고용노동부 1350 상담, 고용24 안내를 기준으로 확인합니다.</p>
+      </div>
+      <p class="disclaimer"><b>참고:</b> 「고용보험법」 제44조·제47조·제61조·제62조·제77조의8·제116조, 「고용보험법 시행령」 제80조·제80조의2·제81조·제104조의8 제7항·제104조의15 제7항, 「고용보험법 시행규칙」 제92조·제104조·제105조, 고용노동부 고시 제2025-108호(노무제공자의 실업인정대상기간 중 발생한 1일 평균소득에서 제외하는 금액, 2026.1.1. 시행), 고용노동부 고객상담센터 1350 안내(실업급여 수급 중 아르바이트, 2022~2026년), 대법원 2020두31323 판결(2026년 12월 16일 확인). 예시 금액의 1일 구직급여액 59,326원은 월 정산 375만 원·기초일액 98,876원의 60%로 계산한 값이며, 실제 일액은 이직 전 보수와 소정급여일수에 따라 달라집니다. 개별 사안의 신고·감액·부정수급 판단은 관할 고용센터 실업인정 담당자가 결정합니다.</p>
+    </div>
+  </div>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M8 22l5-5 3.5 3 6-7" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>이득 연구소</a>
+        <p>배달·N잡·자취 생활의 실제 수익과 비용을 숫자로 정리합니다.</p>
+      </div>
+      <nav class="footer-links" aria-label="사이트 정보">
+        <a href="../about.html">소개</a>
+        <a href="../privacy.html">개인정보처리방침</a>
+        <a href="../contact.html">문의하기</a>
+        <a href="./">가이드 전체</a>
+        <a href="../sitemap.xml">사이트맵</a>
+      </nav>
+    </div>
+    <div class="footer-note">
+      <p>© 2026 이득 연구소. 운영: 이병건 (사업자등록번호 535-33-01371, 상호 '지금가요') · <a href="mailto:dlqudrjs123456@gmail.com">dlqudrjs123456@gmail.com</a></p>
+      <p>본 사이트의 내용은 일반적인 정보 제공을 목적으로 하며, 개별 자문이 아닙니다.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

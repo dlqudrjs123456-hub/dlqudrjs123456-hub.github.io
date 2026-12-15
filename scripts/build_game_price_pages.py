@@ -71,9 +71,11 @@ GAME_COPY = {
     },
     "maple-world": {
         "title_srv": ["메이플플래닛", "아르테일", "로나"],
-        "h1": "메이플스토리월드 메소 시세, 월드별로",
+        "title": "메이플월드 메소 시세 — 메이플플래닛·아르테일·로나 월드별 단가 아이디팜·아이템매니아 비교 | 이득 연구소",
+        "name_label": "메이플월드(메이플스토리월드)",
+        "h1": "메이플월드(메이플스토리월드) 메소 시세, 월드별로",
         "intro": (
-            "메이플스토리월드는 ‘월드’마다 경제가 완전히 따로 돌아가서 메소 가격 차이가 게임 안에서 가장 크게 나는 편입니다. "
+            "메이플월드(메이플스토리월드)는 ‘월드’마다 경제가 완전히 따로 돌아가서 메소 가격 차이가 게임 안에서 가장 크게 나는 편입니다. "
             "표 기준으로 가장 낮은 쪽은 {cheapSrv} {cheapPrice}원, 가장 높은 쪽은 {priceySrv} {priceyPrice}원{priceyTie}입니다. "
             "메이플플래닛은 100만 메소 기준, 나머지 월드는 1억 메소 기준으로 적었으니 단가 기준을 먼저 확인하세요."
         ),
@@ -913,7 +915,7 @@ def build_page(g, data, games, date_pub, date_mod):
         elif s and s.get("itemmania"):
             fact_parts.append(f'{srv} {fmt(s["itemmania"]["price"])}원')
     desc = (
-        f'{data.get("updatedLabel", "")} 기준 {g["name"]} {g["money"]} 시세 — '
+        f'{data.get("updatedLabel", "")} 기준 {copy.get("name_label", g["name"])} {g["money"]} 시세 — '
         + (" · ".join(fact_parts) + ". " if fact_parts else "")
         + f'{f["cheapUnit"]}당 단가를 서버 {f["nSrv"]}곳으로 정리하고, 아이디팜 최저가와 아이템매니아 전일 시세를 나란히 비교해 '
           f'더 싼 쪽 배지·차액·최소 구매 금액까지 보여 줍니다. 19세 미만 이용 불가.'

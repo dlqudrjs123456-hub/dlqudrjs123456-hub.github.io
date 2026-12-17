@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://dlqudrjs123456-hub.github.io/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -74,13 +74,19 @@
   </url>
   <url>
     <loc>https://dlqudrjs123456-hub.github.io/guides/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://dlqudrjs123456-hub.github.io/guides/22-lostark-gods-war-preregistration.html</loc>
     <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://dlqudrjs123456-hub.github.io/guides/27-twojob-yearend-vs-tax.html</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>

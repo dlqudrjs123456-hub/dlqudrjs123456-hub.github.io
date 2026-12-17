@@ -66,7 +66,15 @@
 
 - [AI 생존 등급 테스트·부업 가챠](https://dlqudrjs123456-hub.github.io/next/): 직업별 AI 대체 예상 시점과 S~F 등급, 2027 부업 전투력 가챠.
 - [거짓말 신호 자가진단](https://dlqudrjs123456-hub.github.io/psych/), [스트레스 지수·사이다 카드](https://dlqudrjs123456-hub.github.io/cider/), [현관 보안 체크리스트](https://dlqudrjs123456-hub.github.io/security/), [무료 사주팔자 풀이](https://dlqudrjs123456-hub.github.io/saju/).
-- [소개](https://dlqudrjs123456-hub.github.io/about.html) · [개인정보처리방침](https://dlqudrjs123456-hub.github.io/privacy.html) · [문의](https://dlqudrjs123456-hub.github.io/contact.html)
+- [소개](https://dlqudrjs123456-hub.github.io/about.html) · [개인정보처리방침](https://dlqudrjs123456-hub.github.io/privacy.html) · [이용약관](https://dlqudrjs123456-hub.github.io/terms.html) · [문의](https://dlqudrjs123456-hub.github.io/contact.html)
+
+## 운영·정책 페이지
+
+- [소개](https://dlqudrjs123456-hub.github.io/about.html): 운영자와 편집 원칙, 숫자를 확인하는 절차(1차 자료 → 기준 시점 고정 → 직접 계산·검산 → 현장 대조 → 게시 후 수정), 분야별 확인 출처, 갱신 주기, 그림·도구 제작 방식, FAQ.
+- [이용약관](https://dlqudrjs123456-hub.github.io/terms.html): 정보의 성격과 한계, 세무·법률·투자 면책, 게임머니·계정 거래 고지(19세 미만 불가·거래 당사자 아님), 광고·제휴 표시, 저작권(출처를 밝힌 짧은 인용은 허용/전문 전재 금지), 책임의 범위, 준거법.
+- [개인정보처리방침](https://dlqudrjs123456-hub.github.io/privacy.html): 수집 항목, 쿠키, Google AdSense 제3자 광고 쿠키·맞춤형 광고 거부 방법(DART 쿠키 포함), 처리 위탁·국외 이전, 이용자 권리.
+- [문의](https://dlqudrjs123456-hub.github.io/contact.html): 문의 종류별 처리, 답변 절차와 기간(영업일 2~3일), 운영자 정보(상호 '지금가요' · 대표 이병건 · 사업자등록번호 535-33-01371 · 통신판매업 2026-서울광진-1998).
+- 사이트 구조: 정적 HTML(GitHub Pages)이며 회원가입·로그인·댓글이 없습니다. 콘텐츠는 가이드 27편, 게임별 시세 페이지 10개, 게임 정보·수수료 비교, 무료 계산기·도구로 이루어집니다.
 
 ## 인용 시 주의
 

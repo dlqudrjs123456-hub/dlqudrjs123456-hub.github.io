@@ -180,6 +180,15 @@ body.theme-security{
 .sec{margin:38px 0 0}
 .sec>h2{font-size:clamp(20px,3.4vw,24px);letter-spacing:-.04em;margin:0 0 12px;font-weight:830;line-height:1.35}
 .sec>p{color:var(--ink-2);margin:0 0 14px}
+/* 도구 페이지 접이식 FAQ */
+.sec details.faq{border:1px solid var(--line);border-radius:12px;padding:0 16px;margin:0 0 10px;background:var(--surface)}
+.sec details.faq summary{cursor:pointer;font-weight:750;font-size:15px;line-height:1.55;padding:14px 0;color:var(--ink);list-style:none;display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.sec details.faq summary::-webkit-details-marker{display:none}
+.sec details.faq summary::after{content:'+';color:var(--brand);font-weight:850;flex:0 0 auto}
+.sec details.faq[open] summary::after{content:'−'}
+.sec details.faq[open] summary{border-bottom:1px solid var(--line);margin-bottom:13px}
+.sec details.faq p{padding-bottom:14px;margin:0;font-size:15px;line-height:1.8;color:var(--ink-2)}
+.sec details.faq p:last-child{padding-bottom:16px}
 .mini-tips{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:6px 0 0}
 @media (max-width:640px){.mini-tips{grid-template-columns:1fr}}
 .mini-tip{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:15px 16px}

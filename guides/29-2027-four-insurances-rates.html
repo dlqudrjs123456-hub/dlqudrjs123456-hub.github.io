@@ -49,6 +49,10 @@
   .prose td:first-child{color:var(--ink);font-weight:750}
   .prose td strong{color:var(--brand-ink);font-weight:850}
   .prose .num-cell{font-size:13.5px;background:color-mix(in srgb,var(--brand) 6%,transparent);color:var(--ink);font-weight:800}
+  .prose table.dense{font-size:13px}
+  .prose table.dense th{font-size:11.5px}
+  .prose table.dense th,.prose table.dense td{padding:10px 7px}
+  .prose table.dense .num-cell{font-size:12.5px}
   .prose ol{padding-left:22px}
   .prose ol li{margin-bottom:14px;line-height:1.86}
   .prose .checklist li{display:grid;grid-template-columns:18px 1fr;column-gap:11px;row-gap:3px;align-items:start;padding:15px 17px}
@@ -221,15 +225,15 @@
       <p>4대보험은 국민연금·건강보험·고용보험·산재보험 네 가지를 묶어 부르는 말이고, 건강보험료와 함께 걷는 장기요양보험료를 함께 넣어 계산하는 경우가 많습니다. 요율은 한 문서에서 정하지 않습니다. 국민연금은 <strong>국민연금법 부칙</strong>, 건강보험은 <strong>건강보험정책심의위원회(건정심)</strong>와 시행령, 장기요양은 <strong>장기요양위원회</strong>와 시행령, 고용보험은 <strong>보험료징수법 시행령</strong>, 산재보험은 <strong>고용노동부 고시</strong>가 정합니다.</p>
       <div class="table-wrap">
         <table class="cards">
-          <thead><tr><th>보험</th><th>2026년</th><th>2027년</th><th>근로자 몫</th><th>사업주 몫</th><th>2027년 상태(12.19)</th></tr></thead>
+          <thead><tr><th>보험</th><th>2026년</th><th>2027년</th><th>근로자 / 사업주 몫</th><th>2027년 상태(12.19)</th></tr></thead>
           <tbody>
-            <tr><td>국민연금</td><td data-label="2026년" class="num-cell">9.5%</td><td data-label="2027년" class="num-cell"><strong>10.0%</strong></td><td data-label="근로자" class="num-cell">5.0%</td><td data-label="사업주" class="num-cell">5.0%</td><td data-label="상태">확정 — 국민연금법 부칙(법률 제20903호)</td></tr>
-            <tr><td>건강보험</td><td data-label="2026년" class="num-cell">7.19%</td><td data-label="2027년" class="num-cell"><strong>7.19%</strong> (동결)</td><td data-label="근로자" class="num-cell">3.595%</td><td data-label="사업주" class="num-cell">3.595%</td><td data-label="상태">확정 — 건정심 2026.9.8. 동결</td></tr>
-            <tr><td>장기요양보험</td><td data-label="2026년" class="num-cell">0.9448%<br>(건보료의 13.14%)</td><td data-label="2027년" class="num-cell"><strong>0.9994%</strong><br>(건보료의 13.90%)</td><td data-label="근로자" class="num-cell">절반 (약 0.4997%)</td><td data-label="사업주" class="num-cell">절반</td><td data-label="상태">의결 2026.10.30. · 시행령 개정안 입법예고, 공포 전</td></tr>
-            <tr><td>고용보험<br>(실업급여)</td><td data-label="2026년" class="num-cell">1.8%</td><td data-label="2027년" class="num-cell"><strong>1.8%</strong> (현행)<br>개정안 2.0%</td><td data-label="근로자" class="num-cell">0.9%<br>(개정안 1.0%)</td><td data-label="사업주" class="num-cell">0.9%<br>(개정안 1.0%)</td><td data-label="상태">현행 유지 · 2.0% 개정안 공포 전(9.22. 입법예고)</td></tr>
-            <tr><td>고용안정·직업능력개발</td><td data-label="2026년" class="num-cell">0.25%</td><td data-label="2027년" class="num-cell">0.25%</td><td data-label="근로자" class="num-cell">없음</td><td data-label="사업주" class="num-cell">0.25%<br>(150인 미만)</td><td data-label="상태">현행 유지 — 사업주만, 규모별 0.25~0.85%</td></tr>
-            <tr><td>산재보험</td><td data-label="2026년" class="num-cell">업종별<br>(평균 1.47%)</td><td data-label="2027년" class="num-cell">고시안 평균 1.47%</td><td data-label="근로자" class="num-cell">없음</td><td data-label="사업주" class="num-cell">전액</td><td data-label="상태">2027년 고시안 행정예고(2026.12.18.) — 사업종류별 평균 1.41%+출퇴근 0.06%</td></tr>
-            <tr><td>임금채권보장기금</td><td data-label="2026년" class="num-cell">0.09%</td><td data-label="2027년" class="num-cell">0.09%</td><td data-label="근로자" class="num-cell">없음</td><td data-label="사업주" class="num-cell">0.09%</td><td data-label="상태">현행 유지 — 사업주만</td></tr>
+            <tr><td>국민연금</td><td data-label="2026년" class="num-cell">9.5%</td><td data-label="2027년" class="num-cell"><strong>10.0%</strong></td><td data-label="근로자 / 사업주 몫" class="num-cell">5.0% / 5.0%</td><td data-label="상태">확정 — 국민연금법 부칙(법률 제20903호)</td></tr>
+            <tr><td>건강보험</td><td data-label="2026년" class="num-cell">7.19%</td><td data-label="2027년" class="num-cell"><strong>7.19%</strong> (동결)</td><td data-label="근로자 / 사업주 몫" class="num-cell">3.595% / 3.595%</td><td data-label="상태">확정 — 건정심 2026.9.8. 동결</td></tr>
+            <tr><td>장기요양보험</td><td data-label="2026년" class="num-cell">0.9448%<br>(건보료의 13.14%)</td><td data-label="2027년" class="num-cell"><strong>0.9994%</strong><br>(건보료의 13.90%)</td><td data-label="근로자 / 사업주 몫" class="num-cell">절반 / 절반 (약 0.4997%)</td><td data-label="상태">의결 2026.10.30. · 시행령 개정안 입법예고, 공포 전</td></tr>
+            <tr><td>고용보험<br>(실업급여)</td><td data-label="2026년" class="num-cell">1.8%</td><td data-label="2027년" class="num-cell"><strong>1.8%</strong> (현행)<br>개정안 2.0%</td><td data-label="근로자 / 사업주 몫" class="num-cell">0.9% / 0.9%<br>(개정안 1.0% / 1.0%)</td><td data-label="상태">현행 유지 · 2.0% 개정안 공포 전(9.22. 입법예고)</td></tr>
+            <tr><td>고용안정·직업능력개발</td><td data-label="2026년" class="num-cell">0.25%</td><td data-label="2027년" class="num-cell">0.25%</td><td data-label="근로자 / 사업주 몫" class="num-cell">없음 / 0.25%<br>(150인 미만)</td><td data-label="상태">현행 유지 — 사업주만, 규모별 0.25~0.85%</td></tr>
+            <tr><td>산재보험</td><td data-label="2026년" class="num-cell">업종별<br>(평균 1.47%)</td><td data-label="2027년" class="num-cell">고시안 평균 1.47%</td><td data-label="근로자 / 사업주 몫" class="num-cell">없음 / 전액</td><td data-label="상태">2027년 고시안 행정예고(2026.12.18.) — 사업종류별 평균 1.41%+출퇴근 0.06%</td></tr>
+            <tr><td>임금채권보장기금</td><td data-label="2026년" class="num-cell">0.09%</td><td data-label="2027년" class="num-cell">0.09%</td><td data-label="근로자 / 사업주 몫" class="num-cell">없음 / 0.09%</td><td data-label="상태">현행 유지 — 사업주만</td></tr>
           </tbody>
         </table>
       </div>
@@ -243,12 +247,12 @@
       <h2><span class="num">2</span>기준소득월액 상·하한 — 659만·41만, 2027년 7월에 다시 바뀝니다</h2>
       <p>국민연금은 월급 전액이 아니라 <strong>기준소득월액</strong>에 요율을 곱합니다. 신고한 소득월액에서 천 원 미만을 버린 금액이 기준이 되고, 아무리 많이 벌어도 <strong>상한액</strong>에서, 아무리 적게 벌어도 <strong>하한액</strong>에서 멈춥니다. 상·하한은 매년 3월 말까지 고시되어 7월부터 1년간 적용됩니다.</p>
       <div class="table-wrap">
-        <table class="cards">
-          <thead><tr><th>적용 기간</th><th>하한액</th><th>상한액</th><th>2027년 요율(10%) 기준 최저·최고 보험료</th></tr></thead>
+        <table class="cards dense">
+          <thead><tr><th>적용 기간</th><th>하한액</th><th>상한액</th><th>2027년 최저·최고 보험료(10%)</th></tr></thead>
           <tbody>
             <tr><td>2025.7.~2026.6.</td><td data-label="하한" class="num-cell">40만 원</td><td data-label="상한" class="num-cell">637만 원</td><td data-label="보험료">—</td></tr>
             <tr><td><strong>2026.7.~2027.6.</strong></td><td data-label="하한" class="num-cell"><strong>41만 원</strong></td><td data-label="상한" class="num-cell"><strong>659만 원</strong></td><td data-label="보험료">최저 <strong>41,000원</strong>(본인 20,500) · 최고 <strong>659,000원</strong>(본인 329,500)</td></tr>
-            <tr><td>2027.7.~2028.6.</td><td data-label="하한" class="num-cell">2027년 3월 말 고시 예정</td><td data-label="상한" class="num-cell">2027년 3월 말 고시 예정</td><td data-label="보험료">고시 전 (A값 변동률 반영)</td></tr>
+            <tr><td>2027.7.~2028.6.</td><td data-label="하한" class="num-cell">고시 예정</td><td data-label="상한" class="num-cell">고시 예정(2027.3 말)</td><td data-label="보험료">고시 전 (A값 변동률 반영)</td></tr>
           </tbody>
         </table>
       </div>
@@ -269,8 +273,8 @@
       <h2><span class="num">3</span>직장인 월급별 실수령액 — 300만 원이면 2,618,380원</h2>
       <p>직장인(사업장가입자)은 4대보험을 회사와 절반씩 냅니다. 월급에서 빠지는 것은 <strong>국민연금 5%, 건강보험 3.595%, 장기요양보험(건강보험료의 13.90%), 고용보험 0.9%(현행)</strong>와 근로소득 간이세액표에 따른 소득세·지방소득세입니다. 아래는 본인 1명·비과세 없음·간이세액표 100% 기준으로 2027년 1월 요율을 넣어 계산한 표입니다.</p>
       <div class="table-wrap">
-        <table class="cards">
-          <thead><tr><th>월급(세전)</th><th>국민연금 5%</th><th>건강보험 3.595%</th><th>장기요양</th><th>고용보험 0.9%</th><th>4대보험 합계</th><th>소득세·지방세</th><th>실수령액</th></tr></thead>
+        <table class="cards dense">
+          <thead><tr><th>월급(세전)</th><th>국민연금</th><th>건강보험</th><th>장기요양</th><th>고용보험</th><th>4대보험</th><th>세금</th><th>실수령액</th></tr></thead>
           <tbody>
             <tr><td>223만 6,300원<br><small>2027 최저임금 월급</small></td><td data-label="국민연금" class="num-cell">111,800</td><td data-label="건강보험" class="num-cell">80,390</td><td data-label="장기요양" class="num-cell">11,170</td><td data-label="고용보험" class="num-cell">20,120</td><td data-label="4대보험 합계" class="num-cell">223,480</td><td data-label="소득세·지방세" class="num-cell">29,600</td><td data-label="실수령액" class="num-cell"><strong>1,983,220</strong></td></tr>
             <tr><td>250만 원</td><td data-label="국민연금" class="num-cell">125,000</td><td data-label="건강보험" class="num-cell">89,870</td><td data-label="장기요양" class="num-cell">12,490</td><td data-label="고용보험" class="num-cell">22,500</td><td data-label="4대보험 합계" class="num-cell">249,860</td><td data-label="소득세·지방세" class="num-cell">39,160</td><td data-label="실수령액" class="num-cell"><strong>2,210,980</strong></td></tr>
@@ -373,12 +377,12 @@
       <h2><span class="num">6</span>배달 라이더(노무제공자·940918) — 정산서에서 떼는 돈과 따로 오는 고지서</h2>
       <p>배달대행 지사를 통해 일하는 라이더는 근로자가 아니라 <strong>노무제공자</strong>입니다. 근로자가 아니어도 고용보험과 산재보험에는 당연 적용됩니다(고용보험법 시행령 제104조의11, 산재보험법 시행령 제83조의5 제5호·제6호 — 택배원·그 외 배달원, 늘찬배달원·퀵서비스). 고용보험의 고용안정·직업능력개발은 적용되지 않고 <strong>실업급여와 출산전후급여만</strong> 적용됩니다.</p>
       <div class="table-wrap">
-        <table class="cards">
+        <table class="cards dense">
           <thead><tr><th>항목</th><th>2026년</th><th>2027년</th><th>부담</th></tr></thead>
           <tbody>
             <tr><td>고용보험(노무제공자)</td><td data-label="2026년" class="num-cell">1.6%</td><td data-label="2027년" class="num-cell"><strong>1.6%</strong></td><td data-label="부담">사업주 0.8% + 라이더 0.8%</td></tr>
             <tr><td>산재보험(퀵서비스기사, 940918)</td><td data-label="2026년" class="num-cell">1.76% (1.7%+0.06%)</td><td data-label="2027년" class="num-cell"><strong>고시안 1.86%</strong> (1.8%+0.06%)</td><td data-label="부담">각 절반 — 라이더 0.93%</td></tr>
-            <tr><td>보험료 기준 보수액</td><td data-label="2026년" class="num-cell" colspan="3">지급액 − 필요경비 19.8% = 지급액 × 80.2% (고시 제2026-45호, 2026.7.1~2027.6.30.)</td></tr>
+            <tr><td>보험료 기준 보수액</td><td data-label="2026년" class="num-cell" colspan="3">지급액 × 80.2% (필요경비 19.8% 제외 · 고시 제2026-45호)</td></tr>
           </tbody>
         </table>
       </div>
@@ -396,8 +400,8 @@
       <p class="table-caption">10원 미만 절사. 고용보험료율 2.0% 개정안은 일반 근로자·사업주 조문(시행령 제12조)만 바꾸는 것이라 노무제공자(제56조의6)는 1.6% 그대로입니다. 2027년 1월 1일부터 노무제공자 고용보험 적용이 보험설계사·방과후 강사·택배기사·신용카드회원모집인 4개 직종으로 넓어지지만, 배달 라이더는 이미 적용 대상입니다.</p>
       <p>정산서에서 4만 원 안팎만 빠지니 "라이더가 4대보험을 적게 낸다"고 보기 쉽습니다. 하지만 라이더는 국민연금·건강보험에서 지역가입자라 <strong>소득이 확정된 뒤 따로 고지서</strong>를 받습니다. 소득금액은 사업소득 신고 기준이고, 배달 라이더 업종코드 940918의 2025년 귀속 단순경비율 <strong>79.4%</strong>를 적용하면 수입의 <strong>20.6%</strong>만 소득으로 잡힙니다.</p>
       <div class="table-wrap">
-        <table class="cards">
-          <thead><tr><th>월 수입 → 월 소득금액(20.6%)</th><th>국민연금 10%</th><th>건강보험 7.19%</th><th>장기요양 13.90%</th><th>지역가입자 합계</th><th>+ 정산서 공제</th><th>월 총 부담</th></tr></thead>
+        <table class="cards dense">
+          <thead><tr><th>월 수입 → 소득금액(20.6%)</th><th>국민연금</th><th>건강보험</th><th>장기요양</th><th>지역가입자</th><th>정산서</th><th>월 총 부담</th></tr></thead>
           <tbody>
             <tr><td>250만 원 → 515,000</td><td data-label="국민연금" class="num-cell">51,500</td><td data-label="건강보험" class="num-cell">37,020</td><td data-label="장기요양" class="num-cell">5,140</td><td data-label="지역가입자 합계" class="num-cell">93,660</td><td data-label="정산서" class="num-cell">34,680</td><td data-label="월 총 부담" class="num-cell"><strong>128,340</strong></td></tr>
             <tr><td><strong>300만 원 → 618,000</strong></td><td data-label="국민연금" class="num-cell">61,800</td><td data-label="건강보험" class="num-cell">44,430</td><td data-label="장기요양" class="num-cell">6,170</td><td data-label="지역가입자 합계" class="num-cell">112,400</td><td data-label="정산서" class="num-cell">41,610</td><td data-label="월 총 부담" class="num-cell"><strong>154,010</strong></td></tr>
@@ -415,7 +419,7 @@
       <h2><span class="num">7</span>월 300만 원, 유형별 부담을 한 표로 비교</h2>
       <p>같은 "월 300만 원"이라도 누가 부담하느냐에 따라 금액이 10배 가까이 차이 납니다. 아래는 지금까지 계산한 값을 한 표에 놓은 것입니다.</p>
       <div class="table-wrap">
-        <table class="cards">
+        <table class="cards dense">
           <thead><tr><th>유형</th><th>월 300만 원 기준 월 부담</th><th>구성</th><th>비고</th></tr></thead>
           <tbody>
             <tr><td>직장인<br>(사업장가입자)</td><td data-label="월 부담" class="num-cell"><strong>본인 299,840원</strong><br>회사 별도 335,840원</td><td data-label="구성">국민연금 150,000 · 건강보험 107,850 · 장기요양 14,990 · 고용보험 27,000</td><td data-label="비고">실수령 2,618,380원(세금 81,780) · 고용보험 2.0% 시 본인 302,840원</td></tr>

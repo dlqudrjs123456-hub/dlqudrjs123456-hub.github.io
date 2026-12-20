@@ -28,7 +28,10 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230E7A5F'/%3E%3Cpath d='M8 22l5-5 3.5 3 6-7' stroke='%23fff' stroke-width='2.8' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="../styles.css">
 <style>
-  /* ── 읽기 편하게: 짧은 문단·넉넉한 줄간격·표 강조 ─────────── */
+  /* ── 읽기 편하게: 짧은 문단·넉넉한 줄간격·스캔하기 쉬운 카드 ─────────── */
+  .article{--ink-3:#636A72}
+  @media (prefers-color-scheme:dark){ .article{--ink-3:#9AA2AA} }
+
   .article-head .dek{font-size:17.5px;line-height:1.85;color:var(--ink-2)}
   .prose{font-size:17px}
   .prose p{line-height:1.9;margin:0 0 20px}
@@ -39,8 +42,62 @@
   }
   .prose h2:first-of-type{border-top:0;padding-top:0;margin-top:34px}
   .prose h3{margin:30px 0 10px;font-size:18px;scroll-margin-top:80px}
-  .prose .tldr{padding:18px 20px;margin-bottom:26px}
-  .prose .tldr li{font-size:15.5px;line-height:1.85;margin-bottom:9px}
+
+  /* TL;DR — 라벨 + 한 줄 요약 */
+  .prose .tldr{padding:18px 20px 16px;margin-bottom:28px;border-radius:14px}
+  .prose .tldr .ttl{font-size:12.5px;letter-spacing:.06em;margin-bottom:10px}
+  .tldr-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+  .tldr-list li{display:flex;align-items:flex-start;gap:10px;margin:0;font-size:15.5px;line-height:1.72;color:var(--ink-2)}
+  .tldr-list .t-tag{flex:none;min-width:74px;text-align:center;font-size:12.5px;font-weight:800;border-radius:8px;padding:3px 8px;line-height:1.6;margin-top:2px}
+  .t-tag.done{color:#0B5B46;background:#DDF3EB}
+  .t-tag.now{color:#8A4B00;background:#FCEEDC}
+  .t-tag.soon{color:#3B4C8A;background:#E7ECFB}
+  .t-tag.warn{color:#9C3B12;background:#FDF1E7}
+  .t-tag.etc{color:var(--brand-ink);background:var(--brand-soft)}
+  .tldr-list li b{color:var(--ink)}
+  @media (prefers-color-scheme:dark){
+    .t-tag.done{color:#9BE3CC;background:#143128}
+    .t-tag.now{color:#F0C48A;background:#2C2113}
+    .t-tag.soon{color:#B8C4F2;background:#1C2340}
+    .t-tag.warn{color:#F0B48A;background:#2C1D14}
+  }
+
+  /* 게임별 섹션 카드 */
+  .prose .game-sec{
+    margin:26px 0 0;padding:22px 22px 18px;background:var(--surface);
+    border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);
+  }
+  .prose .game-sec h2{margin:0 0 14px;padding:0;border:0;font-size:clamp(20px,3vw,23px);line-height:1.38}
+  .prose .glance{
+    margin:0 0 12px;padding:13px 16px;background:var(--brand-soft);
+    border-left:4px solid var(--brand);border-radius:10px;
+    font-size:16.5px;font-weight:700;line-height:1.72;color:var(--ink);letter-spacing:-.02em;
+  }
+  .prose .glance .gl-label{display:block;font-size:11.5px;font-weight:800;letter-spacing:.05em;color:var(--brand-ink);margin-bottom:3px}
+  .chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px}
+  .chips .status{font-size:12.5px;padding:3px 10px;line-height:1.7}
+  .prose .key-h{font-size:15px;font-weight:800;color:var(--ink);margin:0 0 9px;letter-spacing:-.01em}
+  .prose .key-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px}
+  .prose .key-list li{position:relative;padding-left:18px;margin:0;font-size:16px;line-height:1.75;color:var(--ink-2);word-break:keep-all}
+  .prose .key-list li::before{content:"";position:absolute;left:2px;top:.68em;width:7px;height:7px;border-radius:50%;background:var(--brand)}
+  .prose .key-list li b{color:var(--ink);font-weight:800}
+
+  /* 접어 둔 상세 정보 */
+  .more{margin:16px 0 0;border:1px solid var(--line);border-radius:12px;background:var(--surface);overflow:hidden}
+  .more summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:13px 16px;font-size:14.5px;font-weight:800;color:var(--brand-ink);line-height:1.5}
+  .more summary::-webkit-details-marker{display:none}
+  .more summary::after{content:"+";font-size:18px;font-weight:800;color:var(--brand);flex:none}
+  .more[open] summary::after{content:"−"}
+  .more[open] summary{border-bottom:1px solid var(--line);background:var(--surface-2)}
+  .more-body{padding:2px 17px 16px}
+  .more-body p{font-size:15px;line-height:1.85;margin:12px 0 14px}
+  .more-body h3{font-size:15.5px;margin:18px 0 8px;color:var(--ink)}
+  .more-body ul{padding-left:19px;margin:0 0 12px}
+  .more-body li{font-size:15px;line-height:1.8;margin:0 0 8px;color:var(--ink-2);word-break:keep-all}
+  .more-body .callout{margin:6px 0 12px;padding:14px 16px}
+  .more-body .callout li{font-size:14.5px;line-height:1.78}
+  .prose .game-sec .game-links{margin:16px 0 0}
+
   .prose .table-wrap{margin:10px 0 24px}
   .prose table{font-size:14.5px}
   .prose th,.prose td{padding:13px 12px;line-height:1.68}
@@ -59,9 +116,11 @@
   .prose table.sched td:first-child{white-space:nowrap}
   .prose table.sched td:nth-child(2){font-weight:700;color:var(--ink)}
   .prose .game-links{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 26px}
-  .prose .game-links a{display:inline-flex;align-items:center;gap:5px;padding:8px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-size:13px;font-weight:700;color:var(--ink);text-decoration:none;line-height:1.4}
+  .prose .game-links a{display:inline-flex;align-items:center;gap:5px;padding:8px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-size:13.5px;font-weight:700;color:var(--ink);text-decoration:none;line-height:1.4}
   .prose .game-links a:hover{border-color:var(--line-strong);color:var(--brand-ink)}
   .prose .game-links a b{color:var(--brand-ink);font-weight:800}
+  .prose .game-strip a{font-size:14px;padding:8px 13px}
+  .prose .game-strip a small{font-size:12px;color:var(--ink-3)}
   .prose .status{display:inline-block;font-size:11.5px;font-weight:800;border-radius:999px;padding:1px 8px;line-height:1.75;white-space:nowrap}
   .prose .status.done{color:#0B5B46;background:#DDF3EB}
   .prose .status.now{color:#8A4B00;background:#FCEEDC}
@@ -71,8 +130,15 @@
     .prose .status.now{color:#F0C48A;background:#2C2113}
     .prose .status.soon{color:#B8C4F2;background:#1C2340}
   }
-  .prose .src-list li{font-size:14px;line-height:1.75;margin-bottom:9px;word-break:keep-all}
+  .prose .src-list li{font-size:14px;line-height:1.78;margin-bottom:10px;word-break:keep-all}
   .prose .src-list a{word-break:break-all}
+  .prose .disclaimer{font-size:13.5px;line-height:1.78}
+  .prose .cta b{font-size:17px}
+  .prose .cta span{font-size:14px;line-height:1.6}
+  .prose .next-up h2{border:0;margin:0 0 12px;padding-top:0;font-size:15px}
+  .prose .next-list a{font-size:14.5px}
+  .prose .next-list em{font-size:12px}
+  .prose .author-box p{font-size:14px;line-height:1.7}
   @media (max-width:600px){
     .article-head .dek{font-size:16.5px;line-height:1.8}
     .prose p{font-size:16px;line-height:1.86;margin-bottom:17px}
@@ -80,16 +146,25 @@
     .prose table{font-size:13.5px}
     .prose th,.prose td{padding:11px 8px}
     .prose .num-cell{font-size:12px}
+    .prose .game-sec{margin:20px 0 0;padding:16px 14px 14px;border-radius:14px}
+    .prose .game-sec h2{font-size:19.5px;margin-bottom:12px}
+    .prose .glance{font-size:15.5px;padding:12px 13px;line-height:1.7}
+    .prose .key-list li{font-size:15.5px;line-height:1.78}
+    .more summary{font-size:14px;padding:12px 14px}
+    .more-body{padding:2px 14px 14px}
+    .more-body p,.more-body li{font-size:14.5px;line-height:1.8}
+    .tldr-list li{font-size:15px;gap:8px}
+    .tldr-list .t-tag{min-width:64px;font-size:12px;padding:3px 6px}
     .prose .table-wrap:has(> table.cards){overflow:visible;margin-bottom:18px;border:0;background:none}
     .prose table.cards{display:block;border:0;background:none;min-width:0}
     .prose table.cards thead{display:none}
     .prose table.cards tbody{display:block}
-    .prose table.cards tr{display:block;border:1px solid var(--line);border-radius:13px;background:var(--surface);padding:13px 15px;margin:0 0 9px}
+    .prose table.cards tr{display:block;border:1px solid var(--line);border-radius:13px;background:var(--surface);padding:14px 15px;margin:0 0 10px}
     .prose table.cards tr:last-child{margin-bottom:0}
-    .prose table.cards td{display:block;border:0;padding:0;background:none!important;font-size:14.5px;line-height:1.68;white-space:normal}
-    .prose table.cards td + td{margin-top:7px;padding-top:7px;border-top:1px dashed var(--line)}
-    .prose table.cards td[data-label]::before{content:attr(data-label);display:block;font-size:11px;font-weight:800;letter-spacing:.03em;color:var(--ink-3);margin-bottom:2px}
-    .prose table.cards td:first-child{font-size:15.5px;font-weight:850;color:var(--ink)}
+    .prose table.cards td{display:block;border:0;padding:0;background:none!important;font-size:14.5px;line-height:1.72;white-space:normal}
+    .prose table.cards td + td{margin-top:8px;padding-top:8px;border-top:1px dashed var(--line)}
+    .prose table.cards td[data-label]::before{content:attr(data-label);display:block;font-size:11.5px;font-weight:800;letter-spacing:.03em;color:var(--ink-3);margin-bottom:2px}
+    .prose table.cards td:first-child{font-size:16px;font-weight:850;color:var(--ink)}
     .prose table.cards td:first-child::before{display:none}
     .prose table.sched td:first-child{white-space:normal}
   }
@@ -106,7 +181,7 @@
       "image": ["https://dlqudrjs123456-hub.github.io/assets/game-updates-2026-winter-og.jpg"],
       "inLanguage": "ko",
       "datePublished": "2026-12-19",
-      "dateModified": "2026-12-19",
+      "dateModified": "2026-12-20",
       "author": { "@type": "Person", "name": "이병건", "url": "https://dlqudrjs123456-hub.github.io/about.html" },
       "publisher": { "@type": "Organization", "name": "이득 연구소", "url": "https://dlqudrjs123456-hub.github.io/about.html" },
       "mainEntityOfPage": { "@type": "WebPage", "@id": "https://dlqudrjs123456-hub.github.io/game-info/updates.html" },
@@ -230,12 +305,12 @@
     <div class="prose">
       <div class="tldr">
         <span class="ttl">한눈에 보기 (TL;DR)</span>
-        <ul>
-          <li><b>이미 적용</b> — 메이플스토리 '셀렉션' 1차(12/17 만렙 350·울티마 폴리스·한계 수련·메카닉 리마스터·D.Va 컬래버), 리니지M 'UNBREAKABLE'(12/2 기사·마법사 리부트), 리니지 클래식 시즌2 '트리아'(12/2 도적), 오딘 '듀얼 슈터'(12/16), 검은사막 '각성 에이전트'(12/16), 메이플랜드 '행복한 마을'(12/10), 메이플스토리 월드 '휙' 시범 서비스(12/11).</li>
-          <li><b>이번 주</b> — 로스트아크 '신들의 전쟁' <b>12/23</b> 업데이트(세이크리아·트레이서), 아이온2 후반부 <b>12/23</b>(공허의 아르카니스·서리바람 협곡). 로스트아크 사전등록은 <b>12/23 점검 전</b> 마감.</li>
-          <li><b>겨울 안에</b> — 던파 시즌12 '제국 전쟁' <b>2027-01-28</b>(만렙 120·5·3·3 세트·역작 장비), 메이플스토리 자유 전직·어셈블 14종 <b>1/21</b>, 하보크·안타카 <b>2/18</b>, 아이온2 신규 성역 '승천의 요새 에레크' <b>1/20</b>.</li>
-          <li><b>마감 임박</b> — <b>12/23 점검 전</b> 로스트아크 사전등록·리니지W 이벤트·오딘 클래스 변경 시즌16 / <b>12/30</b> 메이플 쇼케이스 감사 선물 23:59·리니지M 쿠폰 등록 04:59·리니지 클래식 사전예약 05:00 / <b>1/7 00:00</b> 메이플랜드 크리스마스 이벤트.</li>
-          <li><b>게임머니</b> — 업데이트 기간에는 강화·장비 세팅 수요가 몰립니다. 게임별 서버 시세는 <a href="prices.html">통합 시세표</a>에서 매일 오전 10시에 갱신합니다.</li>
+        <ul class="tldr-list">
+          <li><span class="t-tag done">이미 적용</span><span>메이플 12/17(만렙 350) · 리니지M 12/2 · 리니지 클래식 12/2 · 오딘 12/16 · 검은사막 12/16 · 메이플랜드 12/10 · 메이플스토리 월드 12/11</span></li>
+          <li><span class="t-tag now">이번 주</span><span>로스트아크 12/23 · 아이온2 12/23 &nbsp;·&nbsp; 로스트아크 사전등록은 12/23 점검 전 마감</span></li>
+          <li><span class="t-tag soon">겨울 안에</span><span>던파 시즌12 2027-01-28(만렙 120) · 메이플 자유 전직 1/21 · 하보크 2/18 · 아이온2 성역 1/20</span></li>
+          <li><span class="t-tag warn">마감 임박</span><span>12/23 로스트아크 사전등록·리니지W 이벤트·오딘 클래스 변경 / 12/30 메이플 감사 선물·리니지M 쿠폰 / 1/7 메이플랜드</span></li>
+          <li><span class="t-tag etc">게임머니</span><span>업데이트 기간엔 강화·장비 세팅 수요가 몰립니다. 서버별 시세는 <a href="prices.html">통합 시세표</a>에서 매일 오전 10시 갱신.</span></li>
         </ul>
       </div>
 
@@ -330,9 +405,19 @@
         <a href="#deadlines">마감일 캘린더 <small>D-day</small></a>
       </div>
 
+      <section class="game-sec" aria-labelledby="maple">
       <h2 id="maple"><span class="num">1</span>메이플스토리 — 윈터 쇼케이스 '셀렉션' 3단계</h2>
-      <p><strong>2026-12-17 1차 업데이트가 이미 적용됐고</strong>, 12/18에는 오류 8건을 고치는 마이너 패치 1.2.422(2)가 들어왔습니다. 남은 일정은 2027-01-21(자유 전직·어셈블 14종·전문기술 개편)과 2/18(보스 하보크·305 지역 안타카·체인지 버닝 '메이린')입니다.</p>
-
+      <p class="glance"><span class="gl-label">한 줄 요약</span>12/17 1차 적용으로 최고 레벨 350과 300레벨 지역 &#x27;울티마 폴리스&#x27;가 열렸고, 1/21 자유 전직·2/18 하보크가 남았습니다.</p>
+      <div class="chips"><span class="status done">12/17 1차 적용</span><span class="status soon">1/21 2차</span><span class="status soon">2/18 3차</span></div>
+      <h3 class="key-h">핵심 변경점</h3>
+      <ul class="key-list">
+          <li><b>최고 레벨 300 → 350</b> — 300레벨 지역 '울티마 폴리스', 프라임 어센틱심볼, 한계 수련(1~7단계)이 추가됐습니다.</li>
+          <li><b>메카닉 리마스터 + 오버워치 D.Va 컬래버</b> — 시즌 보스 '힐데'와 챌린저스 월드 시즌5도 함께 열렸습니다.</li>
+          <li><b>다음 일정</b> — 1/21 자유 전직(5만 캐시·명의당 1회)·6차 어셈블 14종, 2/18 보스 하보크·305 지역 안타카.</li>
+      </ul>
+      <details class="more">
+        <summary>전체 변경점 · 복귀 혜택 · 마감일 자세히 보기</summary>
+        <div class="more-body">
       <h3>핵심 변경점 (12/17 적용분)</h3>
       <ul>
         <li><strong>최고 레벨 300 → 350</strong> — 299→300 필요 경험치 약 26.7% 감소, 기존 300레벨 달성자는 감소분만큼 경험치 보정. 하이퍼 스탯 포인트는 300레벨까지만 지급.</li>
@@ -357,17 +442,29 @@
           <li><b>1/21 예약</b> — 자유 전직(직업 변경권 5만 넥슨캐시, 명의당 1회, 1/21~3/17 23:59, 6차 전직 캐릭터), 6차 어셈블 스킬 14종, 전문기술 개편. 무기 체인지 스크롤은 제네시스 5만·데스티니 20만 넥슨캐시.</li>
         </ul>
       </div>
-
+        </div>
+      </details>
       <div class="game-links">
         <a href="maple-showcase-2026-12.html"><b>상세</b> 메이플 겨울 쇼케이스 '셀렉션' 핵심 요약</a>
         <a href="price-maple-story.html"><b>시세</b> 메이플스토리 메소 시세</a>
         <a href="price-mapleland.html"><b>시세</b> 메이플랜드 메소 시세</a>
         <a href="prices.html"><b>시세</b> 통합 시세표 (10개 게임)</a>
       </div>
+    </section>
 
+      <section class="game-sec" aria-labelledby="lostark">
       <h2 id="lostark"><span class="num">2</span>로스트아크 — 겨울 업데이트 '신들의 전쟁'</h2>
-      <p>2026-12-19(토) 일산 킨텍스에서 열린 '2026 로스트아크 윈터 쇼케이스'에서 2부의 문을 여는 겨울 업데이트 <strong>'신들의 전쟁'</strong> 로드맵이 공개됐습니다. 본 업데이트는 <strong>12월 23일(수)</strong>이고, 사전등록은 12/23 정기 점검 전까지입니다.</p>
-
+      <p class="glance"><span class="gl-label">한 줄 요약</span>12/19 쇼케이스에서 공개. 12/23 신성제국 &#x27;세이크리아&#x27;와 신규 클래스 &#x27;트레이서&#x27;가 열리고, 사전등록은 12/23 점검 전 마감합니다.</p>
+      <div class="chips"><span class="status now">12/19 쇼케이스</span><span class="status soon">12/23 업데이트</span></div>
+      <h3 class="key-h">핵심 변경점</h3>
+      <ul class="key-list">
+          <li><b>12/23 신성제국 세이크리아</b> — 새 대륙 에피소드와 '알데바란의 바다'(새 해역·섬 17개)가 열립니다.</li>
+          <li><b>신규 클래스 '트레이서'</b> — 호크아이의 젠더락, 롱보우·크로스보우 원거리 딜러. 드로우 액션과 아이덴티티 '궁니르'가 특징입니다.</li>
+          <li><b>성장 구조 2부 개편</b> — 16부위 장비 파밍, 슬롯 재련, 동료 시스템 도입. 1/20 그림자 레이드 '샤르니에' 예정.</li>
+      </ul>
+      <details class="more">
+        <summary>전체 변경점 · 복귀 혜택 · 마감일 자세히 보기</summary>
+        <div class="more-body">
       <h3>핵심 변경점</h3>
       <ul>
         <li><strong>12/23 — 신성제국 세이크리아</strong> — 신규 대륙 에피소드 '진멸의 주인'과 함께 새벽과 황혼의 내전이 벌어지는 신성제국 세이크리아가 열립니다.</li>
@@ -390,16 +487,28 @@
           <li><b>12/16 이미 종료</b> — 캐릭터명 응모권(PICK THE NAME) 교환은 12/16 점검 전 마감됐습니다.</li>
         </ul>
       </div>
-
+        </div>
+      </details>
       <div class="game-links">
         <a href="../guides/22-lostark-gods-war-preregistration.html"><b>상세</b> 로스트아크 '신들의 전쟁' 사전등록 총정리</a>
         <a href="price-lostark.html"><b>시세</b> 로스트아크 서버별 골드 시세</a>
         <a href="prices.html"><b>시세</b> 통합 시세표</a>
       </div>
+    </section>
 
+      <section class="game-sec" aria-labelledby="dnf">
       <h2 id="dnf"><span class="num">3</span>던전앤파이터 — 시즌12 '제국 전쟁' (2027-01-28)</h2>
-      <p>2026-12-18(금) 고양 킨텍스에서 열린 '2026 던파 페스티벌' 1부에서 박종민 총괄 디렉터가 <strong>2027년 1월 28일</strong> 시작하는 신규 시즌 <strong>'제국 전쟁'</strong>과 2027년 로드맵을 발표했습니다. 선계 대장정을 마치고 고향 아라드로 돌아와 빌마르크 제국과 전면전을 펼치는 시즌입니다.</p>
-
+      <p class="glance"><span class="gl-label">한 줄 요약</span>2027-01-28 시즌12 &#x27;제국 전쟁&#x27; 시작. 최고 레벨 120과 5·3·3 세트 장비, 거래 가능한 &#x27;역작&#x27; 장비가 도입됩니다.</p>
+      <div class="chips"><span class="status now">12/18 발표</span><span class="status soon">2027-01-28 시작</span></div>
+      <h3 class="key-h">핵심 변경점</h3>
+      <ul class="key-list">
+          <li><b>최고 레벨 115 → 120</b> — 방어구 5·액세서리 3·특수장비 3 '5·3·3 세트' 장비가 돌아옵니다.</li>
+          <li><b>'역작 장비'와 '무기고'</b> — 거래 가능한 새 티어, 계정 공유 무기고, 핵심 파밍 던전 '지혜의 틈새'가 추가됩니다.</li>
+          <li><b>유일 장비 보존</b> — 정밀도 100% 유일 장비는 125레벨 제국 신규 태초 유일 장비로 무료 변환. 1월 중순 퍼스트 서버 예정.</li>
+      </ul>
+      <details class="more">
+        <summary>전체 변경점 · 복귀 혜택 · 마감일 자세히 보기</summary>
+        <div class="more-body">
       <h3>핵심 변경점</h3>
       <ul>
         <li><strong>최고 레벨 115 → 120</strong> — 1월 28일 확장. 정식 업데이트 약 2주 전인 1월 중순 퍼스트 서버 공개를 목표로 준비 중입니다.</li>
@@ -419,15 +528,27 @@
           <li><b>5월 호감도 시스템 개편</b> — 기존 호감도는 그대로 '기억의 전당'으로 이전된다고 밝혔습니다.</li>
         </ul>
       </div>
-
+        </div>
+      </details>
       <div class="game-links">
         <a href="price-dungeon-fighter.html"><b>시세</b> 던전앤파이터 서버별 골드 시세</a>
         <a href="prices.html"><b>시세</b> 통합 시세표</a>
       </div>
+    </section>
 
+      <section class="game-sec" aria-labelledby="lineage-m">
       <h2 id="lineage-m"><span class="num">4</span>리니지M — 'UNBREAKABLE' (12/2 적용)</h2>
-      <p>리니지M은 <strong>12월 2일(수)</strong> 대규모 업데이트 <strong>'UNBREAKABLE'</strong>을 적용했습니다. 기사·마법사 <b>듀얼 클래스 리부트</b>와 신규 성장 시스템, 신규 서버가 중심입니다. 남은 일정은 사전예약 쿠폰 등록(12/30 04:59)과 보상 상자 제작(12/30 점검 전)입니다.</p>
-
+      <p class="glance"><span class="gl-label">한 줄 요약</span>12/2 &#x27;UNBREAKABLE&#x27; 적용. 기사·마법사 듀얼 리부트와 신규 성장 &#x27;연성&#x27;, 마스터 던전 &#x27;에오딘의 알현실&#x27;이 중심입니다.</p>
+      <div class="chips"><span class="status done">12/2 적용</span><span class="status now">쿠폰 ~12/30</span></div>
+      <h3 class="key-h">핵심 변경점</h3>
+      <ul class="key-list">
+          <li><b>기사·마법사 듀얼 리부트</b> — 기사 '파라곤·트위스터', 마법사 '프레스티지' 등 신규 스킬이 추가됐습니다.</li>
+          <li><b>신규 성장 '연성'</b> — 연금석으로 3종 오라를 여는 시스템과 연금술 리뉴얼, 마스터 던전 '에오딘의 알현실'(12/16).</li>
+          <li><b>사전예약 쿠폰 ~12/30</b> — 쿠폰 등록 12/30 04:59까지, 보상 상자 제작은 12/30 정기점검 전. 신규 서버 '기란'·'하이네'.</li>
+      </ul>
+      <details class="more">
+        <summary>전체 변경점 · 복귀 혜택 · 마감일 자세히 보기</summary>
+        <div class="more-body">
       <h3>핵심 변경점</h3>
       <ul>
         <li><strong>기사 리부트</strong> — 신규 스킬 '파라곤'(스턴 상태 감지·특수 공격), 양손검 광역 신규 스킬 '트위스터'·'트위스터(베테랑)'. '뱅가드'는 원거리 돌진 옵션과 각성 상태 강제 이동 불가가 붙고, '그랜드 마스터: 카운터'는 브레이크 적중 시 카운터 배리어를 단계적으로 보호합니다.</li>
@@ -450,16 +571,28 @@
           <li><b>신규 서버 '기란'·'하이네'</b> — 리부트 월드에 새로 열린 서버로, 성장 지원 상자 구성이 일반 리부트와 같습니다.</li>
         </ul>
       </div>
-
+        </div>
+      </details>
       <div class="game-links">
         <a href="price-lineage-m.html"><b>시세</b> 리니지M 서버별 다이아 시세</a>
         <a href="../game-deal/lineage-m.html"><b>상세</b> 리니지M 다이아·리니지 클래식 아데나 시세</a>
         <a href="prices.html"><b>시세</b> 통합 시세표</a>
       </div>
+    </section>
 
+      <section class="game-sec" aria-labelledby="lineage-w">
       <h2 id="lineage-w"><span class="num">5</span>리니지W — 겨울 시즌 이벤트·편의성 업데이트 (12/2·12/16)</h2>
-      <p>리니지W는 12월 2일 겨울 시즌 이벤트를 열고, <strong>12월 16일(수)</strong> 편의성 개선과 크리스마스 이벤트 업데이트를 적용했습니다. 대규모 신규 지역보다는 <b>겨울 이벤트·스킨·시스템 개선</b> 중심입니다.</p>
-
+      <p class="glance"><span class="gl-label">한 줄 요약</span>12/2·12/16 겨울 이벤트와 편의성 업데이트. 스킨 카드 7종과 &#x27;마요의 방문&#x27;(~12/23), &#x27;아덴 눈꽃 정원&#x27;(~12/30)이 열렸습니다.</p>
+      <div class="chips"><span class="status done">12/2·12/16 적용</span><span class="status now">이벤트 ~1/27</span></div>
+      <h3 class="key-h">핵심 변경점</h3>
+      <ul class="key-list">
+          <li><b>12/16 편의성 개선</b> — 커스텀 슬롯 24칸, 펫 스탯 표시, 물약 자동 사용 옵션 등.</li>
+          <li><b>스킨 카드 7종</b> — 신규 변신·마법인형 스킨 카드와 크리스마스 시즌 패스 '성탄의 밤'이 추가됐습니다.</li>
+          <li><b>이벤트 마감</b> — 12/23 점검 전 '깜짝 선물 마요의 방문' 종료, 12/30 '아덴 눈꽃 정원' 던전 종료.</li>
+      </ul>
+      <details class="more">
+        <summary>전체 변경점 · 복귀 혜택 · 마감일 자세히 보기</summary>
+        <div class="more-body">
       <h3>핵심 변경점</h3>
       <ul>
         <li><strong>12/16 편의성 개선</strong> — 커스텀 슬롯 16 → <b>24칸</b>, 펫 스탯 하단 연관 스탯 표시, 펫 특기 툴팁에 지속 효과 표기, 펫 소환 강조·자동 소환 안내, 물약 자동 사용 선호 물약 옵션, 장비 루팅 시 장착 안내 팝업 옵션.</li>
@@ -480,15 +613,27 @@
           <li><b>2027-01-13 · 01-27</b> — 펫 어질리티 대회 / 장비의 기운이 담긴 부적(7~9단계는 1/20 이후 1/27 점검 전까지 변신 뽑기권·선택권으로 교환 가능).</li>
         </ul>
       </div>
-
+        </div>
+      </details>
       <div class="game-links">
         <a href="price-lineage-w.html"><b>시세</b> 리니지W 서버별 다이아 시세</a>
         <a href="prices.html"><b>시세</b> 통합 시세표</a>
       </div>
+    </section>
 
+      <section class="game-sec" aria-labelledby="lineage-classic">
       <h2 id="lineage-classic"><span class="num">6</span>리니지 클래식 — 시즌2 첫 에피소드 '트리아' (12/2 적용)</h2>
-      <p>리니지 클래식은 <strong>12월 2일(수)</strong> 시즌2 첫 에피소드 <strong>'트리아'</strong>를 업데이트하고 오리지널 신규 클래스 <strong>'도적'</strong>과 신규 서버 3개를 열었습니다. 시즌2는 트리아를 시작으로 디온·이솔론·시멜린·안딜·엔데까지 6개 에피소드로 이어집니다.</p>
-
+      <p class="glance"><span class="gl-label">한 줄 요약</span>12/2 시즌2 첫 에피소드 &#x27;트리아&#x27; 적용. 오리지널 신규 클래스 &#x27;도적&#x27;과 신규 서버 3개가 열렸습니다.</p>
+      <div class="chips"><span class="status done">12/2 적용</span><span class="status now">사전예약 ~12/30</span></div>
+      <h3 class="key-h">핵심 변경점</h3>
+      <ul class="key-list">
+          <li><b>해상 무역 도시 '트리아'</b> — '타르곤 습지'와 최상위 사냥터 '트리아 신전'(보스 트리아논)이 열렸습니다.</li>
+          <li><b>신규 클래스 '도적'</b> — 듀얼 대거와 파우치를 쓰는 근접 클래스. 신규 서버 '트리아·켄트·윈다우드'.</li>
+          <li><b>사전예약 ~12/30</b> — '트리아' 사전예약 12/30 05:00 마감, 보급 작전·무한대전도 12/30 종료.</li>
+      </ul>
+      <details class="more">
+        <summary>전체 변경점 · 복귀 혜택 · 마감일 자세히 보기</summary>
+        <div class="more-body">
       <h3>핵심 변경점</h3>
       <ul>
         <li><strong>해상 무역 도시 '트리아'</strong> — 인간과 리자드맨이 공존하는 리니지 IP 최초의 해상 무역 도시. 모든 개인 상점을 한눈에 보고 상인 앞으로 즉시 이동할 수 있습니다. 외곽 '망자의 부두'는 낮에는 인간형, 밤에는 언데드형 몬스터가 나와 시간대별로 다른 보상을 줍니다.</li>
@@ -510,16 +655,28 @@
           <li><b>모험가의 성장 패스</b> — 신규 서버에서 40레벨까지 성장 보상, 40레벨 이상 캐릭터에 레어 캐릭터명 응모 기회.</li>
         </ul>
       </div>
-
+        </div>
+      </details>
       <div class="game-links">
         <a href="price-lineage-classic.html"><b>시세</b> 리니지 클래식 서버별 아데나 시세</a>
         <a href="../game-deal/lineage-m.html"><b>상세</b> 리니지 클래식 아데나 시세·주의사항</a>
         <a href="prices.html"><b>시세</b> 통합 시세표</a>
       </div>
+    </section>
 
+      <section class="game-sec" aria-labelledby="odin">
       <h2 id="odin"><span class="num">7</span>오딘: 발할라 라이징 — 신규 전직 '듀얼 슈터' (12/16 적용)</h2>
-      <p>오딘은 <strong>12월 16일(수)</strong> 12월 대규모 업데이트로 로그의 네 번째 신규 전직 <strong>'듀얼 슈터'</strong>를 추가했습니다. 2027년 상반기 업데이트 미리보기는 2027년 1월 중에 공개될 예정입니다.</p>
-
+      <p class="glance"><span class="gl-label">한 줄 요약</span>12/16 대규모 업데이트로 로그의 네 번째 신규 전직 &#x27;듀얼 슈터&#x27;가 추가됐습니다. 클래스 변경 시즌 16은 12/23까지입니다.</p>
+      <div class="chips"><span class="status done">12/16 적용</span><span class="status now">이벤트 ~1/27</span></div>
+      <h3 class="key-h">핵심 변경점</h3>
+      <ul class="key-list">
+          <li><b>신규 전직 '듀얼 슈터'</b> — 쌍석궁을 쓰는 PvP 특화 원거리 클래스. '증오' 게이지와 '필살의 의지'가 특징입니다.</li>
+          <li><b>'진드리의 유물 강화석'</b> — 강화 실패 시 유물이 파괴되지 않도록 보호. 펫 장비 다중 강화도 추가.</li>
+          <li><b>이벤트 마감</b> — 클래스 변경 시즌 16 ~12/23, 출석 이벤트 ~2027-01-20, 신규 클래스 기념 이벤트 ~1/27.</li>
+      </ul>
+      <details class="more">
+        <summary>전체 변경점 · 복귀 혜택 · 마감일 자세히 보기</summary>
+        <div class="more-body">
       <h3>핵심 변경점</h3>
       <ul>
         <li><strong>신규 전직 '듀얼 슈터'</strong> — 소형 무기 '쌍석궁'을 쓰는 PvP 특화 원거리 클래스. 빠른 연사와 제어 스킬이 특징이고, 일반 공격·스킬 적중으로 충전되는 '증오' 게이지가 일정 수치에 도달하면 전용 시스템 '필살의 의지'가 발동해 공격 적중 시 특정 스킬의 재사용 대기시간을 줄입니다.</li>
@@ -538,15 +695,27 @@
           <li><b>이미 종료</b> — 듀얼 슈터 사전예약(12/7~12/15, 광명의 11회 선택권 2장), 서비스 2,000일 출석(12/6까지).</li>
         </ul>
       </div>
-
+        </div>
+      </details>
       <div class="game-links">
         <a href="price-odin.html"><b>시세</b> 오딘 서버별 다이아 시세</a>
         <a href="prices.html"><b>시세</b> 통합 시세표</a>
       </div>
+    </section>
 
+      <section class="game-sec" aria-labelledby="aion2">
       <h2 id="aion2"><span class="num">8</span>아이온2 — '빛과 장막의 경계' 후반부 (12/23)</h2>
-      <p>아이온2는 11월 11일 1주년 업데이트로 챕터1 두 번째 이야기 <strong>'빛과 장막의 경계' 전반부</strong>(최고 55레벨·하우징·원정 1인 모드)를 열었고, 12월 2일 '루드라 챌린지', 12월 16일 업데이트에 이어 <strong>12월 23일(수) 후반부 업데이트</strong>를 앞두고 있습니다.</p>
-
+      <p class="glance"><span class="gl-label">한 줄 요약</span>12/23 &#x27;빛과 장막의 경계&#x27; 후반부 업데이트. 신규 원정 &#x27;공허의 아르카니스&#x27;와 초월 &#x27;서리바람 협곡&#x27;이 열립니다.</p>
+      <div class="chips"><span class="status soon">12/23 예정</span><span class="status soon">1/20 성역</span></div>
+      <h3 class="key-h">핵심 변경점</h3>
+      <ul class="key-list">
+          <li><b>12/23 신규 원정 '공허의 아르카니스'</b> — 보스 패턴을 새로 구성. 입장 전투력 보통 950K·어려움 1,150K.</li>
+          <li><b>신규 초월 '서리바람 협곡'</b> — 1단 950K·2단 1,150K·3단 1,300K. '악몽 몽층 VI'와 크리스마스 이벤트도 함께 열립니다.</li>
+          <li><b>시스템 개편</b> — 전·후방 피해 증폭·내성 통합, 원정 1~5티어 정리. 1/20 신규 성역 '승천의 요새 에레크' 예정.</li>
+      </ul>
+      <details class="more">
+        <summary>전체 변경점 · 복귀 혜택 · 마감일 자세히 보기</summary>
+        <div class="more-body">
       <h3>핵심 변경점</h3>
       <ul>
         <li><strong>12/23 신규 원정 '공허의 아르카니스'</strong> — 기존 던전을 리부트해 보스 패턴을 새로 구성. 전투력 입장 조건은 보통 950K·어려움 1,150K입니다.</li>
@@ -565,15 +734,27 @@
           <li><b>하우징</b> — 11/11부터 개인 영지를 100만 키나로 영구 보유. 12/16 업데이트로 염색·그룹화·세트 기능이 붙었습니다.</li>
         </ul>
       </div>
-
+        </div>
+      </details>
       <div class="game-links">
         <a href="price-aion2.html"><b>시세</b> 아이온2 서버별 키나 시세</a>
         <a href="prices.html"><b>시세</b> 통합 시세표</a>
       </div>
+    </section>
 
+      <section class="game-sec" aria-labelledby="mapleland">
       <h2 id="mapleland"><span class="num">9</span>메이플랜드 — '행복한 마을의 크리스마스' (12/10~1/7)</h2>
-      <p>메이플랜드는 <strong>12월 10일(목)</strong> 정기점검으로 겨울 이벤트 <strong>'행복한 마을의 크리스마스'</strong>를 열었고, 12월 18일(금) 무중단 패치로 후속 조정을 했습니다. 이벤트는 <strong>2027년 1월 7일 00시</strong>까지입니다.</p>
-
+      <p class="glance"><span class="gl-label">한 줄 요약</span>12/10 &#x27;행복한 마을의 크리스마스&#x27; 이벤트 시작(~2027-01-07 00:00). 12/18 무중단 패치로 후속 조정이 있었습니다.</p>
+      <div class="chips"><span class="status done">12/10 적용</span><span class="status done">이벤트 ~1/7 00:00</span></div>
+      <h3 class="key-h">핵심 변경점</h3>
+      <ul class="key-list">
+          <li><b>이벤트 지역 '행복한 마을'</b> — 전용 사냥터 '눈 덮인 숲'이 열리고, 코크타운은 '메랜타운'으로 바뀌었습니다.</li>
+          <li><b>보상</b> — 선택형 크리스마스 견장, 전용 혼돈의 주문서 60%, 경험치 2배 쿠폰 41장, 교환 가능 스노우보드.</li>
+          <li><b>12/18 무중단 패치</b> — 제작 재료 완화, 네오도쿄 보스전 제한 시간 4시간→1시간, 거래소 검색 개선.</li>
+      </ul>
+      <details class="more">
+        <summary>전체 변경점 · 복귀 혜택 · 마감일 자세히 보기</summary>
+        <div class="more-body">
       <h3>핵심 변경점</h3>
       <ul>
         <li><strong>행복한 마을·메랜타운</strong> — 마을의 루니·이 차원의 거울로 이동하는 이벤트 지역 '행복한 마을'과 전용 사냥터 '눈 덮인 숲'이 열렸고, 코크타운은 크리스마스 테마 '메랜타운'으로 바뀌었습니다.</li>
@@ -592,16 +773,28 @@
           <li><b>이미 종료</b> — 12/4 지급 서버 불안정 보상(경험치 2배 쿠폰 10개)은 12/12 00시 마감됐습니다.</li>
         </ul>
       </div>
-
+        </div>
+      </details>
       <div class="game-links">
         <a href="price-mapleland.html"><b>시세</b> 메이플랜드 서버별 메소 시세</a>
         <a href="../game-deal/mapleland.html"><b>상세</b> 메이플랜드 100만 메소 환산표</a>
         <a href="prices.html"><b>시세</b> 통합 시세표</a>
       </div>
+    </section>
 
+      <section class="game-sec" aria-labelledby="maple-world">
       <h2 id="maple-world"><span class="num">10</span>메이플스토리 월드 — '휙(Hwick)' 시범 서비스와 2027 로드맵</h2>
-      <p>메이플스토리 월드는 <strong>12월 11일(금)</strong> AI 창작 기능 <strong>'휙(Hwick)'</strong> 시범 서비스를 열었고, <strong>12월 13일(일)</strong> 'CREATORS SHOWCASE 2026' 라이브 방송에서 2027년 로드맵을 공개했습니다. 겨울 업데이트라기보다 <b>플랫폼 전환</b>에 가깝습니다.</p>
-
+      <p class="glance"><span class="gl-label">한 줄 요약</span>12/11 AI 창작 기능 &#x27;휙(Hwick)&#x27; 시범 서비스 시작. 12/13 쇼케이스에서 2027년 4월 정식 오픈과 MSW 3D 로드맵을 공개했습니다.</p>
+      <div class="chips"><span class="status now">12/11 시범</span><span class="status soon">2027-04 정식 목표</span></div>
+      <h3 class="key-h">핵심 변경점</h3>
+      <ul class="key-list">
+          <li><b>'휙' 시범 서비스</b> — 코딩·그림 없이 AI와 대화해 숏폼 게임 '휙플'·웹툰 '휙툰'을 만드는 기능.</li>
+          <li><b>2027년 4월 정식 오픈</b> — 글로벌 런칭 목표. 3D 월드 제작 'MSW 3D'와 '메이플스토리2' IP도 합류합니다.</li>
+          <li><b>제작 참여</b> — 시범 기간에는 앰배서더·일부 크리에이터에 먼저 개방, 정식 오픈 때 모든 이용자에게 개방됩니다.</li>
+      </ul>
+      <details class="more">
+        <summary>전체 변경점 · 복귀 혜택 · 마감일 자세히 보기</summary>
+        <div class="more-body">
       <h3>핵심 변경점</h3>
       <ul>
         <li><strong>'휙' 시범 서비스 (12/11~)</strong> — 코딩·그림 실력 없이 생성형 AI와 대화해 숏폼 게임 <b>'휙플'</b>과 웹툰 <b>'휙툰'</b>을 만드는 기능. 기획·개발·리소스·테스트를 맡는 AI 팀장 4종을 디렉터가 지시하는 방식입니다. 일반 이용자는 휙플 플레이·휙툰 감상을 바로 할 수 있고, 제작은 선발된 앰배서더·파트너스·넥스트 크리에이터에 먼저 열렸습니다.</li>
@@ -620,15 +813,27 @@
           <li><b>게임별 일정</b> — 플랫폼 내 개별 월드(메이플플래닛·아르테일·메이플어스 등)는 월드마다 업데이트 일정이 달라, 각 월드 공지를 확인해야 합니다.</li>
         </ul>
       </div>
-
+        </div>
+      </details>
       <div class="game-links">
         <a href="price-maple-world.html"><b>시세</b> 메이플스토리 월드 서버별 메소 시세</a>
         <a href="prices.html"><b>시세</b> 통합 시세표</a>
       </div>
+    </section>
 
+      <section class="game-sec" aria-labelledby="blackdesert">
       <h2 id="blackdesert"><span class="num">11</span>검은사막 — 각성 에이전트 '헥세의 사신' (12/16 적용)</h2>
-      <p>검은사막은 12월 12일 '2026 칼페온 연회'에서 겨울 로드맵을 공개하고, <strong>12월 16일(수)</strong> 각성 에이전트와 하이퍼부스트 개선 등을 적용했습니다. 국내 인기 게임 중 겨울 대규모 업데이트로 함께 볼 만한 게임입니다.</p>
-
+      <p class="glance"><span class="gl-label">한 줄 요약</span>12/16 각성 에이전트 &#x27;헥세의 사신&#x27;과 하이퍼부스트 개선이 적용됐습니다. 1월 마그누스 최상위 사냥터·성물, 2월 용 조련이 예고됐습니다.</p>
+      <div class="chips"><span class="status done">12/16 적용</span><span class="status soon">1~2월 후속</span></div>
+      <h3 class="key-h">핵심 변경점</h3>
+      <ul class="key-list">
+          <li><b>각성 에이전트 '헥세의 사신'</b> — '혼령낫'과 '영혼 강탈' 3단계 중첩이 핵심. 콘솔은 12/24 예정.</li>
+          <li><b>성장 개선</b> — 단련 최대 레벨 50 → 70, 하이퍼부스트 공방합 750 도달 기간 한 달 → 2~3주로 단축.</li>
+          <li><b>후속 예고</b> — 1월 마그누스 최상위 사냥터 4곳·신규 장비 '성물', 2월 말 용 조련 콘텐츠.</li>
+      </ul>
+      <details class="more">
+        <summary>전체 변경점 · 복귀 혜택 · 마감일 자세히 보기</summary>
+        <div class="more-body">
       <h3>핵심 변경점</h3>
       <ul>
         <li><strong>각성 에이전트 '헥세의 사신'(12/16)</strong> — 거대한 낫 '혼령낫'을 휘두르고 낫 끝에서 영혼의 힘을 쏘아 내는 각성 전투. '영혼 강탈'을 최대 3단계까지 중첩해 3단계에서 최대 생명력 증가와 일부 기술 강화를 얻습니다. 콘솔은 12/24 예정입니다.</li>
@@ -646,10 +851,12 @@
           <li><b>2027-04</b> — 마스터 클래스 월드 파이널 예고.</li>
         </ul>
       </div>
-
+        </div>
+      </details>
       <div class="game-links">
         <a href="prices.html"><b>시세</b> 통합 시세표 (10개 게임 — 검은사막 시세 페이지는 없습니다)</a>
       </div>
+    </section>
 
       <h2 id="deadlines"><span class="num">12</span>마감일 캘린더 — 2026-12-19 기준</h2>
       <div class="table-wrap">

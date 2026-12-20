@@ -22,6 +22,9 @@
 <link rel="stylesheet" href="../styles.css">
 <style>
   /* ── 통합 시세표 전용 ─────────────────────────── */
+  /* 작은 보조 글씨의 명암비를 보강 (기본 --ink-3은 흰 배경에서 대비가 낮음) */
+  #priceApp{--ink-3:#636A72}
+  @media (prefers-color-scheme:dark){ #priceApp{--ink-3:#9AA2AA} }
   .ph-wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:8px 0 0}
   .stamp{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;font-weight:700;color:var(--brand-ink);background:var(--brand-soft);border-radius:999px;padding:6px 13px;font-variant-numeric:tabular-nums;line-height:1.6}
   .stamp .dot{width:7px;height:7px;border-radius:50%;background:var(--brand);flex:none}
@@ -47,7 +50,7 @@
 
   .sec-title{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:30px 0 12px}
   .sec-title h2{font-size:clamp(19px,3vw,23px);letter-spacing:-.035em;margin:0;font-weight:820;line-height:1.35}
-  .sec-title span{font-size:12.5px;color:var(--ink-3)}
+  .sec-title span{font-size:13.5px;color:var(--ink-3)}
 
   .sum-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(196px,1fr));gap:10px}
   .sum-card{
@@ -57,22 +60,22 @@
   }
   .sum-card:hover{border-color:var(--line-strong);transform:translateY(-1px)}
   .sum-card[aria-current="true"]{border-color:var(--brand);box-shadow:0 0 0 2px color-mix(in srgb,var(--brand) 18%,transparent)}
-  .sum-card .cat{font-size:11.5px;font-weight:800;letter-spacing:.02em;color:var(--tag-game);background:var(--tag-game-bg);border-radius:999px;padding:2px 8px;align-self:flex-start;line-height:1.6}
-  .sum-card .nm{font-size:14.5px;font-weight:800;letter-spacing:-.02em;line-height:1.4;margin-top:2px}
+  .sum-card .cat{font-size:12px;font-weight:800;letter-spacing:.02em;color:var(--tag-game);background:var(--tag-game-bg);border-radius:999px;padding:2px 8px;align-self:flex-start;line-height:1.6}
+  .sum-card .nm{font-size:15px;font-weight:800;letter-spacing:-.02em;line-height:1.4;margin-top:2px}
   .duo{display:flex;flex-direction:column;gap:1px;margin:2px 0 1px}
   .duo-row{display:flex;align-items:baseline;justify-content:space-between;gap:8px;line-height:1.5}
-  .duo-row .site{font-size:11.5px;font-weight:700;color:var(--ink-3);letter-spacing:-.01em;flex:none}
+  .duo-row .site{font-size:12.5px;font-weight:700;color:var(--ink-3);letter-spacing:-.01em;flex:none}
   .duo-row .val{font-size:15px;font-weight:850;color:var(--brand-ink);font-variant-numeric:tabular-nums;letter-spacing:-.02em;text-align:right}
   .duo-row .val.im{color:var(--ink)}
   .duo-row .val em{font-style:normal;font-size:11.5px;font-weight:700;color:var(--ink-3);letter-spacing:0}
-  .sum-card .mn{font-size:11.5px;color:var(--ink-3);line-height:1.55;font-variant-numeric:tabular-nums;margin-top:1px}
+  .sum-card .mn{font-size:12.5px;color:var(--ink-3);line-height:1.6;font-variant-numeric:tabular-nums;margin-top:1px}
   .cmp-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:3px}
-  .cmp-badge{font-size:10.5px;font-weight:800;border-radius:6px;padding:2px 7px;line-height:1.6;white-space:nowrap}
+  .cmp-badge{font-size:11.5px;font-weight:800;border-radius:6px;padding:2px 7px;line-height:1.6;white-space:nowrap}
   .cmp-badge.idf{color:#fff;background:var(--brand)}
   .cmp-badge.im{color:#fff;background:#3d5aa8}
   .cmp-badge.same{color:var(--tag-tax);background:var(--tag-tax-bg)}
   .cmp-badge.mixed{color:var(--ink-2);background:var(--surface-2);border:1px solid var(--line)}
-  .cmp-diff{font-size:11.5px;font-weight:800;color:var(--ink-2);font-variant-numeric:tabular-nums}
+  .cmp-diff{font-size:12.5px;font-weight:800;color:var(--ink-2);font-variant-numeric:tabular-nums}
   .cmp-diff.small{font-weight:600;color:var(--ink-3)}
   .empty{grid-column:1/-1;font-size:14.5px;color:var(--ink-2);background:var(--surface-2);border-radius:12px;padding:16px 18px;line-height:1.8}
 
@@ -87,47 +90,52 @@
   .panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;box-shadow:var(--shadow);margin-top:6px}
   .panel-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-bottom:4px}
   .panel-head h2{font-size:21px;margin:0;letter-spacing:-.035em;line-height:1.35}
-  .badge{font-size:11.5px;font-weight:800;color:var(--tag-game);background:var(--tag-game-bg);border-radius:999px;padding:3px 9px;line-height:1.6}
-  .panel .meta{font-size:12.5px;color:var(--ink-3);margin:2px 0 16px;line-height:1.75;font-variant-numeric:tabular-nums}
+  .badge{font-size:12.5px;font-weight:800;color:var(--tag-game);background:var(--tag-game-bg);border-radius:999px;padding:3px 9px;line-height:1.6}
+  .panel .meta{font-size:13.5px;color:var(--ink-3);margin:4px 0 16px;line-height:1.75;font-variant-numeric:tabular-nums}
   .highlights{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:8px;margin:0 0 16px}
   .hl{background:var(--surface-2);border-radius:12px;padding:10px 13px;line-height:1.65}
-  .hl .k{display:block;font-size:11.5px;font-weight:800;color:var(--ink-3);letter-spacing:.02em;margin-bottom:2px}
-  .hl .v{font-size:14.5px;font-weight:800;color:var(--ink);font-variant-numeric:tabular-nums}
+  .hl .k{display:block;font-size:12.5px;font-weight:800;color:var(--ink-3);letter-spacing:.02em;margin-bottom:2px}
+  .hl .v{font-size:15.5px;font-weight:800;color:var(--ink);font-variant-numeric:tabular-nums}
   .hl .v em{font-style:normal;color:var(--brand-ink)}
-  .hl .v .sub{font-size:12.5px;font-weight:600;color:var(--ink-3)}
+  .hl .v .sub{font-size:13px;font-weight:600;color:var(--ink-3)}
 
   .p-table{width:100%;border-collapse:collapse;font-size:14.5px}
   .p-table th,.p-table td{padding:11px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
-  .p-table th{font-size:12px;color:var(--ink-3);font-weight:800;background:var(--surface-2);letter-spacing:.01em;line-height:1.5}
-  .p-table th .src{display:block;font-size:10.5px;font-weight:700;color:var(--ink-3);letter-spacing:0}
+  .p-table th{font-size:13px;color:var(--ink-3);font-weight:800;background:var(--surface-2);letter-spacing:.01em;line-height:1.5}
+  .p-table th .src{display:block;font-size:11.5px;font-weight:700;color:var(--ink-3);letter-spacing:0}
   .p-table th.num,.p-table td.num{text-align:right}
   .p-table td{color:var(--ink-2)}
   .p-table td.srv{font-weight:700;color:var(--ink);line-height:1.5}
   .p-table td.num{font-variant-numeric:tabular-nums;line-height:1.5}
   .p-table td.num strong{font-size:16px;color:var(--ink);font-weight:850;letter-spacing:-.02em;white-space:nowrap}
-  .p-table td .unit{display:block;font-size:11.5px;color:var(--ink-3);font-weight:600}
-  .p-table td .mo{display:block;font-size:11.5px;color:var(--ink-3);font-weight:600}
-  .p-table td .rawu{display:block;font-size:11px;color:var(--ink-3);font-weight:600;margin-top:1px}
-  .p-table td .basis{display:inline-block;font-size:10.5px;font-weight:800;border-radius:6px;padding:1px 6px;line-height:1.6;margin-left:5px;vertical-align:2px}
+  .p-table td .unit{display:block;font-size:12.5px;color:var(--ink-3);font-weight:600}
+  .p-table td .mo{display:block;font-size:12.5px;color:var(--ink-3);font-weight:600}
+  .p-table td .rawu{display:block;font-size:12px;color:var(--ink-3);font-weight:600;margin-top:1px}
+  .p-table td .basis{display:inline-block;font-size:11.5px;font-weight:800;border-radius:6px;padding:1px 6px;line-height:1.6;margin-left:5px;vertical-align:2px}
   .basis.min{color:#fff;background:var(--brand)}
   .basis.avg{color:var(--tag-tax);background:var(--tag-tax-bg)}
   .p-table tr.best td{background:color-mix(in srgb,var(--brand) 7%,var(--surface))}
   .p-table tr:last-child td{border-bottom:0}
   .p-table td.cmp .cmp-row{margin-top:0}
-  .none{color:var(--ink-3);font-size:12.5px}
+  .none{color:var(--ink-3);font-size:13px}
   .tagcell{display:inline-flex;align-items:center;gap:5px;flex-wrap:wrap}
 
   .p-rows{display:none}
-  .p-row{border:1px solid var(--line);border-radius:12px;padding:11px 12px;margin-bottom:8px;line-height:1.5}
+  .p-row{border:1px solid var(--line);border-radius:12px;padding:13px 14px;margin-bottom:10px;line-height:1.55}
   .p-row .top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
-  .p-row .sv{font-size:14.5px;font-weight:800;color:var(--ink);letter-spacing:-.02em}
-  .p-row .prices{display:flex;gap:10px;margin-top:6px}
+  .p-row .sv{font-size:15.5px;font-weight:800;color:var(--ink);letter-spacing:-.02em}
+  .p-row .prices{display:flex;gap:12px;margin-top:8px}
   .p-row .pcell{flex:1 1 0;min-width:0}
-  .p-row .pcell .lb{display:block;font-size:10.5px;font-weight:800;color:var(--ink-3);letter-spacing:.01em}
-  .p-row .pcell .vl{font-size:15px;font-weight:850;color:var(--ink);font-variant-numeric:tabular-nums;letter-spacing:-.02em;white-space:nowrap}
-  .p-row .foot{font-size:11.5px;color:var(--ink-3);margin-top:5px;font-variant-numeric:tabular-nums}
+  .p-row .pcell .lb{display:block;font-size:12px;font-weight:800;color:var(--ink-3);letter-spacing:.01em}
+  .p-row .pcell .vl{font-size:16.5px;font-weight:850;color:var(--ink);font-variant-numeric:tabular-nums;letter-spacing:-.02em;white-space:nowrap}
+  .p-row .foot{font-size:13px;color:var(--ink-3);margin-top:7px;font-variant-numeric:tabular-nums;line-height:1.65}
 
-  .panel .note{font-size:13.5px;color:var(--ink-2);margin:14px 0 0;line-height:1.8;background:var(--surface-2);border-radius:11px;padding:11px 14px}
+  .panel .note{margin:18px 0 0;background:var(--surface-2);border:1px solid var(--line);border-radius:14px;padding:14px 16px 15px}
+  .panel .note .note-title{display:block;font-size:13.5px;font-weight:800;color:var(--brand-ink);letter-spacing:.01em;line-height:1.5;margin:0 0 8px}
+  .panel .note ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+  .panel .note li{position:relative;padding-left:17px;font-size:15px;line-height:1.8;color:var(--ink-2);word-break:keep-all}
+  .panel .note li::before{content:"";position:absolute;left:2px;top:.74em;width:6px;height:6px;border-radius:50%;background:var(--brand)}
+  .panel .note p{margin:0;font-size:15px;line-height:1.8;color:var(--ink-2);word-break:keep-all}
   .actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}
   .btn-idfarm{display:inline-flex;align-items:center;gap:7px;background:var(--brand);color:#fff;text-decoration:none;font-weight:800;font-size:15px;padding:13px 18px;border-radius:12px;line-height:1.4}
   .btn-idfarm:hover{background:var(--brand-ink);color:#fff}
@@ -135,25 +143,35 @@
   .btn-itemmania:hover{background:#233a78;color:#fff}
   .btn-ghost{display:inline-flex;align-items:center;gap:6px;background:var(--surface-2);color:var(--ink);text-decoration:none;font-weight:700;font-size:14px;padding:12px 15px;border-radius:12px;border:1px solid var(--line);line-height:1.4}
   .btn-ghost:hover{border-color:var(--line-strong);color:var(--brand-ink)}
-  .panel .checked{font-size:12px;color:var(--ink-3);margin:12px 0 0;line-height:1.7;font-variant-numeric:tabular-nums}
+  .panel .checked{font-size:13px;color:var(--ink-3);margin:14px 0 0;line-height:1.75;font-variant-numeric:tabular-nums}
+  .panel .checked a{font-weight:700}
 
-  .legend{font-size:13.5px;color:var(--ink-2);margin:16px 0 0;line-height:1.85}
-  .legend b{color:var(--ink)}
+  /* 두 사이트 숫자를 읽는 3가지 — 3초 요약 카드 */
+  .legend-hero{margin:26px 0 0;padding:20px 22px 18px;background:var(--surface);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}
+  .legend-hero .lh-title{font-size:19px;font-weight:850;letter-spacing:-.03em;line-height:1.4;margin:0 0 4px;color:var(--ink)}
+  .legend-hero .lh-sub{margin:0 0 16px;font-size:15px;line-height:1.75;color:var(--ink-2);word-break:keep-all}
+  .legend-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0;padding:0;list-style:none}
+  .legend-item{background:var(--surface-2);border-radius:14px;padding:14px 15px;display:flex;flex-direction:column;gap:5px}
+  .legend-item .li-num{font-size:12.5px;font-weight:800;letter-spacing:.03em;color:var(--brand-ink)}
+  .legend-item b{font-size:15.5px;font-weight:800;letter-spacing:-.02em;line-height:1.45;color:var(--ink);word-break:keep-all}
+  .legend-item .li-txt{font-size:14.5px;line-height:1.78;color:var(--ink-2);word-break:keep-all}
+  .legend-note{margin:14px 0 0;font-size:14px;line-height:1.75;color:var(--ink-2);word-break:keep-all}
+  @media (max-width:760px){.legend-grid{grid-template-columns:1fr}.legend-hero{padding:17px 16px 15px}.legend-hero .lh-title{font-size:18px}}
 
   /* 게임별 전용 시세 페이지 바로가기 */
   .plinks{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0 0}
-  .plinks a{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:700;color:var(--ink-2);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:8px 13px;text-decoration:none;line-height:1.4}
+  .plinks a{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:700;color:var(--ink-2);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:8px 13px;text-decoration:none;line-height:1.4}
   .plinks a:hover{color:var(--brand-ink);border-color:var(--line-strong)}
-  .plinks a .mn{font-size:11.5px;font-weight:700;color:var(--ink-3)}
-  .sponsor-note{font-size:12.5px;color:var(--ink-3);margin:10px 0 0;line-height:1.75}
+  .plinks a .mn{font-size:12px;font-weight:700;color:var(--ink-3)}
+  .sponsor-note{font-size:13.5px;color:var(--ink-3);margin:12px 0 0;line-height:1.78;word-break:keep-all}
 
   .tips{margin:6px 0 0}
   .tip-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
   @media (max-width:760px){.tip-grid{grid-template-columns:1fr}}
-  .tipcard{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 17px;line-height:1.8}
-  .tipcard .t{display:block;font-size:12px;font-weight:800;letter-spacing:.03em;color:var(--brand-ink);margin-bottom:4px}
-  .tipcard b{display:block;font-size:16px;font-weight:850;letter-spacing:-.02em;margin-bottom:6px;color:var(--ink);line-height:1.45}
-  .tipcard p{margin:0;font-size:13.5px;color:var(--ink-2);line-height:1.8}
+  .tipcard{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 18px;line-height:1.8}
+  .tipcard .t{display:block;font-size:12.5px;font-weight:800;letter-spacing:.03em;color:var(--brand-ink);margin-bottom:4px}
+  .tipcard b{display:block;font-size:17px;font-weight:850;letter-spacing:-.02em;margin-bottom:7px;color:var(--ink);line-height:1.45}
+  .tipcard p{margin:0;font-size:15px;color:var(--ink-2);line-height:1.8;word-break:keep-all}
   .tipcard a{font-weight:700}
 
   /* ── 쿠팡 파트너스 게이밍 기어 ─────────────────── */
@@ -167,7 +185,7 @@
   .gear-card .pr{margin-top:7px;font-size:16px;font-weight:850;color:var(--brand-ink);font-variant-numeric:tabular-nums}
   .gear-card .pr em{font-style:normal;font-size:12px;font-weight:700;color:var(--ink-3);margin-left:4px}
   .gear-card .go{margin-top:10px;font-size:12.5px;font-weight:700;color:var(--ink-3)}
-  .ad-note{font-size:12.5px;color:var(--ink-3);margin:12px 0 0;line-height:1.8}
+  .ad-note{font-size:13.5px;color:var(--ink-3);margin:12px 0 0;line-height:1.8;word-break:keep-all}
 
   #priceApp[data-state="loading"] .panel,#priceApp[data-state="loading"] .sum-grid{opacity:.6}
   @media (min-width:601px){
@@ -183,8 +201,10 @@
     .p-table{display:none}
     .p-rows{display:block}
     .sum-grid{grid-template-columns:repeat(2,1fr);gap:8px}
-    .sum-card{padding:11px 12px}
-    .duo-row .val{font-size:14px}
+    .sum-card{padding:12px 13px}
+    .duo-row .val{font-size:14.5px}
+    .panel .note{padding:13px 14px 14px}
+    .panel .note li,.panel .note p{font-size:14.5px;line-height:1.8}
     .hl{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 12px}
     .hl .k{margin:0;flex:none}
     .hl .v{text-align:right;font-size:14px}
@@ -304,13 +324,28 @@
       </section>
     </div>
 
-    <p class="legend" id="legend">
-      <b>두 사이트의 숫자는 같은 기준이 아닐 수 있습니다.</b> 아이디팜은 <b>‘최저가 물품’ 단가</b>(가장 싼 매물의 1,000당·1억당 가격)를, 아이템매니아는 <b>전일 일자별 시세</b>를 공개합니다(기준일은 표와 시세 데이터에 함께 표시). 아이템매니아는 게임마다 최저가와 평균을 함께 주기도 하고 평균만 주기도 합니다. 그래서 표의 <b>최저</b>·<b>평균</b> 표시를 보고, 두 값이 모두 최저가인 행에만 <b>아이디팜 최저 / 아이템매니아 최저 / 동일</b> 배지를 붙입니다. 평균으로 비교한 행은 <b>아이디팜이 쌈 / 아이템매니아가 쌈</b>으로 적고 차액 옆에 <b>평균가 대비</b>라고 밝혔습니다.
-    </p>
-    <p class="legend">
-      단가 기준이 사이트끼리 다르면(예: 아이디팜 1,000 아데나 · 아이템매니아 1만 아데나) 같은 단위로 환산해 비교하고, 환산 전 금액을 작은 글씨로 함께 남겼습니다. 같은 서버라도 수량·판매자 등급에 따라 값이 달라지고, 매물이 팔리면 다음 값으로 바뀝니다. 실제 결제 금액은 각 사이트 링크에서 확인하세요.
-    </p>
-    <p class="legend"><b>데이터 구조:</b> 이 표는 <a href="../game-deal/prices.json">/game-deal/prices.json</a> 하나를 불러와 그립니다. 시세 스크립트가 이 파일만 갱신하면 두 사이트 값과 갱신 시각이 함께 바뀌고, 갱신되지 않은 값을 ‘실시간’으로 표시하지 않습니다.</p>
+    <section class="legend-hero" id="legend" aria-labelledby="legendTitle">
+      <h2 class="lh-title" id="legendTitle">두 사이트 숫자를 읽는 3가지</h2>
+      <p class="lh-sub">아이디팜과 아이템매니아는 집계 기준이 달라서, 같은 서버를 비교해도 기준을 먼저 맞춰야 합니다.</p>
+      <ul class="legend-grid">
+        <li class="legend-item">
+          <span class="li-num">01 기준</span>
+          <b>아이디팜 ‘최저가 물품’ vs 아이템매니아 전일 시세</b>
+          <span class="li-txt">아이디팜은 가장 싼 매물 하나의 단가, 아이템매니아는 전일 일자별 시세(게임에 따라 최저가 또는 평균)입니다.</span>
+        </li>
+        <li class="legend-item">
+          <span class="li-num">02 배지</span>
+          <b>최저가끼리 비교한 행에만 우열 배지</b>
+          <span class="li-txt">두 값이 모두 최저가일 때만 ‘아이디팜 최저 / 아이템매니아 최저 / 동일’ 배지를 붙입니다. 평균과 비교한 행은 ‘평균가 대비’로 적습니다.</span>
+        </li>
+        <li class="legend-item">
+          <span class="li-num">03 단위 · 변동</span>
+          <b>단위를 맞춰 환산 · 결제 직전 확인</b>
+          <span class="li-txt">단가 기준이 다르면 같은 단위로 환산하고 환산 전 금액을 작게 병기했습니다. 수량·판매자 등급·매물에 따라 값이 달라지니 결제 전 각 사이트에서 확인하세요.</span>
+        </li>
+      </ul>
+      <p class="legend-note">데이터 원본은 <a href="../game-deal/prices.json">/game-deal/prices.json</a> 하나이며, 시세 스크립트가 이 파일만 갱신하면 두 사이트 값과 갱신 시각이 함께 바뀝니다. 갱신되지 않은 값을 ‘실시간’으로 표시하지 않습니다.</p>
+    </section>
 
     <div class="sec-title">
       <h2>게임별 서버별 시세 상세 페이지</h2>
@@ -588,6 +623,15 @@
       '<span class="unit">' + esc(s.unit) + '당</span>' + raw + '</td>';
   }
 
+  function noteHTML(note) {
+    if (!note) return '';
+    var items = Array.isArray(note) ? note : String(note).split(/\n+/).map(function (x) { return x.trim(); });
+    items = items.filter(function (x) { return x; });
+    if (!items.length) return '';
+    return '<div class="note"><span class="note-title">📌 이 게임 시세, 이렇게 읽으세요</span><ul>' +
+      items.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div>';
+  }
+
   function panelHTML(g) {
     var rows = tableRows(g);
     var head = headlineRow(g);
@@ -667,7 +711,7 @@
       '<thead><tr><th scope="col">서버</th><th scope="col" class="num">아이디팜<span class="src">최저가 물품</span></th><th scope="col" class="num">아이템매니아<span class="src">' + (imHasMin(g) ? '전일 최저가·평균' : '전일 평균 시세') + '</span></th><th scope="col">비교</th></tr></thead>' +
       '<tbody>' + body + '</tbody></table></div>' +
       '<div class="p-rows">' + mrows + '</div>' +
-      (g.note ? '<p class="note">' + esc(g.note) + '</p>' : '') +
+      noteHTML(g.note) +
       '<div class="actions">' + partner + imBtn + dedicated + detail + '</div>' +
       '<p class="checked">' + checked + '</p>' +
       '</section>';

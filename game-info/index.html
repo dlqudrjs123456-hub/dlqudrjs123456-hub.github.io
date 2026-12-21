@@ -26,7 +26,9 @@
   @media (prefers-color-scheme:dark){ #main{--ink-3:#9AA2AA} }
 
   .hero{padding-top:40px;padding-bottom:10px}
-  .hero p.lead{font-size:clamp(15.5px,2.2vw,18px);line-height:1.78;margin-bottom:18px}
+  .hero h1{text-wrap:balance}
+  @media (max-width:374px){.hero h1{font-size:26px;letter-spacing:-.05em}}
+  .hero p.lead{font-size:clamp(15.5px,2.2vw,18px);line-height:1.78;margin-bottom:18px;text-wrap:balance}
 
   /* 상태 칩 */
   .stamps{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
@@ -39,16 +41,16 @@
   .quick{margin-top:16px}
   .quick-ttl{font-size:14px;font-weight:800;letter-spacing:.04em;color:var(--brand-ink);margin:0 0 10px}
   .quick-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-  .q-card{display:flex;flex-direction:column;gap:9px;padding:20px 20px 17px;background:var(--surface);border:1px solid var(--line);border-radius:16px;text-decoration:none;color:inherit;box-shadow:var(--shadow);transition:transform .16s ease,border-color .16s ease}
+  .q-card{display:flex;flex-direction:column;justify-content:space-between;gap:9px;padding:20px 20px 17px;background:var(--surface);border:1px solid var(--line);border-radius:16px;text-decoration:none;color:inherit;box-shadow:var(--shadow);transition:transform .16s ease,border-color .16s ease}
   .q-card:hover{transform:translateY(-2px);border-color:var(--brand);color:inherit}
   .q-k{align-self:flex-start;font-size:15px;font-weight:800;letter-spacing:-.01em;color:var(--brand-ink);background:var(--brand-soft);border-radius:999px;padding:4px 13px;line-height:1.5}
   .q-k.upd{color:#8A4B00;background:#FCEEDC}
   .q-k.fee{color:var(--tag-tax);background:var(--tag-tax-bg)}
   @media (prefers-color-scheme:dark){ .q-k.upd{color:#F0C48A;background:#2C2113} }
-  .q-v{font-size:17.5px;font-weight:750;line-height:1.62;letter-spacing:-.025em;color:var(--ink);word-break:keep-all}
+  .q-v{font-size:17.5px;font-weight:750;line-height:1.62;letter-spacing:-.025em;color:var(--ink);word-break:keep-all;text-wrap:balance}
   .q-v b{font-weight:850;color:var(--brand-ink)}
   .q-go{margin-top:auto;padding-top:2px;font-size:15px;font-weight:800;color:var(--brand-ink)}
-  @media (max-width:820px){
+  @media (max-width:980px){
     .quick-grid{grid-template-columns:1fr;gap:10px}
     .q-card{padding:17px 17px 15px;gap:8px}
     .q-v{font-size:16.5px}
@@ -57,15 +59,16 @@
   /* 섹션 공통 */
   .section{padding-top:32px;padding-bottom:2px;scroll-margin-top:72px}
   .section-head{margin:0 0 16px}
-  .section-head p{font-size:14.5px;line-height:1.75}
+  .section-head p{font-size:14.5px;line-height:1.75;text-wrap:pretty}
   .card{padding:17px 17px 15px}
-  .card h3{font-size:16.5px;line-height:1.45}
-  .card p{font-size:14.5px;line-height:1.72}
+  .card h3{font-size:16.5px;line-height:1.45;text-wrap:balance}
+  .card p{font-size:14.5px;line-height:1.72;text-wrap:balance}
   .card .read{margin-top:10px;font-size:13px}
   .hero-figure{margin:0 0 18px}
-  .hero-figure figcaption{font-size:13px;line-height:1.65;color:var(--ink-3)}
-  .table-caption{font-size:13.5px;line-height:1.75;color:var(--ink-3);margin:10px 0 0}
-  .sponsor-note{font-size:13.5px;line-height:1.78;color:var(--ink-3);margin:12px 0 0}
+  .hero-figure figcaption{font-size:13px;line-height:1.65;color:var(--ink-3);text-wrap:pretty}
+  .table-caption{font-size:13.5px;line-height:1.75;color:var(--ink-3);margin:10px 0 0;text-wrap:pretty}
+  .table-caption a{white-space:nowrap}
+  .sponsor-note{font-size:13.5px;line-height:1.78;color:var(--ink-3);margin:12px 0 0;text-wrap:pretty}
   .link-row{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
   .link-row a{display:inline-flex;align-items:center;gap:5px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-size:14px;font-weight:700;color:var(--ink);text-decoration:none;line-height:1.4}
   .link-row a:hover{border-color:var(--line-strong);color:var(--brand-ink)}
@@ -75,8 +78,8 @@
   .pcard{display:flex;flex-direction:column;gap:2px;background:var(--surface);border:1px solid var(--line);border-radius:13px;padding:12px 14px;text-decoration:none;color:inherit;line-height:1.5;transition:border-color .15s ease,transform .15s ease}
   .pcard:hover{border-color:var(--line-strong);color:inherit;transform:translateY(-1px)}
   .pcard .pname{font-size:14.5px;font-weight:800;letter-spacing:-.02em;color:var(--ink)}
-  .pcard .psrv{font-size:12px;color:var(--ink-3);font-weight:600}
-  .pcard .pval{font-size:12.5px;color:var(--ink-3);margin-top:3px;font-variant-numeric:tabular-nums}
+  .pcard .psrv{font-size:12px;color:var(--ink-3);font-weight:600;text-wrap:balance}
+  .pcard .pval{font-size:12.5px;color:var(--ink-3);margin-top:auto;padding-top:5px;font-variant-numeric:tabular-nums;line-height:1.5}
   .pcard .pval b{color:var(--brand-ink);font-size:14px;font-weight:850}
   @media (max-width:600px){.pgrid{grid-template-columns:1fr 1fr;gap:8px}.pcard{padding:11px 12px}.pcard .pname{font-size:14px}}
 
@@ -92,25 +95,27 @@
   .fold table{width:100%;border-collapse:collapse;font-size:14px;table-layout:fixed}
   .fold th,.fold td{padding:10px 9px;text-align:left;border-bottom:1px solid var(--line);line-height:1.6;vertical-align:top;word-break:keep-all;overflow-wrap:anywhere}
   .fold th{font-size:12.5px;font-weight:800;color:var(--ink-2);background:var(--surface-2)}
-  .fold th:nth-child(1),.fold td:nth-child(1){width:26%}
-  .fold th:nth-child(2),.fold td:nth-child(2){width:28%}
+  .fold th:nth-child(1),.fold td:nth-child(1){width:25%}
+  .fold th:nth-child(2),.fold td:nth-child(2){width:27%}
   .fold td{color:var(--ink-2)}
   .fold td:first-child{font-weight:800;color:var(--ink)}
   .fold tr:last-child td{border-bottom:0}
+  .nb{white-space:nowrap}
   .fold .table-caption{margin:0}
-  @media (max-width:520px){.fold table{font-size:13px}.fold th,.fold td{padding:9px 6px}}
+  @media (max-width:520px){.fold table{font-size:12.5px}.fold th,.fold td{padding:9px 5px}}
 
   /* 4사 수수료 카드 */
   .fee-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
   @media (max-width:900px){.fee-grid{grid-template-columns:repeat(2,1fr)}}
   @media (max-width:520px){.fee-grid{grid-template-columns:1fr}}
-  .fee-card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 15px 12px}
+  .fee-card{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 15px 12px}
   .fee-card.best{border-color:var(--brand);box-shadow:0 0 0 2px color-mix(in srgb,var(--brand) 14%,transparent)}
   .fee-card h3{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 8px;font-size:16px;font-weight:820;letter-spacing:-.02em;line-height:1.4}
   .fee-card h3 .pick{font-size:11.5px;font-weight:800;border-radius:999px;padding:2px 8px;color:#fff;background:var(--brand);line-height:1.7;white-space:nowrap}
-  .fee-card dl{display:grid;grid-template-columns:auto 1fr;gap:5px 10px;margin:0}
+  .fee-card dl{display:grid;grid-template-columns:auto 1fr;gap:5px 10px;margin:0;flex:1;align-content:space-between}
   .fee-card dt{font-size:13px;font-weight:700;color:var(--ink-3);white-space:nowrap;line-height:1.65}
-  .fee-card dd{margin:0;font-size:14px;color:var(--ink-2);text-align:right;line-height:1.62}
+  .fee-card dd{margin:0;font-size:14px;color:var(--ink-2);text-align:right;line-height:1.62;font-variant-numeric:tabular-nums}
+  .fee-card dd .sub{display:block;font-size:11.5px;font-weight:700;color:var(--ink-3);line-height:1.5;margin-top:1px;letter-spacing:-.01em}
   .fee-card dd b{color:var(--ink);font-weight:850;font-variant-numeric:tabular-nums}
   .fee-card dd.pay{color:var(--brand-ink);font-weight:850;font-variant-numeric:tabular-nums}
 
@@ -121,7 +126,7 @@
   .gear-card{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:15px 16px;text-decoration:none;color:inherit;transition:border-color .15s ease,transform .15s ease}
   .gear-card:hover{border-color:var(--line-strong);transform:translateY(-1px);color:inherit}
   .gear-card .kind{font-size:11.5px;font-weight:800;color:var(--tag-gear);background:var(--tag-gear-bg);border-radius:999px;padding:2px 9px;align-self:flex-start;line-height:1.7;margin-bottom:8px}
-  .gear-card .nm{font-size:14.5px;font-weight:800;line-height:1.5;letter-spacing:-.02em;color:var(--ink);word-break:keep-all}
+  .gear-card .nm{flex:1;font-size:14.5px;font-weight:800;line-height:1.5;letter-spacing:-.02em;color:var(--ink);word-break:keep-all;text-wrap:balance}
   .gear-card .pr{margin-top:7px;font-size:16px;font-weight:850;color:var(--brand-ink);font-variant-numeric:tabular-nums}
   .gear-card .pr em{font-style:normal;font-size:12px;font-weight:700;color:var(--ink-3);margin-left:4px}
   .gear-card .go{margin-top:10px;font-size:13px;font-weight:700;color:var(--ink-3)}
@@ -130,19 +135,19 @@
   .checklist li{display:grid;grid-template-columns:18px 1fr;column-gap:11px;row-gap:2px;align-items:start;padding:14px 16px;line-height:1.7}
   .checklist li::before{grid-column:1;grid-row:1 / span 2;margin-top:3px}
   .checklist li b{grid-column:2;grid-row:1;line-height:1.5;font-size:15.5px}
-  .checklist li .why{grid-column:2;grid-row:2;display:block;font-size:14px;line-height:1.72;margin-top:0;color:var(--ink-2)}
+  .checklist li .why{grid-column:2;grid-row:2;display:block;font-size:14px;line-height:1.72;margin-top:0;color:var(--ink-2);text-wrap:pretty}
   .rate-box{margin:18px 0 0;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:4px 16px}
   .rate-box .r{display:grid;grid-template-columns:minmax(130px,auto) 1fr;gap:2px 14px;padding:11px 0;border-bottom:1px solid var(--line);margin:0}
   .rate-box .r:last-child{border-bottom:0}
   .rate-box dt{font-size:14px;font-weight:800;color:var(--ink);line-height:1.6}
-  .rate-box dd{margin:0;font-size:14.5px;color:var(--ink-2);line-height:1.7}
+  .rate-box dd{margin:0;font-size:14.5px;color:var(--ink-2);line-height:1.7;text-wrap:pretty}
   .rate-box dd b{color:var(--ink);font-variant-numeric:tabular-nums}
   @media (max-width:520px){.rate-box .r{grid-template-columns:1fr}}
 
   /* FAQ */
   .doc.faq{max-width:none}
-  .faq details summary{font-size:15.5px;line-height:1.55}
-  .faq details p{font-size:15px;line-height:1.8;color:var(--ink-2)}
+  .faq details summary{font-size:15.5px;line-height:1.55;text-wrap:balance}
+  .faq details p{font-size:15px;line-height:1.8;color:var(--ink-2);text-wrap:pretty}
   .faq a{word-break:keep-all}
 
   @media (max-width:600px){
@@ -264,8 +269,8 @@
 <main id="main">
   <section class="hero wrap">
     <span class="eyebrow">🎮 게임 정보 · 시세 &amp; 아이디팜</span>
-    <h1>게임 시세와 업데이트를<br>한 칸에.</h1>
-    <p class="lead">메이플·리니지·로스트아크·던파·오딘까지 <b>10개 게임</b>의 게임머니 시세를 아이디팜과 아이템매니아로 나란히 비교하고, 2026 겨울 업데이트와 안전거래 요령을 한 화면에 모았습니다.</p>
+    <h1>게임 시세와 업데이트를 한 칸에.</h1>
+    <p class="lead">메이플·리니지·로스트아크·던파·오딘까지 <b>10개 게임</b>의 게임머니 시세를 아이디팜과 아이템매니아로 나란히 비교하고, 2026 겨울 업데이트와 안전거래 요령을 한곳에 모았습니다.</p>
     <div class="stamps">
       <span class="stamp"><span class="dot" aria-hidden="true"></span>시세 10개 게임 · 매일 10:00 갱신</span>
       <span class="stamp muted">2026 겨울 업데이트 11개 게임</span>
@@ -278,17 +283,17 @@
     <div class="quick-grid">
       <a class="q-card" href="prices.html">
         <span class="q-k">시세 비교</span>
-        <span class="q-v">10개 게임 <b>아이디팜·아이템매니아</b> 매일 10시 갱신</span>
+        <span class="q-v"><b>10개 게임</b> 단가 비교 · 매일 10시 갱신</span>
         <span class="q-go">통합 시세표 열기 →</span>
       </a>
       <a class="q-card" href="updates.html">
         <span class="q-k upd">겨울 업데이트</span>
-        <span class="q-v">메이플·로아·던파 등 <b>11개 게임</b> 일정·마감일</span>
+        <span class="q-v"><b>11개 게임</b> 패치 · 마감 일정 총정리</span>
         <span class="q-go">업데이트 총정리 열기 →</span>
       </a>
       <a class="q-card" href="fee-compare.html">
         <span class="q-k fee">수수료·안전</span>
-        <span class="q-v"><b>4사 수수료</b> 비교 · 회수 사기 방지 4단계</span>
+        <span class="q-v"><b>4사 수수료</b> 비교 · 사기 방지 4단계</span>
         <span class="q-go">4사 비교표 열기 →</span>
       </a>
     </div>
@@ -317,21 +322,21 @@
       <a class="card" href="updates.html">
         <div class="card-top"><span class="tag update">업데이트 총정리</span><span class="card-no">2026-12-19</span></div>
         <h3>2026 겨울 대규모 업데이트 총정리 — 11개 게임</h3>
-        <p>메이플·로스트아크·던파·리니지·오딘·아이온2 등 11개 게임의 일정표와 마감일.</p>
+        <p>메이플·로스트아크·던파 등 11개 게임 일정표와 마감일.</p>
         <span class="read">총정리 보기 →</span>
       </a>
 
       <a class="card" href="maple-showcase-2026-12.html">
         <div class="card-top"><span class="tag update">업데이트</span><span class="card-no">2026-12-12</span></div>
         <h3>메이플 윈터 쇼케이스 '셀렉션' — 만렙 350·자유 전직</h3>
-        <p>12/17 1차 적용, 1/21 어셈블 14종, 2/18 신규 보스 하보크.</p>
+        <p><span class="nb">12/17 1차 적용</span>, <span class="nb">1/21 어셈블 14종</span>, <span class="nb">2/18 신규 보스 하보크</span>.</p>
         <span class="read">핵심 요약 →</span>
       </a>
 
       <a class="card" href="../guides/22-lostark-gods-war-preregistration.html">
         <div class="card-top"><span class="tag update">업데이트</span><span class="card-no">2026-12-14</span></div>
         <h3>로스트아크 '신들의 전쟁' 사전등록 — 12/23 마감</h3>
-        <p>사전등록은 12/23 점검 전까지, 참여자 전원 5종 지급.</p>
+        <p>12/23 점검 전까지 사전등록, 참여자 전원 5종 지급.</p>
         <span class="read">사전등록 총정리 →</span>
       </a>
     </div>
@@ -414,16 +419,16 @@
           <table>
             <thead><tr><th>게임</th><th>단가 기준</th><th>서버별 시세</th></tr></thead>
             <tbody>
-              <tr><td><a href="price-maple-story.html">메이플스토리</a></td><td>1억 메소당</td><td>에오스 · 엘리시움 · 루나 · 스카니아</td></tr>
-              <tr><td><a href="price-maple-world.html">메이플스토리월드</a></td><td>100만·1억 메소당</td><td>플래닛 · 어스 · 포텐셜 · 아르테일 · 로나</td></tr>
-              <tr><td><a href="price-mapleland.html">메이플랜드</a></td><td>100만 메소당</td><td>서버전체 · 일반</td></tr>
-              <tr><td><a href="price-lineage-classic.html">리니지 클래식</a></td><td>1,000 아데나당</td><td>데포로쥬 · 켄라우헬 · 아덴</td></tr>
-              <tr><td><a href="price-lineage-m.html">리니지M</a></td><td>1,000 다이아당</td><td>오렌4 · 그림리퍼2 · 데포로쥬 · 켄라우헬</td></tr>
-              <tr><td><a href="price-lineage-w.html">리니지W</a></td><td>1,000 다이아당</td><td>알폰스1 · 데스나이트01 · 데몬03</td></tr>
-              <tr><td><a href="price-aion2.html">아이온2</a></td><td>1,000만 키나당</td><td>월드거래소 · 시엘 · 오다르</td></tr>
-              <tr><td><a href="price-lostark.html">로스트아크</a></td><td>1만 골드당</td><td>서버전체 · 카단 · 실리안 · 루페온</td></tr>
-              <tr><td><a href="price-dungeon-fighter.html">던전앤파이터</a></td><td>100만 골드당</td><td>카인 · 통합서버 · 디레지에</td></tr>
-              <tr><td><a href="price-odin.html">오딘: 발할라 라이징</a></td><td>1만 다이아당</td><td>로키8 · 에기르2 · 오딘4</td></tr>
+              <tr><td><a href="price-maple-story.html">메이플스토리</a></td><td>1억 메소당</td><td>에오스, 엘리시움, 루나, 스카니아</td></tr>
+              <tr><td><a href="price-maple-world.html">메이플스토리월드</a></td><td>100만·1억 메소당</td><td>플래닛, 어스, 포텐셜, 아르테일, 로나</td></tr>
+              <tr><td><a href="price-mapleland.html">메이플랜드</a></td><td>100만 메소당</td><td>서버전체, 일반</td></tr>
+              <tr><td><a href="price-lineage-classic.html">리니지 클래식</a></td><td>1,000 아데나당</td><td>데포로쥬, 켄라우헬, 아덴</td></tr>
+              <tr><td><a href="price-lineage-m.html">리니지M</a></td><td>1,000 다이아당</td><td>오렌4, 그림리퍼2, 데포로쥬, 켄라우헬</td></tr>
+              <tr><td><a href="price-lineage-w.html">리니지W</a></td><td>1,000 다이아당</td><td>알폰스1, 데스나이트01, 데몬03</td></tr>
+              <tr><td><a href="price-aion2.html">아이온2</a></td><td>1,000만 키나당</td><td>월드거래소, 시엘, 오다르</td></tr>
+              <tr><td><a href="price-lostark.html">로스트아크</a></td><td>1만 골드당</td><td>서버전체, 카단, 실리안, 루페온</td></tr>
+              <tr><td><a href="price-dungeon-fighter.html">던전앤파이터</a></td><td>100만 골드당</td><td>카인, 통합서버, 디레지에</td></tr>
+              <tr><td><a href="price-odin.html">오딘</a></td><td>1만 다이아당</td><td>로키8, 에기르2, 오딘4</td></tr>
             </tbody>
           </table>
         </div>
@@ -460,7 +465,7 @@
         <dl>
           <dt>판매 수수료</dt><dd>5% · 최대 <b>45,000원</b></dd>
           <dt>출금</dt><dd>1,000원</dd>
-          <dt>200% 보상</dt><dd>최대 500만 원 (이용료 1~3%)</dd>
+          <dt>200% 보상</dt><dd>최대 500만 원<small class="sub">이용료 1~3%</small></dd>
           <dt>100만 원 판매</dt><dd class="pay">954,000원</dd>
         </dl>
       </div>
@@ -468,8 +473,8 @@
         <h3>아이템매니아</h3>
         <dl>
           <dt>판매 수수료</dt><dd>5% · 최대 <b>53,000원</b></dd>
-          <dt>출금</dt><dd>1,000원 (VIP 월 12회 무료)</dd>
-          <dt>200% 보상</dt><dd>최대 2,000만 원</dd>
+          <dt>출금</dt><dd>1,000원</dd>
+          <dt>200% 보상</dt><dd>최대 2,000만 원<small class="sub">계정 1년 내 신청</small></dd>
           <dt>100만 원 판매</dt><dd class="pay">949,000원</dd>
         </dl>
       </div>
@@ -478,21 +483,21 @@
         <dl>
           <dt>판매 수수료</dt><dd>5% · 최대 <b>53,000원</b></dd>
           <dt>출금</dt><dd>은행 1,000원</dd>
-          <dt>200% 보상</dt><dd>마일리지 100%+포인트 100% / 300만 원</dd>
+          <dt>200% 보상</dt><dd>최대 300만 원<small class="sub">마일리지·포인트 각 100%</small></dd>
           <dt>100만 원 판매</dt><dd class="pay">949,000원</dd>
         </dl>
       </div>
       <div class="fee-card">
         <h3>바로템</h3>
         <dl>
-          <dt>판매 수수료</dt><dd>5% · 최대 <b>55,000원</b> (상품권 3%)</dd>
-          <dt>출금</dt><dd>1,000원 (바로패스 무료)</dd>
-          <dt>보상</dt><dd>보증 100% (프리미엄 7%)</dd>
+          <dt>판매 수수료</dt><dd>5% · 최대 <b>55,000원</b></dd>
+          <dt>출금</dt><dd>1,000원</dd>
+          <dt>보상</dt><dd>보증 100%<small class="sub">프리미엄 보증 7%</small></dd>
           <dt>100만 원 판매</dt><dd class="pay">949,000원</dd>
         </dl>
       </div>
     </div>
-    <p class="table-caption">2026-12-13 각 사 공식 안내 기준, 부가서비스 미포함·출금 1회 기준입니다. 거래금액·조건별 계산과 출처는 <a href="fee-compare.html">4사 수수료 비교</a>에서 볼 수 있습니다.</p>
+    <p class="table-caption">2026-12-13 각 사 공식 안내 기준(부가서비스 미포함·출금 1회). 출금 무료: 아이템매니아 VIP 월 12회, 바로템 바로패스 기간. 상품권 판매 수수료 3%는 바로템에만 적용됩니다. 거래금액·조건별 계산과 출처는 <a href="fee-compare.html">4사 수수료 비교</a>에서 볼 수 있습니다.</p>
   </section>
 
   <section class="section wrap" id="gear">
@@ -549,11 +554,11 @@
     <h3 style="font-size:17px;margin:26px 0 4px;font-weight:820;letter-spacing:-.02em">아이디팜 수수료·보상 요율 (요약)</h3>
     <dl class="rate-box">
       <div class="r"><dt>판매 수수료</dt><dd>거래금액의 5% · 최대 <b>45,000원</b></dd></div>
-      <div class="r"><dt>200% 구매보상</dt><dd>이용료 10만 원 미만 1% / 10만 원 이상 2% / 100만 원 이상 3% — 회수·해킹 사고 시 거래금액의 200%(최대 500만 원) 보상</dd></div>
+      <div class="r"><dt>200% 구매보상</dt><dd>이용료 1~3% (10만 원 미만 1%·10만 원 이상 2%·100만 원 이상 3%) — 회수·해킹 사고 시 거래금액의 200%, 최대 500만 원 보상</dd></div>
       <div class="r"><dt>전자계약서</dt><dd>일반 <b>10,000원</b> · 명의자 본인 인증·서명 후 PDF 저장</dd></div>
-      <div class="r"><dt>보증 전자계약서</dt><dd>3개월 구매금액 5% + 10,000원 / 1년 10% + 10,000원</dd></div>
+      <div class="r"><dt>보증 전자계약서</dt><dd>3개월 5%+10,000원 · 1년 10%+10,000원 (구매금액 기준)</dd></div>
     </dl>
-    <p class="table-caption">요율·정책은 바뀔 수 있습니다. 결제 화면과 아이디팜 고객센터(1577-4562, 365일 24시간)에서 최신 내용을 확인하세요. 자세한 계산표는 <a href="../game-deal/idfarm-fee.html">아이디팜 수수료 총정리</a>에 있습니다.</p>
+    <p class="table-caption">요율·정책은 바뀔 수 있습니다. 결제 화면과 아이디팜 고객센터(1577-4562, 365일 24시간)에서 최신 내용을 확인하세요. 자세한 계산표는 <a href="../game-deal/idfarm-fee.html">아이디팜 수수료 총정리</a>에서 확인하세요.</p>
   </section>
 
   <section class="section wrap" id="faq">

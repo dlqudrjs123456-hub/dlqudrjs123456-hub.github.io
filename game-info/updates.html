@@ -43,12 +43,12 @@
   .prose h2:first-of-type{border-top:0;padding-top:0;margin-top:34px}
   .prose h3{margin:30px 0 10px;font-size:18px;scroll-margin-top:80px}
 
-  /* TL;DR — 라벨 + 한 줄 요약 */
-  .prose .tldr{padding:18px 20px 16px;margin-bottom:28px;border-radius:14px}
-  .prose .tldr .ttl{font-size:12.5px;letter-spacing:.06em;margin-bottom:10px}
+  /* TL;DR — 키워드 라벨 + 한 줄 요약 (넉넉한 여백) */
+  .prose .tldr{padding:18px 18px 16px;margin-bottom:30px;border-radius:16px}
+  .prose .tldr .ttl{font-size:13px;letter-spacing:.05em;margin-bottom:12px}
   .tldr-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
-  .tldr-list li{display:flex;align-items:flex-start;gap:10px;margin:0;font-size:15.5px;line-height:1.72;color:var(--ink-2)}
-  .tldr-list .t-tag{flex:none;min-width:74px;text-align:center;font-size:12.5px;font-weight:800;border-radius:8px;padding:3px 8px;line-height:1.6;margin-top:2px}
+  .tldr-list li{display:flex;align-items:flex-start;gap:14px;margin:0;padding:14px 16px;background:var(--surface-2);border-radius:12px;font-size:16.5px;line-height:1.66;color:var(--ink-2);word-break:keep-all}
+  .tldr-list .t-tag{flex:none;min-width:0;text-align:center;font-size:13px;font-weight:800;border-radius:999px;padding:3px 12px;line-height:1.65;margin-top:1px;white-space:nowrap}
   .t-tag.done{color:#0B5B46;background:#DDF3EB}
   .t-tag.now{color:#8A4B00;background:#FCEEDC}
   .t-tag.soon{color:#3B4C8A;background:#E7ECFB}
@@ -153,8 +153,9 @@
     .more summary{font-size:14px;padding:12px 14px}
     .more-body{padding:2px 14px 14px}
     .more-body p,.more-body li{font-size:14.5px;line-height:1.8}
-    .tldr-list li{font-size:15px;gap:8px}
-    .tldr-list .t-tag{min-width:64px;font-size:12px;padding:3px 6px}
+    .prose .tldr{padding:14px 13px 13px;margin-bottom:26px}
+    .tldr-list li{flex-direction:column;align-items:flex-start;gap:7px;padding:13px 14px;font-size:15.5px;line-height:1.68}
+    .tldr-list .t-tag{font-size:12.5px;padding:3px 11px;margin-top:0}
     .prose .table-wrap:has(> table.cards){overflow:visible;margin-bottom:18px;border:0;background:none}
     .prose table.cards{display:block;border:0;background:none;min-width:0}
     .prose table.cards thead{display:none}
@@ -181,7 +182,7 @@
       "image": ["https://dlqudrjs123456-hub.github.io/assets/game-updates-2026-winter-og.jpg"],
       "inLanguage": "ko",
       "datePublished": "2026-12-19",
-      "dateModified": "2026-12-20",
+      "dateModified": "2026-12-22",
       "author": { "@type": "Person", "name": "이병건", "url": "https://dlqudrjs123456-hub.github.io/about.html" },
       "publisher": { "@type": "Organization", "name": "이득 연구소", "url": "https://dlqudrjs123456-hub.github.io/about.html" },
       "mainEntityOfPage": { "@type": "WebPage", "@id": "https://dlqudrjs123456-hub.github.io/game-info/updates.html" },
@@ -306,11 +307,11 @@
       <div class="tldr">
         <span class="ttl">한눈에 보기 (TL;DR)</span>
         <ul class="tldr-list">
-          <li><span class="t-tag done">이미 적용</span><span>메이플 12/17(만렙 350) · 리니지M 12/2 · 리니지 클래식 12/2 · 오딘 12/16 · 검은사막 12/16 · 메이플랜드 12/10 · 메이플스토리 월드 12/11</span></li>
-          <li><span class="t-tag now">이번 주</span><span>로스트아크 12/23 · 아이온2 12/23 &nbsp;·&nbsp; 로스트아크 사전등록은 12/23 점검 전 마감</span></li>
-          <li><span class="t-tag soon">겨울 안에</span><span>던파 시즌12 2027-01-28(만렙 120) · 메이플 자유 전직 1/21 · 하보크 2/18 · 아이온2 성역 1/20</span></li>
-          <li><span class="t-tag warn">마감 임박</span><span>12/23 로스트아크 사전등록·리니지W 이벤트·오딘 클래스 변경 / 12/30 메이플 감사 선물·리니지M 쿠폰 / 1/7 메이플랜드</span></li>
-          <li><span class="t-tag etc">게임머니</span><span>업데이트 기간엔 강화·장비 세팅 수요가 몰립니다. 서버별 시세는 <a href="prices.html">통합 시세표</a>에서 매일 오전 10시 갱신.</span></li>
+          <li><span class="t-tag done">이미 적용</span><span><b>메이플·리니지M·오딘·검은사막</b> 등 7개 게임</span></li>
+          <li><span class="t-tag now">이번 주</span><span><b>로스트아크·아이온2</b> 12/23 업데이트</span></li>
+          <li><span class="t-tag soon">겨울 안에</span><span>던파 1/28 · 메이플 자유 전직 1/21 · 하보크 2/18</span></li>
+          <li><span class="t-tag warn">마감 임박</span><span>로아 사전등록 12/23 · 메이플·리니지M 12/30 · 메플랜드 1/7</span></li>
+          <li><span class="t-tag etc">게임머니</span><span>업데이트·강화 수요는 <a href="prices.html">통합 시세표</a>에서 매일 10시 확인</span></li>
         </ul>
       </div>
 

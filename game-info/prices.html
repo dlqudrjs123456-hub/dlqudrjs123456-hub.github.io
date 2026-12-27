@@ -48,9 +48,10 @@
   .chips button[aria-pressed="true"]{color:#fff;background:var(--brand);border-color:var(--brand)}
   .chips button:hover{border-color:var(--line-strong)}
 
-  .sec-title{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:30px 0 12px}
-  .sec-title h2{font-size:clamp(19px,3vw,23px);letter-spacing:-.035em;margin:0;font-weight:820;line-height:1.35}
+  .sec-title{display:flex;align-items:baseline;justify-content:space-between;gap:8px 12px;margin:30px 0 12px}
+  .sec-title h2{font-size:clamp(19px,3vw,23px);letter-spacing:-.035em;margin:0;font-weight:820;line-height:1.35;text-wrap:balance}
   .sec-title span{font-size:13.5px;color:var(--ink-3)}
+  .sec-title .more{flex:none;align-self:center;font-size:13.5px;font-weight:700;text-decoration:none;white-space:nowrap}
 
   .sum-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(196px,1fr));gap:10px}
   .sum-card{
@@ -60,15 +61,18 @@
   }
   .sum-card:hover{border-color:var(--line-strong);transform:translateY(-1px)}
   .sum-card[aria-current="true"]{border-color:var(--brand);box-shadow:0 0 0 2px color-mix(in srgb,var(--brand) 18%,transparent)}
-  .sum-card .cat{font-size:12px;font-weight:800;letter-spacing:.02em;color:var(--tag-game);background:var(--tag-game-bg);border-radius:999px;padding:2px 8px;align-self:flex-start;line-height:1.6}
-  .sum-card .nm{font-size:15px;font-weight:800;letter-spacing:-.02em;line-height:1.4;margin-top:2px}
+  .sum-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .sum-card .cat{font-size:12px;font-weight:800;letter-spacing:.02em;color:var(--tag-game);background:var(--tag-game-bg);border-radius:999px;padding:2px 8px;align-self:center;line-height:1.6}
+  .sum-card .nm{font-size:15px;font-weight:800;letter-spacing:-.02em;line-height:1.4;margin-top:0;text-wrap:balance}
   .duo{display:flex;flex-direction:column;gap:1px;margin:2px 0 1px}
-  .duo-row{display:flex;align-items:baseline;justify-content:space-between;gap:8px;line-height:1.5}
+  .duo-row{display:flex;align-items:baseline;justify-content:space-between;gap:6px;line-height:1.5}
   .duo-row .site{font-size:12.5px;font-weight:700;color:var(--ink-3);letter-spacing:-.01em;flex:none}
-  .duo-row .val{font-size:15px;font-weight:850;color:var(--brand-ink);font-variant-numeric:tabular-nums;letter-spacing:-.02em;text-align:right}
+  .duo-row .val{font-size:15px;font-weight:850;color:var(--brand-ink);font-variant-numeric:tabular-nums;letter-spacing:-.02em;text-align:right;white-space:nowrap}
   .duo-row .val.im{color:var(--ink)}
   .duo-row .val em{font-style:normal;font-size:11.5px;font-weight:700;color:var(--ink-3);letter-spacing:0}
-  .sum-card .mn{font-size:12.5px;color:var(--ink-3);line-height:1.6;font-variant-numeric:tabular-nums;margin-top:1px}
+  .sum-card .mn{font-size:12.5px;color:var(--ink-3);line-height:1.6;font-variant-numeric:tabular-nums;margin-top:auto;padding-top:3px}
+  /* 넓은 카드에서는 배지·차액을 두 줄로 고정해 카드마다 줄 수를 같게 */
+  @media (min-width:561px){.sum-card .cmp-row{flex-direction:column;align-items:flex-start;gap:2px}}
   .cmp-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:3px}
   .cmp-badge{font-size:11.5px;font-weight:800;border-radius:6px;padding:2px 7px;line-height:1.6;white-space:nowrap}
   .cmp-badge.idf{color:#fff;background:var(--brand)}
@@ -91,7 +95,8 @@
   .panel-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-bottom:4px}
   .panel-head h2{font-size:21px;margin:0;letter-spacing:-.035em;line-height:1.35}
   .badge{font-size:12.5px;font-weight:800;color:var(--tag-game);background:var(--tag-game-bg);border-radius:999px;padding:3px 9px;line-height:1.6}
-  .panel .meta{font-size:13.5px;color:var(--ink-3);margin:4px 0 16px;line-height:1.75;font-variant-numeric:tabular-nums}
+  .panel .meta{font-size:13.5px;color:var(--ink-3);margin:4px 0 16px;line-height:1.7;font-variant-numeric:tabular-nums}
+  .panel .meta .mline{display:block}
   .highlights{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:8px;margin:0 0 16px}
   .hl{background:var(--surface-2);border-radius:12px;padding:10px 13px;line-height:1.65}
   .hl .k{display:block;font-size:12.5px;font-weight:800;color:var(--ink-3);letter-spacing:.02em;margin-bottom:2px}
@@ -133,9 +138,9 @@
   .panel .note{margin:18px 0 0;background:var(--surface-2);border:1px solid var(--line);border-radius:14px;padding:14px 16px 15px}
   .panel .note .note-title{display:block;font-size:13.5px;font-weight:800;color:var(--brand-ink);letter-spacing:.01em;line-height:1.5;margin:0 0 8px}
   .panel .note ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
-  .panel .note li{position:relative;padding-left:17px;font-size:15px;line-height:1.8;color:var(--ink-2);word-break:keep-all}
+  .panel .note li{position:relative;padding-left:17px;font-size:15px;line-height:1.8;color:var(--ink-2);word-break:keep-all;max-width:820px}
   .panel .note li::before{content:"";position:absolute;left:2px;top:.74em;width:6px;height:6px;border-radius:50%;background:var(--brand)}
-  .panel .note p{margin:0;font-size:15px;line-height:1.8;color:var(--ink-2);word-break:keep-all}
+  .panel .note p{margin:0;font-size:15px;line-height:1.8;color:var(--ink-2);word-break:keep-all;max-width:820px}
   .actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}
   .btn-idfarm{display:inline-flex;align-items:center;gap:7px;background:var(--brand);color:#fff;text-decoration:none;font-weight:800;font-size:15px;padding:13px 18px;border-radius:12px;line-height:1.4}
   .btn-idfarm:hover{background:var(--brand-ink);color:#fff}
@@ -148,12 +153,12 @@
 
   /* 두 사이트 숫자를 읽는 3가지 — 3초 요약 카드 */
   .legend-hero{margin:26px 0 0;padding:20px 22px 18px;background:var(--surface);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}
-  .legend-hero .lh-title{font-size:19px;font-weight:850;letter-spacing:-.03em;line-height:1.4;margin:0 0 4px;color:var(--ink)}
+  .legend-hero .lh-title{font-size:19px;font-weight:850;letter-spacing:-.03em;line-height:1.4;margin:0 0 4px;color:var(--ink);text-wrap:balance}
   .legend-hero .lh-sub{margin:0 0 16px;font-size:15px;line-height:1.75;color:var(--ink-2);word-break:keep-all}
   .legend-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0;padding:0;list-style:none}
   .legend-item{background:var(--surface-2);border-radius:14px;padding:14px 15px;display:flex;flex-direction:column;gap:5px}
   .legend-item .li-num{font-size:12.5px;font-weight:800;letter-spacing:.03em;color:var(--brand-ink)}
-  .legend-item b{font-size:15.5px;font-weight:800;letter-spacing:-.02em;line-height:1.45;color:var(--ink);word-break:keep-all}
+  .legend-item b{font-size:15.5px;font-weight:800;letter-spacing:-.02em;line-height:1.45;color:var(--ink);word-break:keep-all;text-wrap:balance}
   .legend-item .li-txt{font-size:14.5px;line-height:1.78;color:var(--ink-2);word-break:keep-all}
   .legend-note{margin:14px 0 0;font-size:14px;line-height:1.75;color:var(--ink-2);word-break:keep-all}
   @media (max-width:760px){.legend-grid{grid-template-columns:1fr}.legend-hero{padding:17px 16px 15px}.legend-hero .lh-title{font-size:18px}}
@@ -170,9 +175,9 @@
   @media (max-width:760px){.tip-grid{grid-template-columns:1fr}}
   .tipcard{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 18px;line-height:1.8}
   .tipcard .t{display:block;font-size:12.5px;font-weight:800;letter-spacing:.03em;color:var(--brand-ink);margin-bottom:4px}
-  .tipcard b{display:block;font-size:17px;font-weight:850;letter-spacing:-.02em;margin-bottom:7px;color:var(--ink);line-height:1.45}
+  .tipcard b{display:block;font-size:17px;font-weight:850;letter-spacing:-.02em;margin-bottom:7px;color:var(--ink);line-height:1.45;text-wrap:balance}
   .tipcard p{margin:0;font-size:15px;color:var(--ink-2);line-height:1.8;word-break:keep-all}
-  .tipcard a{font-weight:700}
+  .tipcard a{font-weight:700;white-space:nowrap}
 
   /* ── 쿠팡 파트너스 게이밍 기어 ─────────────────── */
   .gear{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:8px 0 4px}
@@ -180,12 +185,22 @@
   @media (max-width:430px){.gear{grid-template-columns:1fr}}
   .gear-card{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:15px 16px;text-decoration:none;color:inherit;transition:border-color .15s ease,transform .15s ease}
   .gear-card:hover{border-color:var(--line-strong);transform:translateY(-1px);color:inherit}
-  .gear-card .kind{font-size:11.5px;font-weight:800;color:var(--tag-gear);background:var(--tag-gear-bg);border-radius:999px;padding:2px 9px;align-self:flex-start;line-height:1.7;margin-bottom:8px}
-  .gear-card .nm{font-size:14.5px;font-weight:800;line-height:1.5;letter-spacing:-.02em;color:var(--ink);word-break:keep-all}
-  .gear-card .pr{margin-top:7px;font-size:16px;font-weight:850;color:var(--brand-ink);font-variant-numeric:tabular-nums}
+  .gear-card .kind{font-size:11.5px;font-weight:800;color:var(--tag-gear);background:var(--tag-gear-bg);border-radius:999px;padding:2px 9px;align-self:flex-start;line-height:1.7;margin-bottom:6px}
+  .gear-card .nm{font-size:14.5px;font-weight:800;line-height:1.45;letter-spacing:-.02em;color:var(--ink);word-break:keep-all;text-wrap:balance}
+  .gear-card .pr{margin-top:5px;font-size:16px;font-weight:850;color:var(--brand-ink);font-variant-numeric:tabular-nums;line-height:1.35}
   .gear-card .pr em{font-style:normal;font-size:12px;font-weight:700;color:var(--ink-3);margin-left:4px}
-  .gear-card .go{margin-top:10px;font-size:12.5px;font-weight:700;color:var(--ink-3)}
+  .gear-card .go{margin-top:8px;font-size:12.5px;font-weight:700;color:var(--ink-3)}
   .ad-note{font-size:13.5px;color:var(--ink-3);margin:12px 0 0;line-height:1.8;word-break:keep-all}
+  .ad-note b{color:var(--ink-2)}
+  .sponsor-note b{color:var(--ink-2);font-weight:750}
+  @media (max-width:430px){
+    /* 한 줄짜리 기어 카드: 상품명 아래 가격(왼쪽)·보기 링크(오른쪽)를 한 줄로 모아 빈 공간을 줄인다 */
+    .gear-card{display:grid;grid-template-columns:1fr auto;align-items:center;column-gap:10px;row-gap:0;padding:14px 15px}
+    .gear-card .kind{grid-column:1/-1;justify-self:start}
+    .gear-card .nm{grid-column:1/-1}
+    .gear-card .pr{grid-column:1;margin-top:4px}
+    .gear-card .go{grid-column:2;margin-top:4px;text-align:right;white-space:nowrap}
+  }
 
   #priceApp[data-state="loading"] .panel,#priceApp[data-state="loading"] .sum-grid{opacity:.6}
   @media (min-width:601px){
@@ -200,17 +215,19 @@
     .panel-head h2{font-size:19px}
     .p-table{display:none}
     .p-rows{display:block}
-    .sum-grid{grid-template-columns:repeat(2,1fr);gap:8px}
-    .sum-card{padding:12px 13px}
-    .duo-row .val{font-size:14.5px}
+    /* 두 칸 그리드에서는 '21,500원 평균'이 줄을 넘겨 카드마다 줄 수·배지 위치가 달라졌으므로 한 칸으로 — 라벨·금액·배지가 모두 한 줄에 정렬된다 */
+    .sum-grid{grid-template-columns:1fr;gap:8px}
+    .sum-card{padding:13px 14px}
+    .duo{gap:2px;margin-top:5px}
+    .duo-row .val{font-size:15px}
+    .sum-card .cmp-row{gap:8px;margin-top:5px}
     .panel .note{padding:13px 14px 14px}
     .panel .note li,.panel .note p{font-size:14.5px;line-height:1.8}
-    .hl{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 12px}
-    .hl .k{margin:0;flex:none}
-    .hl .v{text-align:right;font-size:14px}
-    .hl .v br{display:none}
-    .hl .v .sub{margin-left:5px}
-    .hl .v .sub::before{content:"· "}
+    /* 요약 카드: 라벨 왼쪽 · 금액(두 줄) 오른쪽, 줄바꿈 없이 정렬 */
+    .hl{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;padding:10px 12px}
+    .hl .k{margin:0;flex:none;padding-top:1px}
+    .hl .v{text-align:right;font-size:14.5px;line-height:1.45}
+    .hl .v .sub{display:block;margin-top:2px}
   }
 </style>
 <script type="application/ld+json">
@@ -280,12 +297,12 @@
 
 <main id="main">
   <section class="hero wrap">
-    <span class="eyebrow">🎮 아이디팜 · 아이템매니아 사이트별 비교 · 10개 게임</span>
+    <span class="eyebrow">🎮 아이디팜 ⁠· 아이템매니아 사이트별 비교 ⁠· 10개 게임</span>
     <h1>게임머니 시세,<br>두 사이트를 나란히.</h1>
     <p class="lead">메이플·리니지·아이온2·로스트아크·던파·오딘까지 <b>10개 게임</b>의 서버별 게임머니 단가를 <b>아이디팜</b>과 <b>아이템매니아</b> 두 사이트로 나란히 놓고 비교합니다. 어느 쪽이 더 싼지 배지와 차액으로 바로 보이고, 표 아래 버튼으로 두 사이트를 각각 열 수 있습니다.</p>
     <div class="ph-wrap">
       <span class="stamp" id="stamp"><span class="dot" aria-hidden="true"></span><span id="stampText">갱신 시각 불러오는 중…</span></span>
-      <span class="stamp muted" id="sourceStamp">출처: 아이디팜 매물 최저가 · 아이템매니아 전일 시세</span>
+      <span class="stamp muted" id="sourceStamp">출처: 아이디팜 매물 최저가 ⁠· 아이템매니아 전일 시세</span>
       <span class="stamp age">19세 이상 이용</span>
     </div>
   </section>
@@ -318,8 +335,8 @@
         <h2>시세를 불러오는 중입니다…</h2>
         <p class="meta">잠시만 기다려 주세요. 화면이 바뀌지 않으면 아래 링크에서 게임별 매물을 볼 수 있습니다.</p>
         <div class="actions">
-          <a class="btn-ghost" href="https://idfarm.co.kr/ItemMarket/gameMoney?trx_type=SELL" target="_blank" rel="noopener">아이디팜 게임머니 전체 보기 →</a>
-          <a class="btn-ghost" href="https://www.itemmania.com/game_info/money/" target="_blank" rel="noopener">아이템매니아 게임머니 시세 →</a>
+          <a class="btn-ghost" href="https://idfarm.co.kr/ItemMarket/gameMoney?trx_type=SELL" target="_blank" rel="noopener">아이디팜 게임머니 전체 보기 ⁠→</a>
+          <a class="btn-ghost" href="https://www.itemmania.com/game_info/money/" target="_blank" rel="noopener">아이템매니아 게임머니 시세 ⁠→</a>
         </div>
       </section>
     </div>
@@ -339,9 +356,9 @@
           <span class="li-txt">두 값이 모두 최저가일 때만 ‘아이디팜 최저 / 아이템매니아 최저 / 동일’ 배지를 붙입니다. 평균과 비교한 행은 ‘평균가 대비’로 적습니다.</span>
         </li>
         <li class="legend-item">
-          <span class="li-num">03 단위 · 변동</span>
-          <b>단위를 맞춰 환산 · 결제 직전 확인</b>
-          <span class="li-txt">단가 기준이 다르면 같은 단위로 환산하고 환산 전 금액을 작게 병기했습니다. 수량·판매자 등급·매물에 따라 값이 달라지니 결제 전 각 사이트에서 확인하세요.</span>
+          <span class="li-num">03 단위 ⁠· 변동</span>
+          <b>단위를 맞춰 환산 ⁠· 결제 직전 확인</b>
+          <span class="li-txt">단가 기준이 다르면 같은 단위로 환산하고 환산 전 금액을 작게 병기했습니다. 수량⁠·판매자 등급⁠·매물에 따라 값이 달라지니 결제 전 각 사이트에서 확인하세요.</span>
         </li>
       </ul>
       <p class="legend-note">데이터 원본은 <a href="../game-deal/prices.json">/game-deal/prices.json</a> 하나이며, 시세 스크립트가 이 파일만 갱신하면 두 사이트 값과 갱신 시각이 함께 바뀝니다. 갱신되지 않은 값을 ‘실시간’으로 표시하지 않습니다.</p>
@@ -349,7 +366,7 @@
 
     <div class="sec-title">
       <h2>게임별 서버별 시세 상세 페이지</h2>
-      <span>게임 이름·서버 이름으로 검색해 들어오는 분들께</span>
+      <span>게임 이름⁠·서버 이름으로 검색해 들어오는 분들께</span>
     </div>
     <nav class="plinks" aria-label="게임별 시세 상세 페이지">
       <a href="price-maple-story.html">메이플스토리 <span class="mn">메소</span></a>
@@ -366,19 +383,19 @@
 
     <section class="tips" id="tips" aria-labelledby="tipsTitle">
       <div class="sec-title">
-        <h2 id="tipsTitle">수수료·안전거래, 결제 전에 확인할 3가지</h2>
-        <a class="more" href="../game-deal/idfarm-fee.html">수수료 총정리 →</a>
+        <h2 id="tipsTitle">수수료⁠·안전거래, 결제 전에 확인할 3가지</h2>
+        <a class="more" href="../game-deal/idfarm-fee.html">수수료 총정리 ⁠→</a>
       </div>
       <div class="tip-grid">
         <div class="tipcard">
           <span class="t">판매 수수료 (아이디팜)</span>
-          <b>5% · 최대 45,000원</b>
+          <b>5% ⁠· 최대 45,000원</b>
           <p>게임머니를 팔 때 거래금액의 5%를 수수료로 냅니다. 금액이 커도 4만 5,000원을 넘지 않습니다. <a href="../game-deal/idfarm-fee.html">계산표 보기</a></p>
         </div>
         <div class="tipcard">
           <span class="t">200% 구매보상 (아이디팜)</span>
           <b>이용료 1~3%</b>
-          <p>10만 원 미만 1%, 10만 원 이상 2%, 100만 원 이상 3%입니다. 결제 화면에서 신청해야 회수·해킹 사고 때 보상 절차를 밟을 수 있습니다. 사이트를 옮겨 살 때는 그 사이트의 보상 조건을 따로 확인하세요.</p>
+          <p>10만 원 미만 1%, 10만 원 이상 2%, 100만 원 이상 3%입니다. 결제 화면에서 신청해야 회수⁠·해킹 사고 때 보상 절차를 밟을 수 있습니다. 사이트를 옮겨 살 때는 그 사이트의 보상 조건을 따로 확인하세요.</p>
         </div>
         <div class="tipcard">
           <span class="t">계정 회수 사기</span>
@@ -386,41 +403,41 @@
           <p>1대 본주 이름 일치, 본인인증 이력, 원본 이메일 이전, 플랫폼 안에서만 결제. 계정 거래는 게임머니보다 사고 위험이 큽니다.</p>
         </div>
       </div>
-      <p class="sponsor-note" id="disclosure"><b>광고·제휴 안내:</b> 게임별 아이디팜 링크는 아이디팜 파트너스 활동의 일부로 수수료를 받을 수 있습니다. 아이템매니아 링크는 제휴 링크가 아니며 수수료를 받지 않습니다. 링크에서 확인하는 가격은 각 사이트에 직접 접속한 것과 같습니다. 게임 계정·게임머니 거래는 19세 미만은 이용할 수 없습니다.</p>
+      <p class="sponsor-note" id="disclosure"><b>광고⁠·제휴 안내:</b> 게임별 아이디팜 링크는 아이디팜 파트너스 활동의 일부로 수수료를 받을 수 있습니다. 아이템매니아 링크는 제휴 링크가 아니며 수수료를 받지 않습니다. 링크에서 확인하는 가격은 각 사이트에 직접 접속한 것과 같습니다. 게임 계정⁠·게임머니 거래는 19세 미만은 이용할 수 없습니다.</p>
     </section>
 
     <section class="tips" id="gear" aria-labelledby="gearTitle">
       <div class="sec-title">
         <h2 id="gearTitle">게이밍 기어, 지금 많이 사는 4종</h2>
-        <a class="more" href="fee-compare.html">4사 수수료 비교 →</a>
+        <a class="more" href="fee-compare.html">4사 수수료 비교 ⁠→</a>
       </div>
       <div class="gear">
         <a class="gear-card" href="https://link.coupang.com/a/jrR0RUVP08" target="_blank" rel="noopener noreferrer sponsored">
           <span class="kind">게이밍 마우스</span>
           <span class="nm">로지텍 G102IC 2세대 LIGHTSYNC 유선 마우스, 블랙</span>
           <span class="pr">23,150원</span>
-          <span class="go">쿠팡에서 보기 →</span>
+          <span class="go">쿠팡에서 보기 ⁠→</span>
         </a>
         <a class="gear-card" href="https://link.coupang.com/a/jrR3ArpuiO" target="_blank" rel="noopener noreferrer sponsored">
           <span class="kind">기계식 키보드</span>
           <span class="nm">앱코 3모드 퀵스압 유무선 기계식 키보드, 마일드 블루, A108K</span>
           <span class="pr">66,000원<em>정가 185,000원</em></span>
-          <span class="go">쿠팡에서 보기 →</span>
+          <span class="go">쿠팡에서 보기 ⁠→</span>
         </a>
         <a class="gear-card" href="https://link.coupang.com/a/jrR5KArg8i" target="_blank" rel="noopener noreferrer sponsored">
           <span class="kind">게이밍 헤드셋</span>
           <span class="nm">앱코 가상 7.1 RGB 노이즈 캔슬링 게이밍 헤드셋, 화이트, H58</span>
           <span class="pr">18,900원</span>
-          <span class="go">쿠팡에서 보기 →</span>
+          <span class="go">쿠팡에서 보기 ⁠→</span>
         </a>
         <a class="gear-card" href="https://link.coupang.com/a/jrR8WYcLKK" target="_blank" rel="noopener noreferrer sponsored">
           <span class="kind">마우스 패드</span>
           <span class="nm">스틸시리즈 Qck Large 게이밍 마우스 패드, 블랙</span>
           <span class="pr">21,100원</span>
-          <span class="go">쿠팡에서 보기 →</span>
+          <span class="go">쿠팡에서 보기 ⁠→</span>
         </a>
       </div>
-      <p class="ad-note"><b>이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</b> 상품 가격·재고·배송 조건은 쿠팡 결제 직전에 확인하세요. 구매·배송·환불은 쿠팡에서 이루어집니다.</p>
+      <p class="ad-note"><b>이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</b> 상품 가격⁠·재고⁠·배송 조건은 쿠팡 결제 직전에 확인하세요. 구매⁠·배송⁠·환불은 쿠팡에서 이루어집니다.</p>
     </section>
   </div>
 
@@ -459,8 +476,8 @@
       </nav>
     </div>
     <div class="footer-note">
-      <p>© 2026 이득 연구소. 운영: 이병건 (사업자등록번호 535-33-01371, 통신판매업 2026-서울광진-1998, 상호 '지금가요') · <a href="mailto:dlqudrjs123456@gmail.com">dlqudrjs123456@gmail.com</a></p>
-      <p>게임머니·계정 거래는 19세 이상만 이용할 수 있습니다. 아이디팜 링크는 파트너스 활동의 일부로 수수료를 받을 수 있으며, 거래·결제·보증은 각 사이트에서 이루어집니다.</p>
+      <p>© 2026 이득 연구소. 운영: 이병건 (사업자등록번호 535-33-01371, 통신판매업 2026-서울광진-1998, 상호 '지금가요') ⁠· <a href="mailto:dlqudrjs123456@gmail.com">dlqudrjs123456@gmail.com</a></p>
+      <p>게임머니⁠·계정 거래는 19세 이상만 이용할 수 있습니다. 아이디팜 링크는 파트너스 활동의 일부로 수수료를 받을 수 있으며, 거래⁠·결제⁠·보증은 각 사이트에서 이루어집니다.</p>
     </div>
   </div>
 </footer>
@@ -578,11 +595,11 @@
       duo += '<span class="duo-row"><span class="site">아이템매니아</span><span class="val" style="color:var(--ink-3);font-size:12.5px;font-weight:700">시세 없음</span></span>';
     }
     return '<button type="button" class="sum-card" data-id="' + esc(g.id) + '" aria-current="' + (g.id === state.id ? 'true' : 'false') + '">' +
-      '<span class="cat">' + esc(catOf(g)) + '</span>' +
-      '<span class="nm">' + esc(g.shortName || g.name) + '</span>' +
+      '<span class="sum-head"><span class="cat">' + esc(catOf(g)) + '</span>' +
+      '<span class="nm">' + esc(g.shortName || g.name) + '</span></span>' +
       '<span class="duo">' + duo + '</span>' +
       (c ? '<span class="cmp-row">' + cmpBadge(c) + cmpDiff(c) + '</span>' : '<span class="cmp-row"><span class="cmp-badge mixed">한쪽만 제공</span></span>') +
-      '<span class="mn">' + esc(unit) + '당 · ' + (mo !== null ? '최소 ' + fmt(mo) + '원부터' : '최소 구매 링크 확인') + '</span>' +
+      '<span class="mn">' + esc(unit) + '당 \u2060· ' + (mo !== null ? '<span class="nw">최소 ' + fmt(mo) + '원부터</span>' : '최소 구매 링크 확인') + '</span>' +
       '</button>';
   }
 
@@ -656,15 +673,15 @@
         ? '<span class="pcell"><span class="lb">아이템매니아 ' + basisWord(s.itemmania.basis) + '</span><span class="vl">' + fmt(s.itemmania.price) + '원</span></span>'
         : '<span class="pcell"><span class="lb">아이템매니아</span><span class="vl" style="font-size:12.5px;color:var(--ink-3)">시세 없음</span></span>';
       var foot = esc(s.unit) + '당';
-      if (s.idfarm && s.idfarm.minOrder) foot += ' · 최소 ' + fmt(s.idfarm.minOrder) + '원';
+      if (s.idfarm && s.idfarm.minOrder) foot += ' \u2060· <span class="nw">최소 ' + fmt(s.idfarm.minOrder) + '원</span>';
       if (s.itemmania && s.itemmania.raw && s.itemmania.raw.unit) {
         var rv = s.itemmania.basis === 'min' && s.itemmania.raw.min ? s.itemmania.raw.min : s.itemmania.raw.avg;
-        if (rv) foot += ' · 아이템매니아 ' + esc(s.itemmania.raw.unit) + ' ' + fmt(rv) + '원';
+        if (rv) foot += ' \u2060· 아이템매니아 ' + esc(s.itemmania.raw.unit) + ' ' + fmt(rv) + '원';
       }
       return '<div class="p-row">' +
         '<div class="top"><span class="sv">' + esc(s.server) + '</span>' + (c ? '<div class="cmp-row">' + cmpBadge(c) + '</div>' : '') + '</div>' +
         '<div class="prices">' + left + right + '</div>' +
-        '<div class="foot">' + (c ? cmpDiff(c) + ' · ' : '') + foot + '</div>' +
+        '<div class="foot">' + (c ? cmpDiff(c) + ' \u2060· ' : '') + foot + '</div>' +
         '</div>';
     }).join('');
 
@@ -672,17 +689,17 @@
     var c = r ? compare(r) : null;
     var hl = '';
     if (r && r.idfarm) {
-      hl += '<div class="hl"><span class="k">아이디팜 최저가</span><span class="v"><em>' + fmt(r.idfarm.price) + '원</em> / ' + esc(r.unit) +
+      hl += '<div class="hl"><span class="k">아이디팜 최저가</span><span class="v"><span class="nw"><em>' + fmt(r.idfarm.price) + '원</em> / ' + esc(r.unit) + '</span>' +
         '<br><span class="sub">' + esc(r.server) + ' 서버</span></span></div>';
     }
     if (r && r.itemmania) {
-      hl += '<div class="hl"><span class="k">아이템매니아 ' + basisWord(r.itemmania.basis) + '가</span><span class="v"><em>' + fmt(r.itemmania.price) + '원</em> / ' + esc(r.unit) +
-        '<br><span class="sub">' + esc(r.server) + ' · 전일 시세</span></span></div>';
+      hl += '<div class="hl"><span class="k">아이템매니아 ' + basisWord(r.itemmania.basis) + '가</span><span class="v"><span class="nw"><em>' + fmt(r.itemmania.price) + '원</em> / ' + esc(r.unit) + '</span>' +
+        '<br><span class="sub">' + esc(r.server) + ' \u2060· 전일 시세</span></span></div>';
     }
     var mo = cheapestOrder(g);
     if (mo !== null) {
       hl += '<div class="hl"><span class="k">가장 적게 사는 금액</span><span class="v"><em>' + fmt(mo) + '원</em>' +
-        '<br><span class="sub">아이디팜 · 최소 구매</span></span></div>';
+        '<br><span class="sub">아이디팜 \u2060· 최소 구매</span></span></div>';
     }
 
     var partner = g.idfarm && g.idfarm.partnerUrl
@@ -694,13 +711,13 @@
     var detail = g.detailUrl
       ? '<a class="btn-ghost" href="' + esc(g.detailUrl) + '">' + esc(g.detailLabel || '상세 시세') + ' →</a>'
       : '';
-    var dedicated = '<a class="btn-ghost" href="price-' + esc(g.id) + '.html">서버별 시세 상세·검색 페이지 →</a>';
+    var dedicated = '<a class="btn-ghost" href="price-' + esc(g.id) + '.html">서버별 시세 상세\u2060·검색 페이지 \u2060→</a>';
 
-    var meta = '서버별 단가 비교 · 아이디팜 확인 ' + esc((g.idfarm && g.idfarm.checkedAt) || '') +
-      (g.itemmania ? ' / 아이템매니아 ' + esc(g.itemmania.quoteDate) + ' 시세(' + esc(g.itemmania.checkedAt) + ' 확인)' : ' / 아이템매니아 시세 없음');
+    var meta = '<span class="mline">서버별 단가 비교 \u2060· 아이디팜 확인 <span class="nw">' + esc((g.idfarm && g.idfarm.checkedAt) || '') + '</span></span>' +
+      '<span class="mline">' + (g.itemmania ? '아이템매니아 <span class="nw">' + esc(g.itemmania.quoteDate) + '</span> <span class="nw">시세(' + esc(g.itemmania.checkedAt) + ' 확인)</span>' : '아이템매니아 시세 없음') + '</span>';
 
-    var checked = '출처: ' + (g.idfarm ? '<a href="' + esc(g.idfarm.listUrl) + '" target="_blank" rel="noopener">아이디팜 ' + esc(g.name) + ' 게임머니 페이지</a>' + (g.idfarm.partnerUrl ? ' · 파트너스 링크 연결' : ' · 일반 링크') : '') +
-      (g.itemmania ? ' / <a href="' + esc(g.itemmania.url) + '" target="_blank" rel="noopener">아이템매니아 ' + esc(g.name) + ' 시세</a> · 제휴 링크 아님' : '');
+    var checked = '출처: ' + (g.idfarm ? '<a href="' + esc(g.idfarm.listUrl) + '" target="_blank" rel="noopener">아이디팜 ' + esc(g.name) + ' 게임머니 페이지</a>' + (g.idfarm.partnerUrl ? ' \u2060· 파트너스 링크 연결' : ' \u2060· 일반 링크') : '') +
+      (g.itemmania ? ' / <a href="' + esc(g.itemmania.url) + '" target="_blank" rel="noopener">아이템매니아 ' + esc(g.name) + ' 시세</a> \u2060· 제휴 링크 아님' : '');
 
     return '<section class="panel" role="tabpanel" id="panel-' + esc(g.id) + '" aria-labelledby="tab-' + esc(g.id) + '">' +
       '<div class="panel-head"><h2>' + esc(g.name) + '</h2><span class="badge">' + esc(g.money) + '</span></div>' +
@@ -772,7 +789,7 @@
     state.games = games;
     state.data = data;
     app.setAttribute('data-state', 'ready');
-    stampText.textContent = (data.updatedLabel || data.updatedAt || '') + ' 기준 · 마지막 갱신';
+    stampText.textContent = (data.updatedLabel || data.updatedAt || '') + ' 기준 \u2060· 마지막 갱신';
     if (data.sourceName) sourceStamp.textContent = '출처: ' + data.sourceName;
 
     var cats = ['전체'];

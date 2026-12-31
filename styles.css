@@ -433,6 +433,7 @@ h1{font-size:clamp(28px,6.2vw,44px);line-height:1.24;letter-spacing:-.045em;marg
 
 /* ── 이슈·속보 ─────────────────────────── */
 .grid>*{min-width:0} /* AdSense 자동 광고가 그리드 폭을 밀어내지 않게 */
+body{overflow-x:clip} /* AdSense 자동 광고 iframe이 가로 스크롤을 만들지 않게 — sticky 헤더는 그대로 */
 
 .issue-card{border-color:color-mix(in srgb,var(--brand) 26%,var(--line));background:linear-gradient(180deg,color-mix(in srgb,var(--brand) 5%,var(--surface)),var(--surface))}
 .issue-points{list-style:none;margin:0 0 4px;padding:0;display:grid;gap:6px}
